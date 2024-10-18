@@ -11,3 +11,7 @@
 * {
 	@apply box-border;
 }
+
+main {
+	@apply flex w-fit flex-row;
+}
