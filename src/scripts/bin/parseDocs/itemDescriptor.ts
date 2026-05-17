@@ -1,6 +1,5 @@
 import { IItemSchema } from '../schema/IItemSchema'
 import { Strings } from '../utils/Strings'
-
 import parseColor from './color'
 
 export default function parseItemDescriptors(

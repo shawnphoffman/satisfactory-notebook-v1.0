@@ -1,5 +1,4 @@
 import { IItemAmountSchema } from '../schema/IItemAmountSchema'
-
 import parseBlueprintClass from './blueprintClass'
 
 export default function parseItemAmount(value: { ItemClass: string; Amount: string }): IItemAmountSchema {

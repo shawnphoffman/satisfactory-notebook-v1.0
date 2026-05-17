@@ -2,9 +2,9 @@
 
 import './CommandPalette.css'
 
-import { useCallback, useEffect, useRef, useState } from 'react'
 import { Command } from 'cmdk'
 import { useRouter } from 'next/navigation'
+import { useCallback, useEffect, useRef, useState } from 'react'
 
 import data from '@/data/output.json'
 

@@ -1,7 +1,6 @@
 import { IAnyRecipeSchema } from '../schema/IRecipeSchema'
 import { Arrays } from '../utils/Arrays'
 import { Strings } from '../utils/Strings'
-
 import parseBlueprintClass from './blueprintClass'
 import parseItemAmount from './itemAmount'
 

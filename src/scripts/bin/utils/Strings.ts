@@ -1,5 +1,4 @@
 import { Objects } from '../utils/Objects'
-
 import { Constants } from './Constants'
 
 export class Strings {

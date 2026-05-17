@@ -1,9 +1,10 @@
-type Props = { params: { className: string } }
+type Props = { params: Promise<{ className: string }> }
 
-export default function Page({ params }: Props) {
+export default async function Page({ params }: Props) {
+	const { className } = await params
 	return (
 		<div className="text-primary">
-			<div>Item: {params.className}</div>
+			<div>Item: {className}</div>
 		</div>
 	)
 }

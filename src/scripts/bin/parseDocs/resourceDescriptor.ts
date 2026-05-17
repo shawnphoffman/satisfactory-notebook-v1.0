@@ -1,6 +1,5 @@
 import { IResourceSchema } from '../schema/IResourceSchema'
 import { Strings } from '../utils/Strings'
-
 import parseColor from './color'
 
 export default function parseResourceDescriptors(

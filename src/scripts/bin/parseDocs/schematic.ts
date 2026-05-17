@@ -1,7 +1,6 @@
 import { ISchematicSchema, ISchematicUnlockSchema } from '../schema/ISchematicSchema'
 import { Arrays } from '../utils/Arrays'
 import { Strings } from '../utils/Strings'
-
 import parseBlueprintClass from './blueprintClass'
 import parseItemAmount from './itemAmount'
 
