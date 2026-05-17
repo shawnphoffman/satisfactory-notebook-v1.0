@@ -33,6 +33,7 @@ const config: Config = {
 					sky: colors.sky['600'],
 					green: colors.green['600'],
 					purple: colors.purple['600'],
+					pink: colors.pink['500'],
 				},
 				// sidebar: colors.neutral['800']
 			},

@@ -8,6 +8,9 @@
 	margin: 1mm;
 	print-color-adjust: exact;
 }
+@page :first {
+	margin: 0;
+}
 * {
 	@apply box-border;
 }

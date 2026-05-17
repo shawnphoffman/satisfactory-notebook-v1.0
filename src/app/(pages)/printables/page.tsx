@@ -1,4 +1,4 @@
-import { faDiscDrive, faHand, faScrewdriverWrench, faTransformerBolt } from '@awesome.me/kit-90105b07a9/icons/classic/solid'
+import { faDiscDrive, faHand, faScrewdriverWrench, faSparkles, faTransformerBolt } from '@awesome.me/kit-90105b07a9/icons/classic/solid'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import Image from 'next/image'
 
@@ -13,14 +13,20 @@ export default function Page() {
 					<p>Print this page for some additional pages for your notebook.</p>
 				</div>
 				{/* Cover */}
-				<div className="flex flex-col w-full h-fit print:h-[90dvh] print:m-auto print:items-center justify-center print:max-w-[80%] break-after-page">
+				<div
+					data-printable-cover
+					className="flex flex-col w-full h-fit print:h-[195mm] print:m-auto print:items-center justify-center print:max-w-[80%] break-after-page"
+				>
 					<h2 className="text-2xl font-bold print:hidden">Cover Page</h2>
 					<div className="gap-4 text-center auto-rows-max w-fit ">
 						<Image src={cover} alt="" className="w-full" quality={90} />
 					</div>
 				</div>
 				{/* Legend */}
-				<div className="flex flex-col w-full h-fit print:h-[90dvh] print:m-auto print:items-center justify-center gap-4 print:max-w-[80%] break-after-page">
+				<div
+					data-printable-legend
+					className="flex flex-col w-full h-fit print:h-[195mm] print:m-auto print:items-center justify-center gap-4 print:max-w-[80%] break-after-page"
+				>
 					<div className="grid grid-cols-2 gap-4 p-4 text-center auto-rows-max w-fit ">
 						<h2 className="col-span-2 text-2xl font-bold">Legend</h2>
 						<div className="self-center p-4 border border-dashed rounded text-alt-purple/50 max-w-52 w-fit justify-self-center">
@@ -38,6 +44,10 @@ export default function Page() {
 						<div className="self-center p-4 border border-dashed rounded text-alt-green/75 max-w-52 w-fit justify-self-center">
 							<FontAwesomeIcon icon={faScrewdriverWrench} className=" text-[100px]" title="Workshop Craftable" />
 							<div className="text-3xl font-bold">Equipment Workshop</div>
+						</div>
+						<div className="self-center p-4 border border-dashed rounded text-alt-pink/75 max-w-52 w-fit justify-self-center col-span-2">
+							<FontAwesomeIcon icon={faSparkles} className=" text-[100px]" title="Somersloop Amplified" />
+							<div className="text-3xl font-bold whitespace-break-spaces">Somersloop Amplified</div>
 						</div>
 					</div>
 				</div>
