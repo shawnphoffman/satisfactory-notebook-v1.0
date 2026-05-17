@@ -21,36 +21,100 @@ yarn test:print # playwright print-PDF assertions (requires `yarn playwright ins
 
 ## Refresh game data
 
-One command pulls the latest `Docs.json` straight from your local Satisfactory install, regenerates `src/data/output.json` and `src/data/imageMapping.json`, and resolves any missing icons from [greeny/SatisfactoryTools](https://github.com/greeny/SatisfactoryTools).
+`yarn data:refresh` rebuilds every static data file the site reads. It copies the latest `Docs.json` out of your local Satisfactory install, regenerates `src/data/output.json` and `src/data/imageMapping.json`, then pulls any missing icons from [greeny/SatisfactoryTools](https://github.com/greeny/SatisfactoryTools) and emits AVIF + WebP siblings via sharp.
+
+There is no canonical community mirror of raw `Docs.json` for current game versions, so the local install is the source of truth. When a patch drops, the steps below give the same result every time.
+
+### Step 1. Update Satisfactory in Steam (or Epic)
+
+Wait until Steam reports the game as fully patched. The file we care about is `<Satisfactory>/CommunityResources/Docs/Docs.json`.
+
+### Step 2. Run the refresh
+
+From the repo root:
 
 ```sh
 yarn data:refresh
 ```
 
-The script auto-detects Steam (macOS / Windows / Linux) and Epic (Windows) installs. Override with any of:
+The script will print:
 
-```sh
-yarn data:refresh --docs /path/to/Docs.json
-yarn data:refresh --game-dir /path/to/Satisfactory
-SATISFACTORY_DOCS=/path/to/Docs.json yarn data:refresh
-SATISFACTORY_DIR=/path/to/Satisfactory yarn data:refresh
+```
+🛰  Detecting Satisfactory install...
+   found: <path>/Docs.json (steam-macos|steam-windows|steam-linux|epic-windows)
+📄 Copying Docs.json → src/data/en-US.json
+🛠  Running parseDocs...
+   items: 174, recipes: 801, buildings: 514
+   ...
+🖼  Resolving icons against greeny/SatisfactoryTools...
+   added: N, kept: M, missing: K
+🗜  Optimizing icons (sharp → AVIF + WebP)...
+   processed: N, skipped: M, errors: 0
+✅ Refresh complete. Review src/data/diff.txt for the data delta.
 ```
 
-By default the icon resolver is non-destructive: existing PNGs in `public/images/` are preserved, and only missing icons are pulled from greeny's mirror. Sharp generates AVIF + WebP siblings for every PNG so `<picture>` tags can serve modern formats on screen and PNG on the print pipeline.
+If auto-detect fails, the error message lists every path it tried. Re-run with one of:
 
-Force a full icon re-pull from greeny:
+```sh
+# Point at the Docs.json directly
+yarn data:refresh --docs "/Volumes/Games/SteamLibrary/steamapps/common/Satisfactory/CommunityResources/Docs/Docs.json"
+
+# Point at the install root
+yarn data:refresh --game-dir "/Volumes/Games/SteamLibrary/steamapps/common/Satisfactory"
+
+# Or set an env var instead
+SATISFACTORY_DOCS="/path/to/Docs.json" yarn data:refresh
+SATISFACTORY_DIR="/path/to/Satisfactory" yarn data:refresh
+```
+
+Auto-detect searches these locations:
+
+| Platform | Path |
+|---|---|
+| macOS Steam | `~/Library/Application Support/Steam/steamapps/common/Satisfactory/` |
+| Linux Steam | `~/.steam/steam/steamapps/common/Satisfactory/`, `~/.local/share/Steam/steamapps/common/Satisfactory/` |
+| Windows Steam | `C:\Program Files (x86)\Steam\steamapps\common\Satisfactory\` (also D:, E:, F: and `SteamLibrary\steamapps\common\Satisfactory\`) |
+| Windows Epic | `C:\Program Files\Epic Games\SatisfactoryEarlyAccess\`, `…\SatisfactoryExperimental\` (also D:, E:, F:) |
+
+### Step 3. Review the data delta
+
+`src/data/diff.txt` contains a human-readable list of every item / recipe / building / schematic added, removed, or changed since the last refresh. This file is gitignored - it's a per-run artifact, not source of truth.
+
+Spot-check a few new entries by browsing to `/item/<className>` or `/building/<className>` in `yarn dev`, or searching with Cmd+K (`/`).
+
+### Step 4. Review the icon delta
+
+The refresh prints a `missing: K` count when greeny doesn't have a PNG for some new className. Drop those PNGs into `public/images/<filename>` manually (use the exact `short` name printed in the summary), then re-run:
+
+```sh
+yarn data:refresh
+```
+
+Existing icons are never overwritten - the resolver only fills gaps. To force a full re-pull from greeny (for example, if greeny released higher-quality art), use:
 
 ```sh
 yarn data:refresh --refresh-icons
 ```
 
-Skip icon work entirely (data only):
+To skip icon work entirely on a quick data-only refresh:
 
 ```sh
 yarn data:refresh --skip-icons
 ```
 
-There is no canonical community mirror of raw `Docs.json` for current game versions, which is why the refresh uses your local install as the source of truth. When Satisfactory 1.2 (or any future patch) drops, update the game in Steam, run `yarn data:refresh`, and commit the diff. The per-run delta is written to `src/data/diff.txt` (gitignored).
+### Step 5. Verify and commit
+
+```sh
+yarn typecheck
+yarn lint
+yarn test
+yarn build
+git add src/data/en-US.json src/data/output.json src/data/imageMapping.json public/images
+git status   # confirm only data + icons changed
+git commit -m "chore(data): refresh to Satisfactory <version>"
+```
+
+`src/data/en-US.json`, `src/data/output.json`, `src/data/imageMapping.json`, and `public/images/` are the only files that should appear in the diff for a normal refresh. If a code file shows up, parseDocs picked up a new NativeClass that needs wiring (see `src/scripts/bin/parseDocs.ts`'s switch statement).
 
 ## Print the booklet
 
