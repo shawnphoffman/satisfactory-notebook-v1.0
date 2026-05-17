@@ -22,7 +22,6 @@ export default [
 			'src/data/output.json',
 			'src/data/imageMapping.json',
 			'src/data/en-US.json',
-			'src/scripts/mine/**',
 		],
 	},
 	js.configs.recommended,

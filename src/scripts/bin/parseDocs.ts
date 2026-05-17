@@ -57,7 +57,6 @@ const outputDir = opts.outputDir ?? path.join(__dirname, '..', '..', 'data')
 const docs = JSON.parse(readDocsJson(path.join(outputDir, 'en-US.json')))
 
 const oldData: IJsonSchema = JSON.parse(fs.readFileSync(path.join(outputDir, 'output.json')).toString()) as IJsonSchema
-// const sizes: {Name: string, Dimensions: number[]}[] = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'debug.json')).toString()) as {Name: string, Dimensions: number[]}[];
 
 const json: IJsonSchema = {
 	recipes: {},
@@ -258,7 +257,6 @@ for (const definitions of docs) {
 			break
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildingDescriptor'":
 			extraInfo = parseBuildingDescriptors(definitions.Classes)
-			// console.log(` 🏛️ BUILDING: ${building.className}`)
 			for (const item of parseImageMapping(definitions.Classes)) {
 				imageMapping[item.className] = item.image
 			}
@@ -335,49 +333,13 @@ for (const item of vehicleMapping) {
 	json.buildings[item.key].slug = Strings.webalize(item.name)
 }
 
-// add building sizes
-/*for (const item of sizes) {
-	for (const key in json.buildings) {
-		if (item.Name.replace('Build_', 'Desc_') === json.buildings[key].className) {
-			json.buildings[key].size = {
-				width: item.Dimensions[0] * 0.02,
-				length: item.Dimensions[1] * 0.02,
-				height: item.Dimensions[2] * 0.02,
-			};
-		}
-	}
-}*/
-
 // add extra info to buildings
 for (const info of extraInfo) {
 	if (info.className in json.buildings) {
 		json.buildings[info.className].buildMenuPriority = info.priority
 		json.buildings[info.className].categories = info.categories
-	} else {
-		// console.log(info.className)
 	}
 }
-
-// // add coupon item
-// json.items['Desc_ResourceSinkCoupon_C'] = {
-// 	className: 'Desc_ResourceSinkCoupon_C',
-// 	description:
-// 		'A special FICSIT bonus program Coupon, obtained through the AWESOME Sink. Can be redeemed in the AWESOME Shop for bonus milestones and rewards',
-// 	energyValue: 0,
-// 	fluidColor: {
-// 		r: 0,
-// 		g: 0,
-// 		b: 0,
-// 		a: 0,
-// 	},
-// 	liquid: false,
-// 	name: 'FICSIT Coupon',
-// 	radioactiveDecay: 0,
-// 	sinkPoints: 1,
-// 	slug: 'ficsit-coupon',
-// 	stackSize: 500,
-// }
-// imageMapping['Desc_ResourceSinkCoupon_C'] = '/Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/UI/IconDesc_Ficsit_Coupon_256.png'
 
 // add biomass stuff to biomass burner
 for (const key in json.generators) {
@@ -507,19 +469,7 @@ console.log('🪨 RESOURCE COUNT:', Object.keys(json.resources).length)
 console.log('📜 SCHEMATIC COUNT:', Object.keys(json.schematics).length)
 console.log('\n')
 console.log('🐛 SLUGS', slugs.length)
-// console.log(
-// 	slugs
-// 		.sort()
-// 		.map(x => ` - ${x}`)
-// 		.join('\n')
-// )
 console.log('🗾 IMAGES', Object.keys(imageMappings).length)
-// console.log(
-// 	Object.values(imageMappings)
-// 		.map(x => ` - ${x.short}`)
-// 		.sort()
-// 		.join('\n')
-// )
 console.groupEnd()
 
 fs.writeFileSync(path.join(outputDir, 'output.json'), JSON.stringify(json, null, '\t') + '\n')
