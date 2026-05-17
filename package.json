@@ -9,7 +9,10 @@
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "bin:data": "tsx ./src/scripts/bin/parseDocs.ts",
-    "data:refresh": "tsx ./src/scripts/refresh/index.ts"
+    "data:refresh": "tsx ./src/scripts/refresh/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:print": "playwright test"
   },
   "dependencies": {
     "@awesome.me/kit-90105b07a9": "^1.0.4",
@@ -26,6 +29,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",
     "@eslint/js": "^9.18.0",
+    "@playwright/test": "^1.49.1",
     "@shawnphoffman/prettier-config": "^1.0.1",
     "@types/node": "^22.10.5",
     "@types/react": "^19.0.7",
@@ -36,10 +40,12 @@
     "eslint-config-prettier": "^10.0.1",
     "eslint-plugin-simple-import-sort": "^12.1.1",
     "globals": "^15.14.0",
+    "pdf-lib": "^1.17.1",
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.17",
     "tsx": "^4.19.2",
-    "typescript": "^5.7.3"
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
   },
   "prettier": "@shawnphoffman/prettier-config"
 }
