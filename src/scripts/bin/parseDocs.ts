@@ -69,9 +69,24 @@ for (const definitions of docs) {
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGAmmoTypeProjectile'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGAmmoTypeSpreadshot'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGAmmoTypeInstantHit'":
-		// TODO THIS IS NEW ⬇️
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGPowerShardDescriptor'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGItemDescriptorPowerBoosterFuel'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGChainsaw'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGChargedWeapon'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGConsumableEquipment'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGEquipmentStunSpear'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGEquipmentZipline'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGGasMask'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGGolfCartDispenser'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGHoverPack'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGJetPack'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGJumpingStilts'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGObjectScanner'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGParachute'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGPoleDescriptor'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGPortableMinerDispenser'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGSuitBase'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGWeapon'":
 			for (const item of parseItemDescriptors(definitions.Classes)) {
 				console.log(` ⭐ ITEM: ${item.className}`)
 				json.items[item.className] = item
@@ -165,7 +180,24 @@ for (const definitions of docs) {
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableWidgetSign'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableLadder'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePassthrough'":
-			// case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableSnowDispenser'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableSnowDispenser'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableBeamLightweight'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableCornerWallLightweight'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableFoundationLightweight'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePillarLightweight'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePoleLightweight'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableRampLightweight'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableWalkwayLightweight'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableWallLightweight'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePoleBase'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePassthroughPipeHyper'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableBlueprintDesigner'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableFactorySimpleProducer'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePortal'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePortalSatellite'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePowerBooster'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePriorityPowerSwitch'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGCentralStorageContainer'":
 			for (const building of parseBuildings(definitions.Classes, true)) {
 				console.log(` 🏛️ BUILDING: ${building.className}`)
 				json.buildings[building.className] = building

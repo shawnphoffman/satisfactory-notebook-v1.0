@@ -4611,6 +4611,30 @@
 		"full": "Game/FactoryGame/Prototype/WAT/UI/Wat_1_256.png",
 		"short": "Wat_1_256.png"
 	},
+	"Desc_ConveyorPole_C": {
+		"full": "Game/FactoryGame/Buildable/Factory/ConveyorPole/UI/IconDesc_ConveyorPole_512.png",
+		"short": "IconDesc_ConveyorPole_512.png"
+	},
+	"Desc_PipelineSupport_C": {
+		"full": "Game/FactoryGame/Buildable/Factory/PipePole/UI/PipePole_512.png",
+		"short": "PipePole_512.png"
+	},
+	"Desc_PipeSupportStackable_C": {
+		"full": "Game/FactoryGame/Buildable/Factory/PipePole/UI/PipePole_Stackable_512.png",
+		"short": "PipePole_Stackable_512.png"
+	},
+	"Desc_HyperPoleStackable_C": {
+		"full": "Game/FactoryGame/Buildable/Factory/HyperTubeWallSupport/UI/IconDesc_HyperTubeStackable_512.png",
+		"short": "IconDesc_HyperTubeStackable_512.png"
+	},
+	"Desc_PipeHyperSupport_C": {
+		"full": "Game/FactoryGame/Buildable/Factory/PipeHyperSupport/UI/HyperTubePole_512.png",
+		"short": "HyperTubePole_512.png"
+	},
+	"Desc_ConveyorPoleStackable_C": {
+		"full": "Game/FactoryGame/Buildable/Factory/ConveyorPoleMulti/UI/ConveyorPoleMulti_512.png",
+		"short": "ConveyorPoleMulti_512.png"
+	},
 	"Desc_DroneTransport_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/DroneStation/UI/IconDesc_Drone_512.png",
 		"short": "IconDesc_Drone_512.png"

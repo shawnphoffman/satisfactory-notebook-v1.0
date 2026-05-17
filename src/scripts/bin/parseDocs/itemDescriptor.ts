@@ -52,13 +52,13 @@ export default function parseItemDescriptors(
 			continue
 		}
 
-		if (item.mPersistentBigIcon !== 'None') {
+		if (item.mPersistentBigIcon !== 'None' && item.mDisplayName) {
 			result.push({
 				slug: Strings.webalize(item.mDisplayName),
 				className: item.ClassName,
 				name: item.mDisplayName,
 				sinkPoints: parseInt(item.mResourceSinkPoints),
-				description: item.mDescription.replace(/\r\n/gi, '\n'),
+				description: (item.mDescription || '').replace(/\r\n/gi, '\n'),
 				stackSize: Strings.stackSizeFromEnum(item.mStackSize),
 				energyValue: parseFloat(item.mEnergyValue),
 				radioactiveDecay: parseFloat(item.mRadioactiveDecay),
