@@ -20,7 +20,23 @@ import { Strings } from './utils/Strings'
 
 const outputDir = path.join(__dirname, '..', '..', 'data')
 
-const docs = JSON.parse(fs.readFileSync(path.join(outputDir, 'en-US.json')).toString())
+function readDocsJson(filePath: string) {
+	const buf = fs.readFileSync(filePath)
+	if (buf.length >= 2 && buf[0] === 0xff && buf[1] === 0xfe) {
+		return buf.subarray(2).toString('utf16le')
+	}
+	if (buf.length >= 2 && buf[0] === 0xfe && buf[1] === 0xff) {
+		const swapped = Buffer.from(buf.subarray(2))
+		swapped.swap16()
+		return swapped.toString('utf16le')
+	}
+	if (buf.length >= 3 && buf[0] === 0xef && buf[1] === 0xbb && buf[2] === 0xbf) {
+		return buf.subarray(3).toString('utf8')
+	}
+	return buf.toString('utf8')
+}
+
+const docs = JSON.parse(readDocsJson(path.join(outputDir, 'en-US.json')))
 
 // console.log('Parsing docs...', docs)
 const oldData: IJsonSchema = JSON.parse(fs.readFileSync(path.join(outputDir, 'output.json')).toString()) as IJsonSchema
