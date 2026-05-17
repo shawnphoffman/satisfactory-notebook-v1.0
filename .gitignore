@@ -2,7 +2,7 @@
 
 /swipe
 /extract
-/data/diff.txt
+/src/data/diff.txt
 
 # dependencies
 /node_modules

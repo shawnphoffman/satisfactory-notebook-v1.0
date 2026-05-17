@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "bin:data": "tsx ./src/scripts/bin/parseDocs.ts"
+    "bin:data": "tsx ./src/scripts/bin/parseDocs.ts",
+    "data:refresh": "tsx ./src/scripts/refresh/index.ts"
   },
   "dependencies": {
     "@awesome.me/kit-90105b07a9": "^1.0.4",

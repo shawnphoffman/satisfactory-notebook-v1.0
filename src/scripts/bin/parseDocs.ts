@@ -18,9 +18,24 @@ import { DiffGenerator } from './utils/DiffGenerator/DiffGenerator'
 import { Objects } from './utils/Objects'
 import { Strings } from './utils/Strings'
 
-const outputDir = path.join(__dirname, '..', '..', 'data')
+export interface ParseDocsOptions {
+	/** Directory containing en-US.json and where output.json/imageMapping.json/diff.txt are written. Defaults to src/data. */
+	outputDir?: string
+}
 
-function readDocsJson(filePath: string) {
+export interface ParseDocsResult {
+	json: IJsonSchema
+	imageMappings: { [key: string]: { full: string; short: string } }
+	itemCount: number
+	recipeCount: number
+	buildingCount: number
+	generatorCount: number
+	minerCount: number
+	resourceCount: number
+	schematicCount: number
+}
+
+export function readDocsJson(filePath: string): string {
 	const buf = fs.readFileSync(filePath)
 	if (buf.length >= 2 && buf[0] === 0xff && buf[1] === 0xfe) {
 		return buf.subarray(2).toString('utf16le')
@@ -36,9 +51,11 @@ function readDocsJson(filePath: string) {
 	return buf.toString('utf8')
 }
 
+export function runParseDocs(opts: ParseDocsOptions = {}): ParseDocsResult {
+const outputDir = opts.outputDir ?? path.join(__dirname, '..', '..', 'data')
+
 const docs = JSON.parse(readDocsJson(path.join(outputDir, 'en-US.json')))
 
-// console.log('Parsing docs...', docs)
 const oldData: IJsonSchema = JSON.parse(fs.readFileSync(path.join(outputDir, 'output.json')).toString()) as IJsonSchema
 // const sizes: {Name: string, Dimensions: number[]}[] = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'debug.json')).toString()) as {Name: string, Dimensions: number[]}[];
 
@@ -511,3 +528,20 @@ const diffGenerator = new DiffGenerator()
 fs.writeFileSync(path.join(outputDir, 'diff.txt'), DiffFormatter.diffToMarkdown(diffGenerator.generateDiff(oldData, json)))
 
 fs.writeFileSync(path.join(outputDir, 'imageMapping.json'), JSON.stringify(imageMappings, null, '\t') + '\n')
+
+	return {
+		json,
+		imageMappings,
+		itemCount: Object.keys(json.items).length,
+		recipeCount: Object.keys(json.recipes).length,
+		buildingCount: Object.keys(json.buildings).length,
+		generatorCount: Object.keys(json.generators).length,
+		minerCount: Object.keys(json.miners).length,
+		resourceCount: Object.keys(json.resources).length,
+		schematicCount: Object.keys(json.schematics).length,
+	}
+}
+
+if (require.main === module) {
+	runParseDocs()
+}
