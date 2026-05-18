@@ -27,6 +27,14 @@ export default function Sidebar() {
 					<FontAwesomeIcon icon={faLink} fixedWidth />
 					<>Recipes</>
 				</Link>
+				<Link href={'/buildings'} className="font-bold flex flex-row gap-0.5 items-center hover:underline">
+					<FontAwesomeIcon icon={faLink} fixedWidth />
+					<>Buildings</>
+				</Link>
+				<Link href={'/seasonal'} className="font-bold flex flex-row gap-0.5 items-center hover:underline">
+					<FontAwesomeIcon icon={faLink} fixedWidth />
+					<>Seasonal</>
+				</Link>
 				<Link href={'/printables'} className="font-bold flex flex-row gap-0.5 items-center hover:underline">
 					<FontAwesomeIcon icon={faLink} fixedWidth />
 					<>Additional Pages</>

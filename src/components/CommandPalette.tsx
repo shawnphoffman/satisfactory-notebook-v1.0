@@ -4,23 +4,44 @@ import './CommandPalette.css'
 
 import { Command } from 'cmdk'
 import { useRouter } from 'next/navigation'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 import data from '@/data/output.json'
+import { buildingsWithRecipes } from '@/data/helpers'
 
 import ItemImage from './ItemImage'
+
+type Entry = {
+	key: string
+	className: string
+	name: string
+	kind: 'item' | 'building' | 'seasonal'
+}
 
 export function CommandPalette() {
 	const router = useRouter()
 	const listRef = useRef<HTMLDivElement>(null)
 
-	const items = Object.entries(data.items).sort(([, entry1], [, entry2]) => entry1.name.localeCompare(entry2.name))
+	const entries = useMemo<Entry[]>(() => {
+		const items: Entry[] = Object.entries(data.items).map(([key, value]) => ({
+			key,
+			className: value.className,
+			name: value.name,
+			kind: 'seasonal' in value && (value as { seasonal?: boolean }).seasonal ? 'seasonal' : 'item',
+		}))
+		const buildings: Entry[] = buildingsWithRecipes().map(b => ({
+			key: b.className,
+			className: b.className,
+			name: b.name,
+			kind: 'building',
+		}))
+		return [...items, ...buildings].sort((a, b) => a.name.localeCompare(b.name))
+	}, [])
 
 	const [open, setOpen] = useState(false)
 
-	// Toggle the menu when ⌘K is pressed
 	useEffect(() => {
-		const down = (e: any) => {
+		const down = (e: KeyboardEvent) => {
 			if (e.key === 'k' && (e.metaKey || e.ctrlKey)) {
 				e.preventDefault()
 				setOpen(open => !open)
@@ -30,18 +51,16 @@ export function CommandPalette() {
 		return () => document.removeEventListener('keydown', down)
 	}, [])
 
-	// const scrollUp = useCallback((value: string) => {
 	const scrollUp = useCallback(() => {
-		// if (value === "") {
 		requestAnimationFrame(() => {
 			listRef.current?.scrollTo({ top: 0 })
 		})
-		// }
 	}, [])
 
 	const handleSelect = useCallback(
-		(item: string) => {
-			router.push(`#${item}`)
+		(item: string, kind: Entry['kind']) => {
+			const href = kind === 'building' ? `/building/${item}` : kind === 'seasonal' ? `/seasonal#${item}` : `/#${item}`
+			router.push(href)
 			setOpen(false)
 		},
 		[router]
@@ -52,17 +71,22 @@ export function CommandPalette() {
 			<Command.Input onValueChange={scrollUp} />
 
 			<Command.List ref={listRef}>
-				{items.map(([key, value]) => (
-					<Command.Item key={key} keywords={[value.name]} value={key} onSelect={handleSelect}>
-						<span>{value.name}</span>
-						<ItemImage itemClass={value.className} width={36} height={36} />
+				{entries.map(entry => (
+					<Command.Item
+						key={entry.key}
+						keywords={[entry.name, entry.kind]}
+						value={entry.key}
+						onSelect={() => handleSelect(entry.key, entry.kind)}
+					>
+						<span>
+							{entry.name}
+							{entry.kind === 'building' && <span className="ml-2 text-xs italic opacity-60">building</span>}
+							{entry.kind === 'seasonal' && <span className="ml-2 text-xs italic opacity-60">seasonal</span>}
+						</span>
+						<ItemImage itemClass={entry.className} width={36} height={36} />
 					</Command.Item>
 				))}
-				{/* {loading && <Command.Loading>Hang on…</Command.Loading>} */}
 				<Command.Empty>Try again, Pioneer...</Command.Empty>
-				{/* <Command.Group heading="Fruits"> */}
-				{/* <Command.Separator /> */}
-				{/* </Command.Group> */}
 			</Command.List>
 		</Command.Dialog>
 	)

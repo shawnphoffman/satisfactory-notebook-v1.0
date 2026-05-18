@@ -21,6 +21,7 @@ export default function Item({ item }: Props) {
 		<div
 			id={item.className}
 			data-printable-item={item.className}
+			data-seasonal={item.seasonal ? 'true' : undefined}
 			className="flex gap-4 flex-row px-2 [body.multiple-per-page_&]:break-after-auto [body.multiple-per-page_&]:break-inside-avoid [body.multiple-per-page_&]:[orphans:3] [body.multiple-per-page_&]:[widows:3] break-after-page break-inside-auto w-full"
 		>
 			{/* I do not remember why this is necessary */}
