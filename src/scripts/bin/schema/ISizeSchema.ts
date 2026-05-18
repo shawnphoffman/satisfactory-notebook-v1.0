@@ -1,5 +1,5 @@
 export interface ISizeSchema {
-	width: number
-	length: number
-	height: number
+	width: number | null
+	length: number | null
+	height: number | null
 }

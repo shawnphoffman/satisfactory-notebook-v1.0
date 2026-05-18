@@ -12,7 +12,7 @@ type Props = {
 
 export default function RecipePart({ part, recipe }: Props) {
 	const itemClass = getItemByClassName(part.item)!
-	const rate = calculateProductionRate(part.amount, recipe.time, itemClass?.liquid || false || false)
+	const rate = calculateProductionRate(part.amount ?? NaN, recipe.time, itemClass?.liquid || false)
 
 	// if (!itemClass) {
 	// 	console.warn(`No item found`, { itemClass, part })

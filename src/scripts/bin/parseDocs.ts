@@ -54,7 +54,20 @@ export function readDocsJson(filePath: string): string {
 export function runParseDocs(opts: ParseDocsOptions = {}): ParseDocsResult {
 const outputDir = opts.outputDir ?? path.join(__dirname, '..', '..', 'data')
 
-const docs = JSON.parse(readDocsJson(path.join(outputDir, 'en-US.json')))
+const rawDocs = JSON.parse(readDocsJson(path.join(outputDir, 'en-US.json')))
+
+// Normalize NativeClass strings. Newer Docs.json builds (1.1+) emit
+//   Class'/Script/FactoryGame.FGItemDescriptor'
+// while older builds emit
+//   /Script/CoreUObject.Class'/Script/FactoryGame.FGItemDescriptor'
+// Every switch case below uses the long form, so rewrite the short form
+// up front and accept either input format transparently.
+const docs = rawDocs.map((d: { NativeClass: string; Classes: unknown[] }) => ({
+	...d,
+	NativeClass: d.NativeClass.startsWith("Class'/Script/")
+		? `/Script/CoreUObject.${d.NativeClass}`
+		: d.NativeClass,
+}))
 
 const oldData: IJsonSchema = JSON.parse(fs.readFileSync(path.join(outputDir, 'output.json')).toString()) as IJsonSchema
 
@@ -368,7 +381,7 @@ for (const key in json.recipes) {
 			console.log(chalk.greenBright(JSON.stringify({ ingredient, recipe, key }, null, 2)))
 			throw new Error('Invalid item ' + ingredient.item + ' (' + key + ')')
 		}
-		if (json.items[ingredient.item].liquid) {
+		if (json.items[ingredient.item].liquid && ingredient.amount != null) {
 			ingredient.amount /= 1000
 		}
 	}
@@ -377,7 +390,7 @@ for (const key in json.recipes) {
 		if (!json.items[product.item]) {
 			continue
 		}
-		if (json.items[product.item].liquid) {
+		if (json.items[product.item].liquid && product.amount != null) {
 			product.amount /= 1000
 		}
 	}
