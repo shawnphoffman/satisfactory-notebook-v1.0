@@ -21,37 +21,32 @@ export default function parseItemDescriptors(
 		mPersistentBigIcon: string
 	}[]
 ) {
+	const seasonal = new Set([
+		'BP_EquipmentDescriptorCandyCane_C',
+		'BP_EquipmentDescriptorSnowballMittens_C',
+		'Desc_CandyCane_C',
+		'Desc_Gift_C',
+		'Desc_Snow_C',
+		'Desc_SnowballProjectile_C',
+		'Desc_XmasBall1_C',
+		'Desc_XmasBall2_C',
+		'Desc_XmasBall3_C',
+		'Desc_XmasBall4_C',
+		'Desc_XmasBallCluster_C',
+		'Desc_XmasBow_C',
+		'Desc_XmasBranch_C',
+		'Desc_XmasStar_C',
+		'Desc_XmasWreath_C',
+		'Desc_CandyCaneDecor_C',
+		'Desc_Snowman_C',
+		'Desc_WreathDecor_C',
+		'Desc_XmassTree_C',
+		'Desc_Fireworks_Projectile_01_C',
+		'Desc_Fireworks_Projectile_02_C',
+		'Desc_Fireworks_Projectile_03_C',
+	])
 	const result: IItemSchema[] = []
 	for (const item of items) {
-		const ignored = [
-			'BP_EquipmentDescriptorCandyCane_C',
-			'BP_EquipmentDescriptorSnowballMittens_C',
-			'Desc_CandyCane_C',
-			'Desc_Gift_C',
-			'Desc_Snow_C',
-			'Desc_SnowballProjectile_C',
-			'Desc_XmasBall1_C',
-			'Desc_XmasBall2_C',
-			'Desc_XmasBall3_C',
-			'Desc_XmasBall4_C',
-			'Desc_XmasBallCluster_C',
-			'Desc_XmasBow_C',
-			'Desc_XmasBranch_C',
-			'Desc_XmasStar_C',
-			'Desc_XmasWreath_C',
-			'Desc_CandyCaneDecor_C',
-			'Desc_Snowman_C',
-			'Desc_WreathDecor_C',
-			'Desc_XmassTree_C',
-			'Desc_Fireworks_Projectile_01_C',
-			'Desc_Fireworks_Projectile_02_C',
-			'Desc_Fireworks_Projectile_03_C',
-		]
-
-		if (ignored.indexOf(item.ClassName) !== -1) {
-			continue
-		}
-
 		if (item.mPersistentBigIcon !== 'None' && item.mDisplayName) {
 			result.push({
 				slug: Strings.webalize(item.mDisplayName),
@@ -64,6 +59,7 @@ export default function parseItemDescriptors(
 				radioactiveDecay: parseFloat(item.mRadioactiveDecay),
 				liquid: item.mForm !== 'RF_SOLID',
 				fluidColor: parseColor(Strings.unserializeDocs(item.mFluidColor)),
+				...(seasonal.has(item.ClassName) ? { seasonal: true } : {}),
 			})
 		}
 	}

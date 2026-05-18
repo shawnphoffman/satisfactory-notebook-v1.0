@@ -67,11 +67,35 @@ const sortRecipes = (recipes: IAnyRecipeSchema[]) =>
 		return 0
 	})
 
-export const getRecipesForItem = (item: string) => {
-	return Object.values(data.recipes).reduce((acc: IAnyRecipeSchema[], recipe) => {
-		if (recipe?.products.some(x => x.item === item)) {
-			acc.push(recipe as IAnyRecipeSchema)
+// Build a recipe-by-product index once at module load. Cuts the home page from
+// O(items × recipes × log recipes) to O(recipes + items).
+const recipesByProduct = (() => {
+	const map = new Map<string, IAnyRecipeSchema[]>()
+	for (const recipe of Object.values(data.recipes) as IAnyRecipeSchema[]) {
+		for (const product of recipe.products) {
+			let bucket = map.get(product.item)
+			if (!bucket) {
+				bucket = []
+				map.set(product.item, bucket)
+			}
+			bucket.push(recipe)
 		}
-		return sortRecipes(acc)
-	}, [])
+	}
+	for (const bucket of map.values()) {
+		sortRecipes(bucket)
+	}
+	return map
+})()
+
+export const getRecipesForItem = (item: string) => recipesByProduct.get(item) ?? []
+
+/** Buildings that have at least one recipe producing them. */
+export const buildingsWithRecipes = () => {
+	const produced = new Set<string>()
+	for (const recipe of Object.values(data.recipes)) {
+		for (const product of recipe.products) {
+			if (product.item in data.buildings) produced.add(product.item)
+		}
+	}
+	return Object.values(data.buildings).filter(b => produced.has(b.className))
 }

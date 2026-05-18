@@ -11,4 +11,6 @@ export interface IItemSchema {
 	radioactiveDecay: number
 	liquid: boolean
 	fluidColor: IColorSchema
+	/** True for Christmas / Fireworks / event-only items. Hidden by default in the UI. */
+	seasonal?: boolean
 }
