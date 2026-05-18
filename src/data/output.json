@@ -2146,7 +2146,7 @@
 		},
 		"Recipe_Alternate_IronIngot_Leached_C": {
 			"slug": "alternate-leached-iron-ingot",
-			"name": "Alternate: Leached Iron ingot",
+			"name": "Alternate: Leached Iron Ingot",
 			"className": "Recipe_Alternate_IronIngot_Leached_C",
 			"alternate": true,
 			"time": 6,
@@ -3029,8 +3029,8 @@
 			"isVariablePower": false
 		},
 		"Recipe_Alternate_Screw_2_C": {
-			"slug": "alternate-steel-screw",
-			"name": "Alternate: Steel Screw",
+			"slug": "alternate-steel-screws",
+			"name": "Alternate: Steel Screws",
 			"className": "Recipe_Alternate_Screw_2_C",
 			"alternate": true,
 			"time": 12,
@@ -3057,8 +3057,8 @@
 			"isVariablePower": false
 		},
 		"Recipe_Alternate_Screw_C": {
-			"slug": "alternate-cast-screw",
-			"name": "Alternate: Cast Screw",
+			"slug": "alternate-cast-screws",
+			"name": "Alternate: Cast Screws",
 			"className": "Recipe_Alternate_Screw_C",
 			"alternate": true,
 			"time": 24,
@@ -3978,6 +3978,32 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_Barrier_Corner_C": {
+			"slug": "corner-road-barrier",
+			"name": "Corner Road Barrier",
+			"className": "Recipe_Barrier_Corner_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Barrier_Corner_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_Barrier_Low_01_C": {
 			"slug": "low-barrier",
 			"name": "Low Barrier",
@@ -4172,6 +4198,84 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_Beam_Cable_C": {
+			"slug": "braided-cable",
+			"name": "Braided Cable",
+			"className": "Recipe_Beam_Cable_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Beam_Cable_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_Beam_Cable_Cluster_C": {
+			"slug": "braided-cable-cluster",
+			"name": "Braided Cable Cluster",
+			"className": "Recipe_Beam_Cable_Cluster_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Beam_Cable_Cluster_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_Beam_Concrete_C": {
+			"slug": "round-concrete-beam",
+			"name": "Round Concrete Beam",
+			"className": "Recipe_Beam_Concrete_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Beam_Concrete_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_Beam_Connector_C": {
 			"slug": "beam-connector",
 			"name": "Beam Connector",
@@ -4224,6 +4328,32 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_Beam_H_C": {
+			"slug": "h-beam",
+			"name": "H-Beam",
+			"className": "Recipe_Beam_H_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Beam_H_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_Beam_Painted_C": {
 			"slug": "painted-beam",
 			"name": "Painted Beam",
@@ -4250,6 +4380,32 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_Beam_Shelf_C": {
+			"slug": "shelf-beam",
+			"name": "Shelf Beam",
+			"className": "Recipe_Beam_Shelf_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Beam_Shelf_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_Beam_Support_C": {
 			"slug": "beam-support",
 			"name": "Beam Support",
@@ -4270,6 +4426,92 @@
 			"products": [
 				{
 					"item": "Desc_Beam_Support_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_BigGarageDoor_16x8_C": {
+			"slug": "roll-up-gate",
+			"name": "Roll-Up Gate",
+			"className": "Recipe_BigGarageDoor_16x8_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 4
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_BigGarageDoor_16x8_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_BigGarageDoor_16x8_Concrete_C": {
+			"slug": "roll-up-gate",
+			"name": "Roll-Up Gate",
+			"className": "Recipe_BigGarageDoor_16x8_Concrete_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 8
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_BigGarageDoor_16x8_Concrete_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_BigGarageDoor_16x8_Steel_C": {
+			"slug": "roll-up-gate",
+			"name": "Roll-Up Gate",
+			"className": "Recipe_BigGarageDoor_16x8_Steel_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 4
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_BigGarageDoor_16x8_Steel_C",
 					"amount": 1
 				}
 			],
@@ -5448,6 +5690,40 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_ConveyorAttachmentMergerPriority_C": {
+			"slug": "priority-merger",
+			"name": "Priority Merger",
+			"className": "Recipe_ConveyorAttachmentMergerPriority_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_ConveyorAttachmentMergerPriority_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_ConveyorAttachmentMerger_C": {
 			"slug": "conveyor-merger",
 			"name": "Conveyor Merger",
@@ -5930,6 +6206,40 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_ConveyorMonitor_C": {
+			"slug": "conveyor-throughput-monitor",
+			"name": "Conveyor Throughput Monitor",
+			"className": "Recipe_ConveyorMonitor_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_ConveyorMonitor_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_ConveyorPoleStackable_C": {
 			"slug": "stackable-conveyor-pole",
 			"name": "Stackable Conveyor Pole",
@@ -6026,6 +6336,40 @@
 			"products": [
 				{
 					"item": "Desc_ConveyorPole_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_ConveyorWallHole_C": {
+			"slug": "conveyor-wall-hole",
+			"name": "Conveyor Wall Hole",
+			"className": "Recipe_ConveyorWallHole_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 2
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_ConveyorWallHole_C",
 					"amount": 1
 				}
 			],
@@ -6752,6 +7096,70 @@
 			"producedIn": [
 				"Desc_AssemblerMk1_C"
 			],
+			"isVariablePower": false
+		},
+		"Recipe_ElevatorFloorStop_C": {
+			"slug": "elevator-floor-stop",
+			"name": "Elevator Floor Stop",
+			"className": "Recipe_ElevatorFloorStop_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Motor_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 5
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_ElevatorFloorStop_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_Elevator_C": {
+			"slug": "personnel-elevator",
+			"name": "Personnel Elevator",
+			"className": "Recipe_Elevator_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Silica_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Elevator_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
 			"isVariablePower": false
 		},
 		"Recipe_EncasedIndustrialBeam_C": {
@@ -8572,6 +8980,74 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_HyperTubeJunction_C": {
+			"slug": "hypertube-junction",
+			"name": "Hypertube Junction",
+			"className": "Recipe_HyperTubeJunction_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 5
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_HyperTubeJunction_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_HyperTubeTJunction_C": {
+			"slug": "hypertube-branch",
+			"name": "Hypertube Branch",
+			"className": "Recipe_HyperTubeTJunction_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 5
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_HypertubeTJunction_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_HyperTubeWallHole_C": {
 			"slug": "hypertube-wall-hole",
 			"name": "Hypertube Wall Hole",
@@ -10028,6 +10504,66 @@
 			"products": [
 				{
 					"item": "Desc_Ladder_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_LargeFan_C": {
+			"slug": "large-fan",
+			"name": "Large Fan",
+			"className": "Recipe_LargeFan_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_LargeFan_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_LargeVent_C": {
+			"slug": "large-vent",
+			"name": "Large Vent",
+			"className": "Recipe_LargeVent_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_LargeVent_C",
 					"amount": 1
 				}
 			],
@@ -15176,6 +15712,40 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_RailroadEndStop_C": {
+			"slug": "buffer-stop",
+			"name": "Buffer Stop",
+			"className": "Recipe_RailroadEndStop_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 20
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_RailroadEndStop_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_RailroadPathSignal_C": {
 			"slug": "path-signal",
 			"name": "Path Signal",
@@ -18553,8 +19123,8 @@
 			"isVariablePower": false
 		},
 		"Recipe_Screw_C": {
-			"slug": "screw",
-			"name": "Screw",
+			"slug": "screws",
+			"name": "Screws",
 			"className": "Recipe_Screw_C",
 			"alternate": false,
 			"time": 6,
@@ -19248,6 +19818,36 @@
 			"producedIn": [
 				"Desc_ConstructorMk1_C"
 			],
+			"isVariablePower": false
+		},
+		"Recipe_StackableShelf_C": {
+			"slug": "basic-shelf-unit",
+			"name": "Basic Shelf Unit",
+			"className": "Recipe_StackableShelf_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_StackableShelf_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
 			"isVariablePower": false
 		},
 		"Recipe_Stair_Asphalt_8x1_C": {
@@ -22341,8 +22941,8 @@
 			"isVariablePower": false
 		},
 		"Recipe_Wall_Concrete_FlipTris_8x1_C": {
-			"slug": "wall-1a",
-			"name": "Wall 1a",
+			"slug": "inverted-ramp-wall-(1-m)",
+			"name": "Inverted Ramp Wall (1 m)",
 			"className": "Recipe_Wall_Concrete_FlipTris_8x1_C",
 			"alternate": false,
 			"time": 1,
@@ -23975,6 +24575,24 @@
 				"a": 0
 			}
 		},
+		"BP_EquipmentDescriptorCandyCane_C": {
+			"slug": "candy-cane-basher",
+			"className": "BP_EquipmentDescriptorCandyCane_C",
+			"name": "Candy Cane Basher",
+			"sinkPoints": 7850,
+			"description": "Self-defense is now not only fun, but also delicious for the target! Do not lick or consume.",
+			"stackSize": 1,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
 		"BP_EquipmentDescriptorGasmask_C": {
 			"slug": "gas-mask",
 			"className": "BP_EquipmentDescriptorGasmask_C",
@@ -24184,7 +24802,7 @@
 			"className": "Desc_AlienPowerFuel_C",
 			"name": "Alien Power Matrix",
 			"sinkPoints": 210,
-			"description": "This intricate condensed-matter matrix is used to enhance the output of the Alien Power Augmenter. \n\nInitially developed in efforts to create a human-made Somersloop, the Alien Power Matrix cannot sustain the extra-dimensional energy connection on its own. However, it can effectively stabilize the energy stream of the Somersloop.",
+			"description": "This intricate condensed-matter matrix is used to enhance the output of the Alien Power Augmenter.\n\nInitially developed in efforts to create a human-made Somersloop, the Alien Power Matrix cannot sustain the extra-dimensional energy connection on its own. However, it can effectively stabilize the energy stream of the Somersloop.",
 			"stackSize": 50,
 			"energyValue": 0,
 			"radioactiveDecay": 0,
@@ -24382,6 +25000,24 @@
 				"b": 255,
 				"a": 0
 			}
+		},
+		"Desc_CandyCane_C": {
+			"slug": "candy-cane",
+			"className": "Desc_CandyCane_C",
+			"name": "Candy Cane",
+			"sinkPoints": 6,
+			"description": "A delicious Candy Cane to be enjoyed during the FICSMAS Holidays.\n*Disclaimer: Not for human consumption...",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
 		},
 		"Desc_CartridgeChaos_C": {
 			"slug": "turbo-rifle-ammo",
@@ -24847,7 +25483,7 @@
 			"className": "Desc_FicsiteMesh_C",
 			"name": "Ficsite Trigon",
 			"sinkPoints": 1291,
-			"description": "The Ficsite Trigon, made from Ficsite Ingots, is perfectly shaped for all construction challenges. It's performance is so exceptional, it basically solved structural engineering.",
+			"description": "The Ficsite Trigon, made from Ficsite Ingots, is perfectly shaped for all construction challenges. Its performance is so exceptional, it basically solved structural engineering.",
 			"stackSize": 200,
 			"energyValue": 0,
 			"radioactiveDecay": 0,
@@ -24881,7 +25517,7 @@
 			"className": "Desc_Ficsonium_C",
 			"name": "Ficsonium",
 			"sinkPoints": 0,
-			"description": "Usage and production of this material is strictly prohibited. On Earth, that is. There are no rules in space, only efficiency. \n\nPower Usage: 500-1500 MW (1000 MW average).",
+			"description": "Usage and production of this material is strictly prohibited. On Earth, that is. There are no rules in space, only efficiency. \n\nPower Usage: 500-1500 MW (1000 MW average).\nCaution: Moderately Radioactive.",
 			"stackSize": 100,
 			"energyValue": 0,
 			"radioactiveDecay": 250,
@@ -24909,6 +25545,60 @@
 				"b": 255,
 				"a": 0
 			}
+		},
+		"Desc_Fireworks_Projectile_01_C": {
+			"slug": "sweet-fireworks",
+			"className": "Desc_Fireworks_Projectile_01_C",
+			"name": "Sweet Fireworks",
+			"sinkPoints": 60,
+			"description": "Has the minimum safety requirements.",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_Fireworks_Projectile_02_C": {
+			"slug": "fancy-fireworks",
+			"className": "Desc_Fireworks_Projectile_02_C",
+			"name": "Fancy Fireworks",
+			"sinkPoints": 40,
+			"description": "Poses acceptable amount of risk to pioneers.",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_Fireworks_Projectile_03_C": {
+			"slug": "sparkly-fireworks",
+			"className": "Desc_Fireworks_Projectile_03_C",
+			"name": "Sparkly Fireworks",
+			"sinkPoints": 32,
+			"description": "Keep away from easily distracted pioneers.",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
 		},
 		"Desc_FluidCanister_C": {
 			"slug": "empty-canister",
@@ -24977,6 +25667,24 @@
 				"b": 255,
 				"a": 0
 			}
+		},
+		"Desc_Gift_C": {
+			"slug": "ficsmas-gift",
+			"className": "Desc_Gift_C",
+			"name": "FICSMAS Gift",
+			"sinkPoints": 1,
+			"description": "Gifts that have inexplicably fallen from the sky or spawned from a FICSMAS Gift Tree.\n\nDon’t question it—they’re used to produce FICSMAS buildings and parts.\n\nThese Gifts are part of the FICSMAS Event, like the calendar in the HUB.",
+			"stackSize": 200,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
 		},
 		"Desc_GoldIngot_C": {
 			"slug": "caterium-ingot",
@@ -25251,9 +25959,9 @@
 			}
 		},
 		"Desc_IronScrew_C": {
-			"slug": "screw",
+			"slug": "screws",
 			"className": "Desc_IronScrew_C",
-			"name": "Screw",
+			"name": "Screws",
 			"sinkPoints": 2,
 			"description": "Used for crafting.\nOne of the most basic parts.",
 			"stackSize": 500,
@@ -25986,7 +26694,7 @@
 			"className": "Desc_PlutoniumCell_C",
 			"name": "Encased Plutonium Cell",
 			"sinkPoints": 0,
-			"description": "Plutonium Pellets encased in concrete.\nUsed to produce Plutonium Fuel Rods for Nuclear Power production.\n\nCaution: Moderately Radioactive.",
+			"description": "Plutonium Pellets encased in concrete.\nUsed to produce Plutonium Fuel Rods for Nuclear Power production.\n\nPower Usage: 250-750 MW (500 MW average).\n﻿Caution: Moderately Radioactive.",
 			"stackSize": 200,
 			"energyValue": 0,
 			"radioactiveDecay": 120,
@@ -26275,7 +26983,7 @@
 			"className": "Desc_SAMFluctuator_C",
 			"name": "SAM Fluctuator",
 			"sinkPoints": 1968,
-			"description": "The SAM Fluctuator is able to regulate and direct the behaviour of Reanimated SAM through the application of electric charges with varying frequencies.\nThis control facilitates technologies such as matter-to-energy conversion and spatiotemporal matter manipulation.",
+			"description": "The SAM Fluctuator is able to regulate and direct the behavior of Reanimated SAM through the application of electric charges with varying frequencies.\nThis control facilitates technologies such as matter-to-energy conversion and spatiotemporal matter manipulation.",
 			"stackSize": 100,
 			"energyValue": 0,
 			"radioactiveDecay": 0,
@@ -26372,6 +27080,42 @@
 				"a": 0
 			}
 		},
+		"Desc_Snow_C": {
+			"slug": "ficsmas-actual-snow",
+			"className": "Desc_Snow_C",
+			"name": "FICSMAS Actual Snow",
+			"sinkPoints": 5,
+			"description": "This Actual Snow is made from several chemical elements and experiences 100% like naturally occuring snow after extensive user testing.",
+			"stackSize": 500,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_SnowballProjectile_C": {
+			"slug": "snowball",
+			"className": "Desc_SnowballProjectile_C",
+			"name": "Snowball",
+			"sinkPoints": 30,
+			"description": "Compressed dihydrogen monoxide crystals for weaponized fun!",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
 		"Desc_SpaceElevatorPart_10_C": {
 			"slug": "biochemical-sculptor",
 			"className": "Desc_SpaceElevatorPart_10_C",
@@ -26394,7 +27138,7 @@
 			"className": "Desc_SpaceElevatorPart_11_C",
 			"name": "Ballistic Warp Drive",
 			"sinkPoints": 2895334,
-			"description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly.\nPower Usage: 1000-2000 MW (1500 MW average).\n\nA large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation.",
+			"description": "Project Part #11. Ship via the Space Elevator to complete phases of Project Assembly.\n\nA large amount of force is required for the Warp Drives to activate, so sticking them to rockets was the logical next step. Additionally, results improved immensely when the observers were further removed from the Warp Drives upon activation.",
 			"stackSize": 50,
 			"energyValue": 0,
 			"radioactiveDecay": 0,
@@ -26411,7 +27155,7 @@
 			"className": "Desc_SpaceElevatorPart_12_C",
 			"name": "AI Expansion Server",
 			"sinkPoints": 597652,
-			"description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly.\nPower Usage: 1500-2500 MW (2000 MW average).\n\nGrowth is the metric by which we measure success.",
+			"description": "Project Part #12. Ship via the Space Elevator to complete phases of Project Assembly.\nPower Usage: 0-2000 MW (1000 MW average).\n\nGrowth is the metric by which we measure success.",
 			"stackSize": 50,
 			"energyValue": 0,
 			"radioactiveDecay": 0,
@@ -26915,6 +27659,168 @@
 				"b": 255,
 				"a": 0
 			}
+		},
+		"Desc_XmasBall1_C": {
+			"slug": "red-ficsmas-ornament",
+			"className": "Desc_XmasBall1_C",
+			"name": "Red FICSMAS Ornament",
+			"sinkPoints": 2,
+			"description": "An ornament for making FICSMAS Decorations. An acceptable red.",
+			"stackSize": 200,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XmasBall2_C": {
+			"slug": "blue-ficsmas-ornament",
+			"className": "Desc_XmasBall2_C",
+			"name": "Blue FICSMAS Ornament",
+			"sinkPoints": 1,
+			"description": "An ornament for making FICSMAS Decorations. A mildly pleasing blue.",
+			"stackSize": 200,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XmasBall3_C": {
+			"slug": "copper-ficsmas-ornament",
+			"className": "Desc_XmasBall3_C",
+			"name": "Copper FICSMAS Ornament",
+			"sinkPoints": 32,
+			"description": "An ornament for making FICSMAS Decorations. A slightly dignified copper.",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XmasBall4_C": {
+			"slug": "iron-ficsmas-ornament",
+			"className": "Desc_XmasBall4_C",
+			"name": "Iron FICSMAS Ornament",
+			"sinkPoints": 18,
+			"description": "An ornament for making FICSMAS Decorations. An okay iron.",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XmasBallCluster_C": {
+			"slug": "ficsmas-ornament-bundle",
+			"className": "Desc_XmasBallCluster_C",
+			"name": "FICSMAS Ornament Bundle",
+			"sinkPoints": 100,
+			"description": "A collection of FICSMAS ornaments and also an eyesore.",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XmasBow_C": {
+			"slug": "ficsmas-bow",
+			"className": "Desc_XmasBow_C",
+			"name": "FICSMAS Bow",
+			"sinkPoints": 4,
+			"description": "A fancy bow. Not for wearing, eating, admiring, Lizard Doggos, humans, aliens, or anything not related to FICSMAS factory production.",
+			"stackSize": 100,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XmasBranch_C": {
+			"slug": "ficsmas-tree-branch",
+			"className": "Desc_XmasBranch_C",
+			"name": "FICSMAS Tree Branch",
+			"sinkPoints": 2,
+			"description": "This FICSMAS Tree Branch is very different from regular tree branches: it's used to produce parts and buildings during the FICSMAS event, rather than for combustion.",
+			"stackSize": 500,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XmasStar_C": {
+			"slug": "ficsmas-wonder-star",
+			"className": "Desc_XmasStar_C",
+			"name": "FICSMAS Wonder Star",
+			"sinkPoints": 6540,
+			"description": "A symbol of appreciation for all the hard work FICSIT has done for its employees. It seems to have an aura of gratitude. Seeing this also means the seasonal event is nearly done, and we can finally get back to Saving The Day.",
+			"stackSize": 50,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XmasWreath_C": {
+			"slug": "ficsmas-wreath",
+			"className": "Desc_XmasWreath_C",
+			"name": "FICSMAS Wreath",
+			"sinkPoints": 630,
+			"description": "FICSIT's newest holiday innovation: decorations that can be turned into decorations! Efficiency and waste-conscious design at its best.",
+			"stackSize": 50,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			},
+			"seasonal": true
 		}
 	},
 	"schematics": {
@@ -29169,6 +30075,35 @@
 			"alternate": false,
 			"mam": false
 		},
+		"Research_Quartz_PriorityMerger_C": {
+			"className": "Research_Quartz_PriorityMerger_C",
+			"name": "Material Resonance Screening",
+			"slug": "material-resonance-screening",
+			"tier": 3,
+			"cost": [
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 100
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_ConveyorAttachmentMergerPriority_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_MAM",
+			"time": 3,
+			"alternate": false,
+			"mam": false
+		},
 		"Research_Sulfur_0_C": {
 			"className": "Research_Sulfur_0_C",
 			"name": "Sulfur",
@@ -29727,23 +30662,27 @@
 			"tier": 3,
 			"cost": [
 				{
-					"item": "Desc_XmasBallCluster_C",
-					"amount": 10
-				},
-				{
 					"item": "Desc_Snow_C",
 					"amount": 100
 				},
 				{
-					"item": "Desc_XmasBranch_C",
-					"amount": 500
+					"item": "Desc_XmasBall3_C",
+					"amount": 200
+				},
+				{
+					"item": "Desc_XmasBall4_C",
+					"amount": 200
+				},
+				{
+					"item": "Desc_CandyCane_C",
+					"amount": 200
 				}
 			],
 			"unlock": {
 				"inventorySlots": 0,
 				"recipes": [
 					"Recipe_SnowDispenser_C'",
-					"Recipe_XmasWreath_C'"
+					"Recipe_SnowCannon_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -29967,6 +30906,35 @@
 			"alternate": false,
 			"mam": false
 		},
+		"ResourceSink_BeamSet2_C": {
+			"className": "ResourceSink_BeamSet2_C",
+			"name": "Beam Expansion Pack",
+			"slug": "beam-expansion-pack",
+			"tier": 1,
+			"cost": [
+				{
+					"item": "Desc_ResourceSinkCoupon_C",
+					"amount": 4
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_Beam_Concrete_C'",
+					"Recipe_Beam_H_C'",
+					"Recipe_Beam_Shelf_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [
+				"Schematic_3-4_C'"
+			],
+			"type": "EST_ResourceSink",
+			"time": 0,
+			"alternate": false,
+			"mam": false
+		},
 		"ResourceSink_BeamSet_C": {
 			"className": "ResourceSink_BeamSet_C",
 			"name": "Structural Beam Pack",
@@ -29983,6 +30951,37 @@
 				"recipes": [
 					"Recipe_Beam_C'",
 					"Recipe_Beam_Painted_C'",
+					"Recipe_Beam_Support_C'",
+					"Recipe_Beam_Connector_C'",
+					"Recipe_Beam_Connector_Double_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [
+				"Schematic_3-4_C'"
+			],
+			"type": "EST_ResourceSink",
+			"time": 0,
+			"alternate": false,
+			"mam": false
+		},
+		"ResourceSink_BeamSet_Cables_C": {
+			"className": "ResourceSink_BeamSet_Cables_C",
+			"name": "Structural Cable Pack",
+			"slug": "structural-cable-pack",
+			"tier": 1,
+			"cost": [
+				{
+					"item": "Desc_ResourceSinkCoupon_C",
+					"amount": 4
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_Beam_Cable_C'",
+					"Recipe_Beam_Cable_Cluster_C'",
 					"Recipe_Beam_Support_C'",
 					"Recipe_Beam_Connector_C'",
 					"Recipe_Beam_Connector_Double_C'"
@@ -30173,7 +31172,7 @@
 		},
 		"ResourceSink_CarbonSteel_PaintFinish_C": {
 			"className": "ResourceSink_CarbonSteel_PaintFinish_C",
-			"name": "Carbon Steel FInish",
+			"name": "Carbon Steel Finish",
 			"slug": "carbon-steel-finish",
 			"tier": 1,
 			"cost": [
@@ -30574,6 +31573,58 @@
 				"inventorySlots": 0,
 				"recipes": [
 					"Recipe_FoundationPassthrough_Lift_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_ResourceSink",
+			"time": 0,
+			"alternate": false,
+			"mam": false
+		},
+		"ResourceSink_ConveyorMonitor_C": {
+			"className": "ResourceSink_ConveyorMonitor_C",
+			"name": "Conveyor Throughput Monitor",
+			"slug": "conveyor-throughput-monitor",
+			"tier": 1,
+			"cost": [
+				{
+					"item": "Desc_ResourceSinkCoupon_C",
+					"amount": 5
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_ConveyorMonitor_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [
+				"Research_Quartz_2_C'"
+			],
+			"type": "EST_ResourceSink",
+			"time": 0,
+			"alternate": false,
+			"mam": false
+		},
+		"ResourceSink_ConveyorWallHole_C": {
+			"className": "ResourceSink_ConveyorWallHole_C",
+			"name": "Conveyor Wall Hole",
+			"slug": "conveyor-wall-hole-1",
+			"tier": 1,
+			"cost": [
+				{
+					"item": "Desc_ResourceSinkCoupon_C",
+					"amount": 1
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_ConveyorWallHole_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -31442,8 +32493,8 @@
 		},
 		"ResourceSink_FactoryBarrier_C": {
 			"className": "ResourceSink_FactoryBarrier_C",
-			"name": "Road Barrier",
-			"slug": "road-barrier",
+			"name": "Road Barriers",
+			"slug": "road-barriers",
 			"tier": 1,
 			"cost": [
 				{
@@ -31454,7 +32505,8 @@
 			"unlock": {
 				"inventorySlots": 0,
 				"recipes": [
-					"Recipe_Concrete_Barrier_01_C'"
+					"Recipe_Concrete_Barrier_01_C'",
+					"Recipe_Barrier_Corner_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -31872,14 +32924,15 @@
 			"cost": [
 				{
 					"item": "Desc_ResourceSinkCoupon_C",
-					"amount": 3
+					"amount": 5
 				}
 			],
 			"unlock": {
 				"inventorySlots": 0,
 				"recipes": [
 					"Recipe_Wall_Gate_8x4_01_C'",
-					"Recipe_Gate_Automated_8x4_C'"
+					"Recipe_Gate_Automated_8x4_C'",
+					"Recipe_BigGarageDoor_16x8_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -32855,6 +33908,35 @@
 			"alternate": false,
 			"mam": false
 		},
+		"ResourceSink_PersonnelElevator_C": {
+			"className": "ResourceSink_PersonnelElevator_C",
+			"name": "Personnel Elevator",
+			"slug": "personnel-elevator",
+			"tier": 1,
+			"cost": [
+				{
+					"item": "Desc_ResourceSinkCoupon_C",
+					"amount": 10
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_Elevator_C'",
+					"Recipe_ElevatorFloorStop_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [
+				"Research_Quartz_1_2_C'",
+				"Schematic_4-1_C'"
+			],
+			"type": "EST_ResourceSink",
+			"time": 0,
+			"alternate": false,
+			"mam": false
+		},
 		"ResourceSink_PipelineFloorHole_C": {
 			"className": "ResourceSink_PipelineFloorHole_C",
 			"name": "Pipeline Floor Hole",
@@ -33535,8 +34617,8 @@
 		},
 		"ResourceSink_Screw_C": {
 			"className": "ResourceSink_Screw_C",
-			"name": "Screw",
-			"slug": "get-screw",
+			"name": "Screws",
+			"slug": "get-screws",
 			"tier": 1,
 			"cost": [
 				{
@@ -33619,6 +34701,31 @@
 			],
 			"type": "EST_ResourceSink",
 			"time": 0,
+			"alternate": false,
+			"mam": false
+		},
+		"ResourceSink_StackableShelf_C": {
+			"className": "ResourceSink_StackableShelf_C",
+			"name": "Basic Shelf Unit",
+			"slug": "basic-shelf-unit",
+			"tier": 1,
+			"cost": [
+				{
+					"item": "Desc_ResourceSinkCoupon_C",
+					"amount": 3
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_StackableShelf_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_ResourceSink",
+			"time": 1,
 			"alternate": false,
 			"mam": false
 		},
@@ -34131,6 +35238,32 @@
 				"inventorySlots": 0,
 				"recipes": [
 					"Recipe_PaintFinish_UnPainted_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_ResourceSink",
+			"time": 0,
+			"alternate": false,
+			"mam": false
+		},
+		"ResourceSink_VentilationBundle_C": {
+			"className": "ResourceSink_VentilationBundle_C",
+			"name": "Ventilation Bundle",
+			"slug": "ventilation-bundle",
+			"tier": 1,
+			"cost": [
+				{
+					"item": "Desc_ResourceSinkCoupon_C",
+					"amount": 3
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_LargeFan_C'",
+					"Recipe_LargeVent_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -34892,7 +36025,9 @@
 					"Recipe_PipeHyperStart_C'",
 					"Recipe_PipeHyper_C'",
 					"Recipe_PipeHyperSupport_C'",
-					"Recipe_HyperPoleStackable_C'"
+					"Recipe_HyperPoleStackable_C'",
+					"Recipe_HyperTubeJunction_C'",
+					"Recipe_HyperTubeTJunction_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -35243,7 +36378,8 @@
 					"Recipe_TrainDockingStation_C'",
 					"Recipe_TrainDockingStationLiquid_C'",
 					"Recipe_TrainPlatformEmpty_C'",
-					"Recipe_TrainPlatformEmpty_02_C'"
+					"Recipe_TrainPlatformEmpty_02_C'",
+					"Recipe_RailroadEndStop_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -37332,7 +38468,7 @@
 		},
 		"Schematic_Alternate_IronIngot_Leached_C": {
 			"className": "Schematic_Alternate_IronIngot_Leached_C",
-			"name": "Alternate: Leached Iron ingot",
+			"name": "Alternate: Leached Iron Ingot",
 			"slug": "alternate-leached-iron-ingot",
 			"tier": 0,
 			"cost": [],
@@ -37911,8 +39047,8 @@
 		},
 		"Schematic_Alternate_Screw2_C": {
 			"className": "Schematic_Alternate_Screw2_C",
-			"name": "Alternate: Steel Screw",
-			"slug": "alternate-steel-screw",
+			"name": "Alternate: Steel Screws",
+			"slug": "alternate-steel-screws",
 			"tier": 4,
 			"cost": [],
 			"unlock": {
@@ -37933,8 +39069,8 @@
 		},
 		"Schematic_Alternate_Screw_C": {
 			"className": "Schematic_Alternate_Screw_C",
-			"name": "Alternate: Cast Screw",
-			"slug": "alternate-cast-screw",
+			"name": "Alternate: Cast Screws",
+			"slug": "alternate-cast-screws",
 			"tier": 1,
 			"cost": [],
 			"unlock": {
@@ -38400,6 +39536,29 @@
 			"alternate": false,
 			"mam": false
 		},
+		"Schematic_Ficsday2025_C": {
+			"className": "Schematic_Ficsday2025_C",
+			"name": "FICSIT Anniversary Boombox Tape",
+			"slug": "ficsit-anniversary-boombox-tape",
+			"tier": 0,
+			"cost": [
+				{
+					"item": "Desc_ResourceSinkCoupon_C",
+					"amount": 1
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_ResourceSink",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
 		"Schematic_Goat_C": {
 			"className": "Schematic_Goat_C",
 			"name": "Goat Music Boombox Tape",
@@ -38477,10 +39636,82 @@
 			"alternate": false,
 			"mam": false
 		},
+		"Schematic_Helmet_Ficsmas_C": {
+			"className": "Schematic_Helmet_Ficsmas_C",
+			"name": "FICSMAS Hat",
+			"slug": "ficsmas-hat",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
 		"Schematic_Helmet_Golden_C": {
 			"className": "Schematic_Helmet_Golden_C",
 			"name": "Golden Helmet",
 			"slug": "golden-helmet",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Helmet_Neko_C": {
+			"className": "Schematic_Helmet_Neko_C",
+			"name": "Neko Helmet",
+			"slug": "neko-helmet",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Helmet_Neon_C": {
+			"className": "Schematic_Helmet_Neon_C",
+			"name": "Neon Helmet",
+			"slug": "neon-helmet",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Helmet_Scarf_C": {
+			"className": "Schematic_Helmet_Scarf_C",
+			"name": "Neko Helmet",
+			"slug": "neko-helmet-1",
 			"tier": 0,
 			"cost": [],
 			"unlock": {
@@ -38713,10 +39944,64 @@
 			"alternate": false,
 			"mam": false
 		},
+		"Schematic_Skin_Buildgun_Neon_C": {
+			"className": "Schematic_Skin_Buildgun_Neon_C",
+			"name": "Neon Build Gun",
+			"slug": "neon-build-gun",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
 		"Schematic_Skin_Buildgun_Striped_C": {
 			"className": "Schematic_Skin_Buildgun_Striped_C",
 			"name": "Striped Build Gun",
 			"slug": "striped-build-gun",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Trinket_AirFreshener_C": {
+			"className": "Schematic_Trinket_AirFreshener_C",
+			"name": "Fresh Factory Trinket",
+			"slug": "fresh-factory-trinket",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Trinket_Alpaca_C": {
+			"className": "Schematic_Trinket_Alpaca_C",
+			"name": "Alpaca Trinket",
+			"slug": "alpaca-trinket",
 			"tier": 0,
 			"cost": [],
 			"unlock": {
@@ -38771,6 +40056,42 @@
 			"className": "Schematic_Trinket_FicsitCoupon_C",
 			"name": "Coupon Trinket",
 			"slug": "coupon-trinket",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Trinket_FicsmasBall_C": {
+			"className": "Schematic_Trinket_FicsmasBall_C",
+			"name": "Red Ornament Trinket",
+			"slug": "red-ornament-trinket",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Trinket_FicsmasStar_C": {
+			"className": "Schematic_Trinket_FicsmasStar_C",
+			"name": "Wonder Star Trinket",
+			"slug": "wonder-star-trinket",
 			"tier": 0,
 			"cost": [],
 			"unlock": {
@@ -39407,6 +40728,60 @@
 				"height": 0
 			}
 		},
+		"Desc_Beam_Cable_C": {
+			"slug": "braided-cable",
+			"name": "Braided Cable",
+			"description": "Snaps to other Beams and various other structural buildings.\nBeams support multiple build modes for different use cases.",
+			"categories": [
+				"SC_Beams_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Beam_Cable_C",
+			"metadata": {
+				"maxLength": 4000
+			},
+			"size": {
+				"width": 1,
+				"length": 1,
+				"height": 0
+			}
+		},
+		"Desc_Beam_Cable_Cluster_C": {
+			"slug": "braided-cable-cluster",
+			"name": "Braided Cable Cluster",
+			"description": "Snaps to other Beams and various other structural buildings.\nBeams support multiple build modes for different use cases.",
+			"categories": [
+				"SC_Beams_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Beam_Cable_Cluster_C",
+			"metadata": {
+				"maxLength": 4000
+			},
+			"size": {
+				"width": 1,
+				"length": 1,
+				"height": 0
+			}
+		},
+		"Desc_Beam_Concrete_C": {
+			"slug": "round-concrete-beam-concrete",
+			"name": "Round Concrete Beam",
+			"description": "Snaps to other Beams and various other structural buildings.\nBeams support multiple build modes for different use cases.",
+			"categories": [
+				"SC_Beams_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Beam_Concrete_C",
+			"metadata": {
+				"maxLength": 4000
+			},
+			"size": {
+				"width": 1,
+				"length": 1,
+				"height": 0
+			}
+		},
 		"Desc_Beam_Connector_C": {
 			"slug": "beam-connector",
 			"name": "Beam Connector",
@@ -39439,6 +40814,24 @@
 				"height": 0
 			}
 		},
+		"Desc_Beam_H_C": {
+			"slug": "h-beam",
+			"name": "H-Beam",
+			"description": "Snaps to other Beams and various other structural buildings.\nBeams support multiple build modes for different use cases.",
+			"categories": [
+				"SC_Beams_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Beam_H_C",
+			"metadata": {
+				"maxLength": 4000
+			},
+			"size": {
+				"width": 1,
+				"length": 1,
+				"height": 0
+			}
+		},
 		"Desc_Beam_Painted_C": {
 			"slug": "painted-beam",
 			"name": "Painted Beam",
@@ -39448,6 +40841,24 @@
 			],
 			"buildMenuPriority": null,
 			"className": "Desc_Beam_Painted_C",
+			"metadata": {
+				"maxLength": 4000
+			},
+			"size": {
+				"width": 1,
+				"length": 1,
+				"height": 0
+			}
+		},
+		"Desc_Beam_Shelf_C": {
+			"slug": "shelf-beam",
+			"name": "Shelf Beam",
+			"description": "Snaps to other Beams and various other structural buildings.\nBeams support multiple build modes for different use cases.",
+			"categories": [
+				"SC_Beams_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Beam_Shelf_C",
 			"metadata": {
 				"maxLength": 4000
 			},
@@ -39471,6 +40882,54 @@
 				"width": 0,
 				"length": 0,
 				"height": 0
+			}
+		},
+		"Desc_BigGarageDoor_16x8_C": {
+			"slug": "roll-up-gate",
+			"name": "Roll-Up Gate",
+			"description": "An automatic roll-up gate large enough for all commonly used FICSIT vehicles to fit through.\nGate settings can be configured.\nSnaps to Foundations and Walls.\n\nSize: 8 m x 16 m",
+			"categories": [
+				"SC_Doors_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_BigGarageDoor_16x8_C",
+			"metadata": {},
+			"size": {
+				"width": 16,
+				"length": 0,
+				"height": 8
+			}
+		},
+		"Desc_BigGarageDoor_16x8_Concrete_C": {
+			"slug": "roll-up-gate-concrete",
+			"name": "Roll-Up Gate",
+			"description": "An automatic roll-up gate large enough for all commonly used FICSIT vehicles to fit through.\nGate settings can be configured.\nSnaps to Foundations and Walls.\n\nSize: 8 m x 16 m",
+			"categories": [
+				"SC_Doors_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_BigGarageDoor_16x8_Concrete_C",
+			"metadata": {},
+			"size": {
+				"width": 16,
+				"length": 0,
+				"height": 8
+			}
+		},
+		"Desc_BigGarageDoor_16x8_Steel_C": {
+			"slug": "roll-up-gate-steel",
+			"name": "Roll-Up Gate",
+			"description": "An automatic roll-up gate large enough for all commonly used FICSIT vehicles to fit through.\nGate settings can be configured.\nSnaps to Foundations and Walls.\n\nSize: 8 m x 16 m",
+			"categories": [
+				"SC_Doors_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_BigGarageDoor_16x8_Steel_C",
+			"metadata": {},
+			"size": {
+				"width": 16,
+				"length": 0,
+				"height": 8
 			}
 		},
 		"Desc_Blender_C": {
@@ -40080,20 +41539,6 @@
 				"height": 0
 			}
 		},
-		"Desc_ConveyorPoleStackable_C": {
-			"slug": "stackable-conveyor-pole",
-			"name": "Stackable Conveyor Pole",
-			"description": "Supports Conveyor Belts. Can be stacked on other stackable supports.",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_ConveyorPoleStackable_C",
-			"metadata": {},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 1
-			}
-		},
 		"Desc_ConveyorPoleWall_C": {
 			"slug": "conveyor-wall-mount",
 			"name": "Conveyor Wall Mount",
@@ -40110,18 +41555,20 @@
 				"height": 0
 			}
 		},
-		"Desc_ConveyorPole_C": {
-			"slug": "conveyor-pole",
-			"name": "Conveyor Pole",
-			"description": "Connects Conveyor Belt segments. Pole height can be adjusted.\nUseful for routing Conveyor Belts more precisely and across long distances.",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_ConveyorPole_C",
+		"Desc_ConveyorWallHole_C": {
+			"slug": "conveyor-wall-hole",
+			"name": "Conveyor Wall Hole",
+			"description": "Attaches to Walls, allowing Conveyors to pass through.",
+			"categories": [
+				"SC_ConverPole_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_ConveyorWallHole_C",
 			"metadata": {},
 			"size": {
 				"width": 0,
 				"length": 0,
-				"height": 1
+				"height": 0
 			}
 		},
 		"Desc_CyberWagon_C": {
@@ -40333,7 +41780,7 @@
 		"Desc_DroneStation_C": {
 			"slug": "drone-port",
 			"name": "Drone Port",
-			"description": "Functions as home Port to a single Drone, which transports available input back and forth between its home Port and destination Ports.\nDrone Ports can have one other Port assigned as their transport destination.\n\nThe Drone Port interface provides delivery details and allows management of Port connections.",
+			"description": "Functions as home Port to a single Drone, which transports available input back and forth between its home Port and destination Port.\nDrone Ports can have one other Port assigned as their transport destination.\n\nThe Drone Port interface provides delivery details and allows management of Port connections.",
 			"categories": [
 				"SC_Vehicles_C'"
 			],
@@ -40961,20 +42408,6 @@
 				"maxPowerConsumption": 1500,
 				"manufacturingSpeed": 1
 			},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
-		"Desc_HyperPoleStackable_C": {
-			"slug": "stackable-hypertube-support",
-			"name": "Stackable Hypertube Support",
-			"description": "Supports Hypertubes. Can be stacked on other stackable supports.",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_HyperPoleStackable_C",
-			"metadata": {},
 			"size": {
 				"width": 0,
 				"length": 0,
@@ -41663,6 +43096,38 @@
 				"height": 0
 			}
 		},
+		"Desc_LargeFan_C": {
+			"slug": "large-fan",
+			"name": "Large Fan",
+			"description": "Attaches to Foundations and Walls.\nWhile standard FICSIT factories circumvent the need to follow common airflow regulations, this building piece still adds to the factory ambience.",
+			"categories": [
+				"SC_Attach_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_LargeFan_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_LargeVent_C": {
+			"slug": "large-vent",
+			"name": "Large Vent",
+			"description": "Attaches to Foundations and Walls.\nWhile standard FICSIT factories circumvent the need to follow common airflow regulations, this building piece still adds to the factory ambience.",
+			"categories": [
+				"SC_Attach_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_LargeVent_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
 		"Desc_LightsControlPanel_C": {
 			"slug": "light-control-panel",
 			"name": "Light Control Panel",
@@ -41826,7 +43291,7 @@
 		"Desc_OilRefinery_C": {
 			"slug": "refinery",
 			"name": "Refinery",
-			"description": "Refines fluid and/or solid parts into other parts.\nHead Lift: 10 m\n(Allows fluids to be transported 10 meters upwards.)\n\nContains both Conveyor Belt and Pipeline input and output ports so that a wide range of recipes can be automated.",
+			"description": "Refines fluid and/or solid parts into other parts.\nHead Lift: 10 m\n(Allows fluids to be transported 10 meters upwards.)\n\nHas both Conveyor Belt and Pipeline input and output ports so that a wide range of recipes can be automated.",
 			"categories": [
 				"SC_Manufacturers_C'"
 			],
@@ -41846,7 +43311,7 @@
 		"Desc_Packager_C": {
 			"slug": "packager",
 			"name": "Packager",
-			"description": "Packages and unpackages fluids.\nHead Lift: 10 m\n(Allows fluids to be transported 10 meters upwards.)\n\nContains both Conveyor Belt and Pipeline input and output ports so that a wide range of recipes can be automated.",
+			"description": "Packages and unpackages fluids.\nHead Lift: 10 m\n(Allows fluids to be transported 10 meters upwards.)\n\nHas both Conveyor Belt and Pipeline input and output ports so that a wide range of recipes can be automated.",
 			"categories": [
 				"SC_Manufacturers_C'"
 			],
@@ -42026,20 +43491,6 @@
 				"height": 0
 			}
 		},
-		"Desc_PipeHyperSupport_C": {
-			"slug": "hypertube-support",
-			"name": "Hypertube Support",
-			"description": "Supports Hypertubes, allowing them to stretch over longer distances.",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_PipeHyperSupport_C",
-			"metadata": {},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
 		"Desc_PipeHyper_C": {
 			"slug": "hypertube",
 			"name": "Hypertube",
@@ -42070,20 +43521,6 @@
 				"powerConsumptionExponent": 1.6,
 				"storageCapacity": 400
 			},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
-		"Desc_PipeSupportStackable_C": {
-			"slug": "stackable-pipeline-support",
-			"name": "Stackable Pipeline Support",
-			"description": "Supports Pipelines. Can be stacked on other stackable supports.",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_PipeSupportStackable_C",
-			"metadata": {},
 			"size": {
 				"width": 0,
 				"length": 0,
@@ -42168,7 +43605,7 @@
 		"Desc_PipelinePump_C": {
 			"slug": "pipeline-pump-mk-1",
 			"name": "Pipeline Pump Mk.1",
-			"description": "Attaches to a Pipeline to apply Head Lift.\nMaximum Head Lift: 20 m\n(Allows fluids to be transported 20 m upwards.)\n\nNOTE: Arrows and holograms when building indicate Head Lift direction.\nNOTE: Head Lift does not stack, so space between Pumps is recommended.",
+			"description": "Can be attached to a Pipeline to apply Head Lift.\nMaximum Head Lift: 20 m\n(Allows fluids to be transported 20 meters upwards.)\n\nNOTE: Arrows and holograms when building indicate Head Lift direction.\nNOTE: Head Lift does not stack, so space between Pumps is recommended.",
 			"categories": [
 				"SC_Pipes_C'"
 			],
@@ -42210,20 +43647,6 @@
 			],
 			"buildMenuPriority": null,
 			"className": "Desc_PipelineSupportWall_C",
-			"metadata": {},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
-		"Desc_PipelineSupport_C": {
-			"slug": "pipeline-support",
-			"name": "Pipeline Support",
-			"description": "Connects Pipeline segments. Support height can be adjusted.\nUseful for routing Pipelines more precisely and across long distances.",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_PipelineSupport_C",
 			"metadata": {},
 			"size": {
 				"width": 0,
@@ -44837,7 +46260,7 @@
 		"Desc_Roof_A_01_C": {
 			"slug": "flat-roof",
 			"name": "Flat Roof",
-			"description": "Snaps to Foundations, Walls, and other Roofs.\n\nSize: 8 m x 0.5 m",
+			"description": "Snaps to Foundations, Walls, and other Roofs.\n\nSize: 8 m x flat",
 			"categories": [
 				"SC_Roofs_C'"
 			],
@@ -45497,7 +46920,7 @@
 		"Desc_SnowDispenser_C": {
 			"slug": "ficsmas-snow-dispenser",
 			"name": "FICSMAS Snow Dispenser",
-			"description": "Makes it snow!\nAttaches to Walls and ceilings.",
+			"description": "Dispenses a mixture of water, air, and liquid nitrogen, practically identical to actual snow. Can be attached to Walls and ceilings.",
 			"categories": [
 				"SC_Event_C'"
 			],
@@ -46434,7 +47857,7 @@
 		"Desc_TreeGiftProducer_C": {
 			"slug": "ficsmas-gift-tree",
 			"name": "FICSMAS Gift Tree",
-			"description": "It comes bearing gifts.\nProduces 15 Gifts per minute.",
+			"description": "A festively disguised production building. Reminder: Nothing is ever truly free.\nProduces 15 Gifts per minute.",
 			"categories": [
 				"SC_Event_C'"
 			],
