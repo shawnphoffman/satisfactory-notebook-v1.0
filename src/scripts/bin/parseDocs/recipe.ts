@@ -17,35 +17,6 @@ export default function parseRecipes(
 		mVariablePowerConsumptionFactor: string
 	}[]
 ): IAnyRecipeSchema[] {
-	const ignoredProducts = [
-		'Desc_Truck_C',
-		'Desc_FreightWagon_C',
-		'Desc_Locomotive_C',
-		'Desc_Tractor_C',
-		'Desc_Explorer_C',
-		'Desc_CyberWagon_C',
-	]
-
-	const ignored: string[] = [
-		'Desc_CandyCane_C',
-		'Desc_Gift_C',
-		'Desc_Snow_C',
-		'Desc_SnowballProjectile_C',
-		'Desc_XmasBall1_C',
-		'Desc_XmasBall2_C',
-		'Desc_XmasBall3_C',
-		'Desc_XmasBall4_C',
-		'Desc_XmasBallCluster_C',
-		'Desc_XmasBow_C',
-		'Desc_XmasBranch_C',
-		'Desc_XmasStar_C',
-		'Desc_XmasWreath_C',
-		'Desc_CandyCaneDecor_C',
-		'Desc_Snowman_C',
-		'Desc_WreathDecor_C',
-		'Desc_XmassTree_C',
-	]
-
 	const ignoredRecipes = [
 		'Recipe_JumpPadTilted_C',
 		'Recipe_JumpPad_C',
@@ -57,7 +28,7 @@ export default function parseRecipes(
 
 	const result: IAnyRecipeSchema[] = []
 
-	recipeLoop: for (const recipe of recipes) {
+	for (const recipe of recipes) {
 		if (ignoredRecipes.indexOf(recipe.ClassName) !== -1) {
 			continue
 		}
@@ -74,18 +45,6 @@ export default function parseRecipes(
 
 		const products = Arrays.ensureArray(Strings.unserializeDocs(recipe.mProduct)).map(parseItemAmount)
 		const ingredients = Arrays.ensureArray(Strings.unserializeDocs(recipe.mIngredients)).map(parseItemAmount)
-
-		for (const ingredient of ingredients) {
-			if (ignored.indexOf(ingredient.item) !== -1) {
-				continue recipeLoop
-			}
-		}
-
-		for (const product of products) {
-			if (ignoredProducts.indexOf(product.item) !== -1 || ignored.indexOf(product.item) !== -1) {
-				continue recipeLoop
-			}
-		}
 
 		// ignore converter recipes
 		// if (producedIn.indexOf('Desc_Converter_C') !== -1) {

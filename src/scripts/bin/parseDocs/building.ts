@@ -30,15 +30,11 @@ export default function parseBuildings(
 		'Build_JumpPadTilted_C',
 		'Build_JumpPad_C',
 		'Build_Stair_1b_C',
-		'Build_Snowman_C',
-		'Build_WreathDecor_C',
-		'Build_XmassLightsLine_C',
-		'Build_XmassTree_C',
-		'Build_CandyCaneDecor_C',
 		// Removed from the game but still in the docs
 		'Build_PillarTop_C', // merged into Big Pillar Support in Patch 0.5
 		'Build_Wall_Conveyor_8x4_04_C', // not unlockable since Patch 0.3
 		'Build_Wall_Conveyor_8x4_04_Steel_C',
+		'Build_SteelWall_8x4_C', // legacy duplicate of the steel Tilted Wall (4 m); its recipe has no producer
 	]
 
 	const wrongMapping: { [key: string]: string } = {
@@ -49,6 +45,8 @@ export default function parseBuildings(
 		Build_PowerPoleWallDouble_Mk2_C: 'Desc_PowerPoleWallDoubleMk2_C',
 		Build_PowerPoleWallDouble_Mk3_C: 'Desc_PowerPoleWallDoubleMk3_C',
 		Build_BlueprintDesigner_Mk3_C: 'Desc_BlueprintDesigner_MK3_C',
+		Build_XmassTree_C: 'Desc_XMassTree_C',
+		Build_XmassLightsLine_C: 'Desc_xmassLights_C',
 		// These descriptors have no Desc_ prefix in the docs
 		Build_Foundation_ConcretePolished_8x2_2_C: 'Foundation_ConcretePolished_8x2_C',
 		Build_Foundation_ConcretePolished_8x4_C: 'Foundation_ConcretePolished_8x4_C',

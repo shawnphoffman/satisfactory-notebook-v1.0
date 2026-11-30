@@ -427,6 +427,20 @@ for (const key in json.recipes) {
 	}
 }
 
+// A building is seasonal when its build recipe needs a seasonal (FICSMAS) item,
+// so it lands on /seasonal with the items instead of the main buildings page.
+for (const key in json.recipes) {
+	const recipe = json.recipes[key]
+	if (!recipe.forBuilding || !recipe.ingredients.some(ingredient => json.items[ingredient.item]?.seasonal)) {
+		continue
+	}
+	for (const product of recipe.products) {
+		if (json.buildings[product.item]) {
+			json.buildings[product.item].seasonal = true
+		}
+	}
+}
+
 // attach extractable resources instead of keeping empty array with "everything allowed"
 for (const minerKey in json.miners) {
 	if (json.miners[minerKey].allowedResources.length > 0) {

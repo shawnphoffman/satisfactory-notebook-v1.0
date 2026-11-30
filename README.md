@@ -2,7 +2,7 @@
 
 A printable A5 booklet of every Satisfactory item, recipe, building, generator, miner, resource, and schematic. Built with Next.js (App Router), Tailwind, and a static data pipeline that reads the game's own `Docs.json`.
 
-Game data is current as of **Satisfactory 1.2**: 195 items, 831 recipes, 544 buildings, and 462 schematics.
+Game data is current as of **Satisfactory 1.2**: 195 items, 865 recipes, 548 buildings, and 462 schematics.
 
 ![Sample print frame](docs/modframe.jpg)
 
@@ -46,7 +46,7 @@ The script will print:
    found: <path>/Docs.json (steam-macos|steam-windows|steam-linux|epic-windows)
 📄 Copying Docs.json → src/data/en-US.json
 🛠  Running parseDocs...
-   items: 195, recipes: 831, buildings: 544
+   items: 195, recipes: 865, buildings: 548
    ...
 🖼  Resolving icons against greeny/SatisfactoryTools...
    added: N, kept: M, missing: K
@@ -126,12 +126,12 @@ A major patch (1.2 was one) usually needs a few parser touch-ups on top of the d
 |---|---|
 | parseDocs ends with a red `NativeClass group(s) were not processed` list | Add each listed class to the switch in `src/scripts/bin/parseDocs.ts`. New buildables go in the big `parseBuildings` case; groups the notebook does not show (for example `FGCustomizationRecipe`) get an empty case. |
 | A building has no icon or no build recipe | Its `Build_` class name does not match its descriptor's name. Add the pair to `wrongMapping` in `src/scripts/bin/parseDocs/building.ts`. |
-| A FICSMAS or other event item shows on the main recipes page | Add its class name to the `seasonal` set in `src/scripts/bin/parseDocs/itemDescriptor.ts` so it moves to `/seasonal`. |
+| A FICSMAS or other event item shows on the main recipes page | Add its class name to the `seasonal` set in `src/scripts/bin/parseDocs/itemDescriptor.ts` so it moves to `/seasonal`. Buildings need no list: any building whose build recipe uses a seasonal item is tagged seasonal automatically. |
 | A new vehicle has no name or description | Add it to `vehicleMapping` in `src/scripts/bin/parseDocs.ts`. |
 
 Re-run `yarn bin:data` after any parser change (it regenerates the JSON from the existing `src/data/en-US.json` without touching the game install or icons), then commit the parser change together with the regenerated data.
 
-Buildables that are still in `Docs.json` but can no longer be built (Pillar Top, the two Perpendicular Wall Conveyors) are excluded through the `ignored` list in `building.ts` and `ignoredRecipes` in `src/scripts/bin/parseDocs/recipe.ts`. They have no icon in the game data, which is the usual sign of one.
+Buildables that are still in `Docs.json` but can no longer be built (Pillar Top, the two Perpendicular Wall Conveyors, a legacy steel Tilted Wall) are excluded through the `ignored` list in `building.ts` and `ignoredRecipes` in `src/scripts/bin/parseDocs/recipe.ts`. They have no icon in the game data, which is the usual sign of one.
 
 ## Print the booklet
 

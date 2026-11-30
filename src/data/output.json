@@ -4898,6 +4898,98 @@
 			],
 			"isVariablePower": false
 		},
+		"Recipe_CandyCaneBasher_C": {
+			"slug": "candy-cane-basher",
+			"name": "Candy Cane Basher",
+			"className": "Recipe_CandyCaneBasher_C",
+			"alternate": false,
+			"time": 80,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "BP_EquipmentDescriptorShockShank_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_CandyCane_C",
+					"amount": 25
+				},
+				{
+					"item": "Desc_Gift_C",
+					"amount": 15
+				}
+			],
+			"forBuilding": false,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": true,
+			"products": [
+				{
+					"item": "BP_EquipmentDescriptorCandyCane_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_CandyCaneDecor_C": {
+			"slug": "ficsmas-candy-cane",
+			"name": "FICSMAS Candy Cane",
+			"className": "Recipe_CandyCaneDecor_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_CandyCane_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_XmasBow_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_CandyCaneDecor_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_CandyCane_C": {
+			"slug": "candy-cane",
+			"name": "Candy Cane",
+			"className": "Recipe_CandyCane_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 3
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_CandyCane_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_ConstructorMk1_C"
+			],
+			"isVariablePower": false
+		},
 		"Recipe_CartridgeChaos_C": {
 			"slug": "turbo-rifle-ammo",
 			"name": "Turbo Rifle Ammo",
@@ -6602,6 +6694,32 @@
 			],
 			"isVariablePower": false
 		},
+		"Recipe_CyberWagon_C": {
+			"slug": "cyber-wagon",
+			"name": "Cyber Wagon",
+			"className": "Recipe_CyberWagon_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 10
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_CyberWagon_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_DarkEnergy_C": {
 			"slug": "dark-matter-residue",
 			"name": "Dark Matter Residue",
@@ -7220,6 +7338,44 @@
 			],
 			"isVariablePower": false
 		},
+		"Recipe_Explorer_C": {
+			"slug": "explorer",
+			"name": "Explorer",
+			"className": "Recipe_Explorer_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Motor_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 15
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Explorer_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_Fabric_C": {
 			"slug": "fabric",
 			"name": "Fabric",
@@ -7593,6 +7749,102 @@
 			],
 			"producedIn": [
 				"Desc_ManufacturerMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_Fireworks_01_C": {
+			"slug": "sweet-fireworks",
+			"name": "Sweet Fireworks",
+			"className": "Recipe_Fireworks_01_C",
+			"alternate": false,
+			"time": 24,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBranch_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_CandyCane_C",
+					"amount": 3
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": true,
+			"products": [
+				{
+					"item": "Desc_Fireworks_Projectile_01_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_AssemblerMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_Fireworks_02_C": {
+			"slug": "fancy-fireworks",
+			"name": "Fancy Fireworks",
+			"className": "Recipe_Fireworks_02_C",
+			"alternate": false,
+			"time": 24,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBranch_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_XmasBow_C",
+					"amount": 3
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": true,
+			"products": [
+				{
+					"item": "Desc_Fireworks_Projectile_02_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_AssemblerMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_Fireworks_03_C": {
+			"slug": "sparkly-fireworks",
+			"name": "Sparkly Fireworks",
+			"className": "Recipe_Fireworks_03_C",
+			"alternate": false,
+			"time": 24,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBranch_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Snow_C",
+					"amount": 2
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": true,
+			"products": [
+				{
+					"item": "Desc_Fireworks_Projectile_03_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_AssemblerMk1_C"
 			],
 			"isVariablePower": false
 		},
@@ -8408,6 +8660,40 @@
 			"products": [
 				{
 					"item": "Desc_FrackingSmasher_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_FreightWagon_C": {
+			"slug": "freight-car",
+			"name": "Freight Car",
+			"className": "Recipe_FreightWagon_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 10
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_FreightWagon_C",
 					"amount": 1
 				}
 			],
@@ -10802,6 +11088,48 @@
 			"producedIn": [
 				"Desc_OilRefinery_C"
 			],
+			"isVariablePower": false
+		},
+		"Recipe_Locomotive_C": {
+			"slug": "electric-locomotive",
+			"name": "Electric Locomotive",
+			"className": "Recipe_Locomotive_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Motor_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Wire_C",
+					"amount": 50
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Locomotive_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
 			"isVariablePower": false
 		},
 		"Recipe_LookoutTower_C": {
@@ -19443,6 +19771,172 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_SnowCannon_C": {
+			"slug": "ficsmas-snow-cannon",
+			"name": "FICSMAS Snow Cannon",
+			"className": "Recipe_SnowCannon_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBow_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_Snow_C",
+					"amount": 100
+				},
+				{
+					"item": "Desc_XmasBall3_C",
+					"amount": 20
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_SnowCannon_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_SnowDispenser_C": {
+			"slug": "ficsmas-snow-dispenser",
+			"name": "FICSMAS Snow Dispenser",
+			"className": "Recipe_SnowDispenser_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_CandyCane_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_Snow_C",
+					"amount": 100
+				},
+				{
+					"item": "Desc_XmasBall4_C",
+					"amount": 20
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_SnowDispenser_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_Snow_C": {
+			"slug": "ficsmas-actual-snow",
+			"name": "FICSMAS Actual Snow",
+			"className": "Recipe_Snow_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 5
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Snow_C",
+					"amount": 2
+				}
+			],
+			"producedIn": [
+				"Desc_ConstructorMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_Snowball_C": {
+			"slug": "snowball",
+			"name": "Snowball",
+			"className": "Recipe_Snowball_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Snow_C",
+					"amount": 3
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_SnowballProjectile_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_ConstructorMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_Snowman_C": {
+			"slug": "ficsmas-snowman",
+			"name": "FICSMAS Snowman",
+			"className": "Recipe_Snowman_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Snow_C",
+					"amount": 50
+				},
+				{
+					"item": "Desc_CandyCane_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_XmasBow_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_XmasBall1_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_XmasBall2_C",
+					"amount": 2
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Snowman_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_SpaceElevatorPart_10_C": {
 			"slug": "biochemical-sculptor",
 			"name": "Biochemical Sculptor",
@@ -21727,6 +22221,40 @@
 			"minPower": 100,
 			"maxPower": 400
 		},
+		"Recipe_Tractor_C": {
+			"slug": "tractor",
+			"name": "Tractor",
+			"className": "Recipe_Tractor_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 10
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Tractor_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_TradingPost_C": {
 			"slug": "the-hub",
 			"name": "The HUB",
@@ -21935,6 +22463,44 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_TreeGiftProducer_C": {
+			"slug": "ficsmas-gift-tree",
+			"name": "FICSMAS Gift Tree",
+			"className": "Recipe_TreeGiftProducer_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 50
+				},
+				{
+					"item": "Desc_XmasBranch_C",
+					"amount": 100
+				},
+				{
+					"item": "Desc_XmasBall1_C",
+					"amount": 30
+				},
+				{
+					"item": "Desc_XmasBall2_C",
+					"amount": 30
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_TreeGiftProducer_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_TruckStation_C": {
 			"slug": "truck-station",
 			"name": "Truck Station",
@@ -21963,6 +22529,44 @@
 			"products": [
 				{
 					"item": "Desc_TruckStation_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_Truck_C": {
+			"slug": "truck",
+			"name": "Truck",
+			"className": "Recipe_Truck_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Motor_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 50
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Truck_C",
 					"amount": 1
 				}
 			],
@@ -24708,6 +25312,70 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_WreathDecor_C": {
+			"slug": "ficsmas-decoration",
+			"name": "FICSMAS Decoration",
+			"className": "Recipe_WreathDecor_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasWreath_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_XmasBow_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_WreathDecor_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_XMassTree_C": {
+			"slug": "giant-ficsmas-tree",
+			"name": "Giant FICSMAS Tree",
+			"className": "Recipe_XMassTree_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBranch_C",
+					"amount": 100
+				},
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 50
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 500
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XMassTree_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_XenoBasher_C": {
 			"slug": "xeno-basher",
 			"name": "Xeno-Basher",
@@ -24784,6 +25452,382 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_XmasBall1_C": {
+			"slug": "red-ficsmas-ornament",
+			"name": "Red FICSMAS Ornament",
+			"className": "Recipe_XmasBall1_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasBall1_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_SmelterMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_XmasBall2_C": {
+			"slug": "blue-ficsmas-ornament",
+			"name": "Blue FICSMAS Ornament",
+			"className": "Recipe_XmasBall2_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasBall2_C",
+					"amount": 2
+				}
+			],
+			"producedIn": [
+				"Desc_SmelterMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_XmasBall3_C": {
+			"slug": "copper-ficsmas-ornament",
+			"name": "Copper FICSMAS Ornament",
+			"className": "Recipe_XmasBall3_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBall1_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 2
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasBall3_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_FoundryMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_XmasBall4_C": {
+			"slug": "iron-ficsmas-ornament",
+			"name": "Iron FICSMAS Ornament",
+			"className": "Recipe_XmasBall4_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBall2_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 3
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasBall4_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_FoundryMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_XmasBallCluster_C": {
+			"slug": "ficsmas-ornament-bundle",
+			"name": "FICSMAS Ornament Bundle",
+			"className": "Recipe_XmasBallCluster_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBall3_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_XmasBall4_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasBallCluster_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_AssemblerMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_XmasBow_C": {
+			"slug": "ficsmas-bow",
+			"name": "FICSMAS Bow",
+			"className": "Recipe_XmasBow_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 2
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasBow_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_ConstructorMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_XmasBranch_C": {
+			"slug": "ficsmas-tree-branch",
+			"name": "FICSMAS Tree Branch",
+			"className": "Recipe_XmasBranch_C",
+			"alternate": false,
+			"time": 6,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasBranch_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_ConstructorMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_XmasDataCartridge1_C": {
+			"slug": "ficsmas-data-cartridge-day-1",
+			"name": "FICSMAS Data Cartridge Day 1",
+			"className": "Recipe_XmasDataCartridge1_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": false,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": true,
+			"products": [
+				{
+					"item": "Desc_XmasDataCartridge1_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_XmasDataCartridge2_C": {
+			"slug": "ficsmas-data-cartridge-day-4",
+			"name": "FICSMAS Data Cartridge Day 4",
+			"className": "Recipe_XmasDataCartridge2_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 4
+				}
+			],
+			"forBuilding": false,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": true,
+			"products": [
+				{
+					"item": "Desc_XmasDataCartridge2_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_XmasDataCartridge3_C": {
+			"slug": "ficsmas-data-cartridge-day-8",
+			"name": "FICSMAS Data Cartridge Day 8",
+			"className": "Recipe_XmasDataCartridge3_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 8
+				}
+			],
+			"forBuilding": false,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": true,
+			"products": [
+				{
+					"item": "Desc_XmasDataCartridge3_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_XmasDataCartridge4_C": {
+			"slug": "ficsmas-data-cartridge-day-14",
+			"name": "FICSMAS Data Cartridge Day 14",
+			"className": "Recipe_XmasDataCartridge4_C",
+			"alternate": false,
+			"time": 12,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Gift_C",
+					"amount": 14
+				}
+			],
+			"forBuilding": false,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": true,
+			"products": [
+				{
+					"item": "Desc_XmasDataCartridge4_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_XmasStar_C": {
+			"slug": "ficsmas-wonder-star",
+			"name": "FICSMAS Wonder Star",
+			"className": "Recipe_XmasStar_C",
+			"alternate": false,
+			"time": 60,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasWreath_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_CandyCane_C",
+					"amount": 20
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasStar_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [
+				"Desc_AssemblerMk1_C"
+			],
+			"isVariablePower": false
+		},
+		"Recipe_XmasWreath_C": {
+			"slug": "ficsmas-wreath",
+			"name": "FICSMAS Wreath",
+			"className": "Recipe_XmasWreath_C",
+			"alternate": false,
+			"time": 60,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_XmasBranch_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_XmasBallCluster_C",
+					"amount": 6
+				}
+			],
+			"forBuilding": false,
+			"inMachine": true,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_XmasWreath_C",
+					"amount": 2
+				}
+			],
+			"producedIn": [
+				"Desc_AssemblerMk1_C"
+			],
+			"isVariablePower": false
+		},
 		"Recipe_ZipLine_C": {
 			"slug": "zipline",
 			"name": "Zipline",
@@ -24816,6 +25860,36 @@
 			"products": [
 				{
 					"item": "BP_EqDescZipLine_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_xmassLights_C": {
+			"slug": "ficsmas-power-light",
+			"name": "FICSMAS Power Light",
+			"className": "Recipe_xmassLights_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Cable_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_XmasBallCluster_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_xmassLights_C",
 					"amount": 1
 				}
 			],
@@ -41515,6 +42589,23 @@
 				"height": 0
 			}
 		},
+		"Desc_CandyCaneDecor_C": {
+			"slug": "ficsmas-candy-cane",
+			"name": "FICSMAS Candy Cane",
+			"description": "A giant Candy Cane decoration.\n\n- Not for consumption.\n- Do not inhale close to it without appropriate protection.\n- Do not put in your eyes.\n- Keep away from overly curious wildlife.",
+			"categories": [
+				"SC_Event_C"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_CandyCaneDecor_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			},
+			"seasonal": true
+		},
 		"Desc_CatwalkCross_C": {
 			"slug": "catwalk-intersection",
 			"name": "Catwalk Intersection",
@@ -47699,7 +48790,8 @@
 				"width": 0,
 				"length": 0,
 				"height": 0
-			}
+			},
+			"seasonal": true
 		},
 		"Desc_SnowDispenser_C": {
 			"slug": "ficsmas-snow-dispenser",
@@ -47715,7 +48807,25 @@
 				"width": 0,
 				"length": 0,
 				"height": 0
-			}
+			},
+			"seasonal": true
+		},
+		"Desc_Snowman_C": {
+			"slug": "ficsmas-snowman",
+			"name": "FICSMAS Snowman",
+			"description": "The closest thing you'll get to having a friend.",
+			"categories": [
+				"SC_Event_C"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Snowman_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			},
+			"seasonal": true
 		},
 		"Desc_SpaceElevator_C": {
 			"slug": "space-elevator",
@@ -48198,22 +49308,6 @@
 				"width": 8,
 				"length": 0,
 				"height": 1
-			}
-		},
-		"Desc_SteelWall_8x4_C": {
-			"slug": "tilted-wall-(4-m)-steel",
-			"name": "Tilted Wall (4 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
-			"categories": [
-				"SC_Walls_C"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_SteelWall_8x4_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 4
 			}
 		},
 		"Desc_SteelWall_8x4_Gate_01_C": {
@@ -48703,7 +49797,8 @@
 				"width": 0,
 				"length": 0,
 				"height": 0
-			}
+			},
+			"seasonal": true
 		},
 		"Desc_TruckStation_C": {
 			"slug": "truck-station",
@@ -48919,7 +50014,7 @@
 			}
 		},
 		"Desc_WallSet_Steel_Angular_8x4_C": {
-			"slug": "tilted-wall-(4-m)-steel-1",
+			"slug": "tilted-wall-(4-m)-steel",
 			"name": "Tilted Wall (4 m)",
 			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
 			"categories": [
@@ -50088,6 +51183,61 @@
 				"length": 0,
 				"height": 0
 			}
+		},
+		"Desc_WreathDecor_C": {
+			"slug": "ficsmas-decoration",
+			"name": "FICSMAS Decoration",
+			"description": "A wreath woven from dead plants to bring that holiday spirit to your Walls.",
+			"categories": [
+				"SC_Event_C"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_WreathDecor_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			},
+			"seasonal": true
+		},
+		"Desc_XMassTree_C": {
+			"slug": "giant-ficsmas-tree",
+			"name": "Giant FICSMAS Tree",
+			"description": "Decorate this unique one-of-a-kind tree by progressing through the FICSMAS Holiday Event in the MAM.",
+			"categories": [
+				"SC_Event_C"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_XMassTree_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			},
+			"seasonal": true
+		},
+		"Desc_xmassLights_C": {
+			"slug": "ficsmas-power-light",
+			"name": "FICSMAS Power Light",
+			"description": "A more festive take on the Power Line.",
+			"categories": [
+				"SC_Event_C"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_xmassLights_C",
+			"metadata": {
+				"lengthPerCost": 2500,
+				"firstPieceCostMultiplier": 1,
+				"maxLength": 10000
+			},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			},
+			"seasonal": true
 		},
 		"Foundation_ConcretePolished_8x2_C": {
 			"slug": "foundation-(2-m)-polished",

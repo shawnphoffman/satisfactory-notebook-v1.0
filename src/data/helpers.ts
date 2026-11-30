@@ -1,6 +1,7 @@
 import Fraction from 'fraction.js'
 
 import data from '@/data/output.json'
+import { IBuildingSchema } from '@/scripts/bin/schema/IBuildingSchema'
 import { IAnyRecipeSchema } from '@/scripts/bin/schema/IRecipeSchema'
 
 // TODO Make all of these static data
@@ -90,12 +91,12 @@ const recipesByProduct = (() => {
 export const getRecipesForItem = (item: string) => recipesByProduct.get(item) ?? []
 
 /** Buildings that have at least one recipe producing them. */
-export const buildingsWithRecipes = () => {
+export const buildingsWithRecipes = (): IBuildingSchema[] => {
 	const produced = new Set<string>()
 	for (const recipe of Object.values(data.recipes)) {
 		for (const product of recipe.products) {
 			if (product.item in data.buildings) produced.add(product.item)
 		}
 	}
-	return Object.values(data.buildings).filter(b => produced.has(b.className))
+	return (Object.values(data.buildings) as IBuildingSchema[]).filter(b => produced.has(b.className))
 }

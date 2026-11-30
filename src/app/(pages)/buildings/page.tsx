@@ -4,7 +4,9 @@ import Building from '@/components/Building'
 import { buildingsWithRecipes } from '@/data/helpers'
 
 export default async function Buildings() {
-	const buildings = buildingsWithRecipes().sort((a, b) => a.name.localeCompare(b.name))
+	const buildings = buildingsWithRecipes()
+		.filter(building => !building.seasonal)
+		.sort((a, b) => a.name.localeCompare(b.name))
 	return (
 		<>
 			<main id="content">

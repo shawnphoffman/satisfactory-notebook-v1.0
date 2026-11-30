@@ -10,6 +10,7 @@ export interface IBuildingSchema {
 	buildMenuPriority: number | null
 	metadata: IBuildingMetadataSchema
 	size: ISizeSchema
+	seasonal?: boolean
 }
 
 export interface IManufacturerSchema extends IBuildingSchema {
