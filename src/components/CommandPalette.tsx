@@ -6,8 +6,8 @@ import { Command } from 'cmdk'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import data from '@/data/output.json'
 import { buildingsWithRecipes } from '@/data/helpers'
+import data from '@/data/output.json'
 
 import ItemImage from './ItemImage'
 
