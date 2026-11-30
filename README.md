@@ -2,6 +2,8 @@
 
 A printable A5 booklet of every Satisfactory item, recipe, building, generator, miner, resource, and schematic. Built with Next.js (App Router), Tailwind, and a static data pipeline that reads the game's own `Docs.json`.
 
+Game data is current as of **Satisfactory 1.2**: 195 items, 833 recipes, 547 buildings, and 462 schematics.
+
 ![Sample print frame](docs/modframe.jpg)
 
 ## Run
@@ -44,7 +46,7 @@ The script will print:
    found: <path>/Docs.json (steam-macos|steam-windows|steam-linux|epic-windows)
 📄 Copying Docs.json → src/data/en-US.json
 🛠  Running parseDocs...
-   items: 174, recipes: 801, buildings: 514
+   items: 195, recipes: 833, buildings: 547
    ...
 🖼  Resolving icons against greeny/SatisfactoryTools...
    added: N, kept: M, missing: K
@@ -116,6 +118,21 @@ git commit -m "chore(data): refresh to Satisfactory <version>"
 
 `src/data/en-US.json`, `src/data/output.json`, `src/data/imageMapping.json`, and `public/images/` are the only files that should appear in the diff for a normal refresh. If a code file shows up, parseDocs picked up a new NativeClass that needs wiring (see `src/scripts/bin/parseDocs.ts`'s switch statement).
 
+### When a patch adds new content
+
+A major patch (1.2 was one) usually needs a few parser touch-ups on top of the data refresh. Check each of these after running it:
+
+| Symptom | Fix |
+|---|---|
+| parseDocs ends with a red `NativeClass group(s) were not processed` list | Add each listed class to the switch in `src/scripts/bin/parseDocs.ts`. New buildables go in the big `parseBuildings` case; groups the notebook does not show (for example `FGCustomizationRecipe`) get an empty case. |
+| A building has no icon or no build recipe | Its `Build_` class name does not match its descriptor's name. Add the pair to `wrongMapping` in `src/scripts/bin/parseDocs/building.ts`. |
+| A FICSMAS or other event item shows on the main recipes page | Add its class name to the `seasonal` set in `src/scripts/bin/parseDocs/itemDescriptor.ts` so it moves to `/seasonal`. |
+| A new vehicle has no name or description | Add it to `vehicleMapping` in `src/scripts/bin/parseDocs.ts`. |
+
+Re-run `yarn bin:data` after any parser change (it regenerates the JSON from the existing `src/data/en-US.json` without touching the game install or icons), then commit the parser change together with the regenerated data.
+
+Three buildings have no icon in the game's own data and render without one: Pillar Top and the two Perpendicular Wall Conveyors.
+
 ## Print the booklet
 
 The site is designed to print to A5 pages with 1mm margins.
@@ -156,8 +173,8 @@ public/images/*.png|webp|avif ← icons pulled from greeny + sharp-optimized
 
 ## Project structure
 
-- `src/app/(pages)/` - the App Router routes: `/`, `/item/[className]`, `/building/[className]`, `/printables`, `/temp` (theme preview, dev only)
-- `src/components/` - `Item`, `Recipe`, `RecipePart`, `Fraction`, `ItemImage`, `CommandPalette`, `Sidebar/`
+- `src/app/(pages)/` - the App Router routes: `/`, `/buildings`, `/seasonal`, `/item/[className]`, `/building/[className]`, `/printables`, `/temp` (theme preview, dev only)
+- `src/components/` - `Item`, `Building`, `Recipe`, `RecipePart`, `Fraction`, `ItemImage`, `CommandPalette`, `Sidebar/`
 - `src/data/` - generated `output.json`, `imageMapping.json`, plus `helpers.ts` (lookups + production-rate math)
 - `src/scripts/bin/parseDocs.ts` - the Docs.json → output.json transformer (exported as `runParseDocs`)
 - `src/scripts/refresh/` - the `yarn data:refresh` entry point and helpers (`detectInstall`, `iconResolver`, `greenyMirror`)
