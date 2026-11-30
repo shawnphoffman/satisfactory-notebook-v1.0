@@ -52,7 +52,7 @@ export default function parseItemDescriptors(
 				slug: Strings.webalize(item.mDisplayName),
 				className: item.ClassName,
 				name: item.mDisplayName,
-				sinkPoints: parseInt(item.mResourceSinkPoints),
+				sinkPoints: parseInt(item.mResourceSinkPoints) || 0,
 				description: (item.mDescription || '').replace(/\r\n/gi, '\n'),
 				stackSize: Strings.stackSizeFromEnum(item.mStackSize),
 				energyValue: parseFloat(item.mEnergyValue),

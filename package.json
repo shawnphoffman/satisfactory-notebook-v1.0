@@ -30,7 +30,6 @@
     "@eslint/eslintrc": "^3.2.0",
     "@eslint/js": "^9.18.0",
     "@playwright/test": "^1.49.1",
-    "@shawnphoffman/prettier-config": "^1.0.1",
     "@types/node": "^22.10.5",
     "@types/react": "^19.0.7",
     "@types/react-dom": "^19.0.3",
@@ -47,5 +46,11 @@
     "typescript": "^5.7.3",
     "vitest": "^2.1.8"
   },
-  "prettier": "@shawnphoffman/prettier-config"
+  "prettier": {
+    "useTabs": true,
+    "semi": false,
+    "singleQuote": true,
+    "arrowParens": "avoid",
+    "printWidth": 150
+  }
 }

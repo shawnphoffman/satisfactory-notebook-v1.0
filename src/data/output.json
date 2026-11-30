@@ -4328,6 +4328,32 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_Beam_Cross_C": {
+			"slug": "cross-beam",
+			"name": "Cross Beam",
+			"className": "Recipe_Beam_Cross_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 1
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Beam_Cross_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_Beam_H_C": {
 			"slug": "h-beam",
 			"name": "H-Beam",
@@ -7690,6 +7716,82 @@
 			"producedIn": [
 				"Desc_ConstructorMk1_C"
 			],
+			"isVariablePower": false
+		},
+		"Recipe_FluidTruckStation_C": {
+			"slug": "fluid-truck-station",
+			"name": "Fluid Truck Station",
+			"className": "Recipe_FluidTruckStation_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_Stator_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 50
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_FluidTruckStation_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_FluidTruck_C": {
+			"slug": "fluid-truck",
+			"name": "Fluid Truck",
+			"className": "Recipe_FluidTruck_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Motor_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 50
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_FluidTruck_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
 			"isVariablePower": false
 		},
 		"Recipe_FoundationGlass_01_C": {
@@ -12590,6 +12692,32 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_PipelineJunction_T_C": {
+			"slug": "pipeline-t-junction",
+			"name": "Pipeline T-Junction",
+			"className": "Recipe_PipelineJunction_T_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 5
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_PipelineJunction_T_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_PipelineMK2_C": {
 			"slug": "pipeline-mk-2",
 			"name": "Pipeline Mk.2",
@@ -12928,6 +13056,44 @@
 			"products": [
 				{
 					"item": "BP_ItemDescriptorPortableMiner_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_PortalPotty_C": {
+			"slug": "spwn",
+			"name": "SPWN",
+			"className": "Recipe_PortalPotty_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_GenericBiomass_C",
+					"amount": 100
+				},
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 20
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_PortalPotty_C",
 					"amount": 1
 				}
 			],
@@ -20240,6 +20406,66 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
+		"Recipe_Stairs_Left_01_C": {
+			"slug": "stairs-left",
+			"name": "Stairs Left",
+			"className": "Recipe_Stairs_Left_01_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 3
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Stairs_Left_01_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_Stairs_Right_01_C": {
+			"slug": "stairs-right",
+			"name": "Stairs Right",
+			"className": "Recipe_Stairs_Right_01_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 3
+				}
+			],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_Stairs_Right_01_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
 		"Recipe_StandaloneWidgetSign_Huge_C": {
 			"slug": "large-billboard",
 			"name": "Large Billboard",
@@ -22264,6 +22490,111 @@
 			"products": [
 				{
 					"item": "Desc_Valve_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_VehiclePath_Explorer_C": {
+			"slug": "explorer-vehicle-path",
+			"name": "Explorer Vehicle Path",
+			"className": "Recipe_VehiclePath_Explorer_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_VehiclePath_Explorer_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_VehiclePath_FactoryCart_C": {
+			"slug": "factory-cart-vehicle-path",
+			"name": "Factory Cart Vehicle Path",
+			"className": "Recipe_VehiclePath_FactoryCart_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_VehiclePath_FactoryCart_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_VehiclePath_Tractor_C": {
+			"slug": "tractor-vehicle-path",
+			"name": "Tractor Vehicle Path",
+			"className": "Recipe_VehiclePath_Tractor_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_VehiclePath_Tractor_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_VehiclePath_Truck_C": {
+			"slug": "truck-vehicle-path",
+			"name": "Truck Vehicle Path",
+			"className": "Recipe_VehiclePath_Truck_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_VehiclePath_Truck_C",
+					"amount": 1
+				}
+			],
+			"producedIn": [],
+			"isVariablePower": false
+		},
+		"Recipe_VehiclePath_Universal_C": {
+			"slug": "universal-vehicle-path",
+			"name": "Universal Vehicle Path",
+			"className": "Recipe_VehiclePath_Universal_C",
+			"alternate": false,
+			"time": 1,
+			"manualTimeMultiplier": 1,
+			"ingredients": [],
+			"forBuilding": true,
+			"inMachine": false,
+			"inHand": false,
+			"inWorkshop": false,
+			"products": [
+				{
+					"item": "Desc_VehiclePath_Universal_C",
 					"amount": 1
 				}
 			],
@@ -27786,6 +28117,74 @@
 			},
 			"seasonal": true
 		},
+		"Desc_XmasDataCartridge1_C": {
+			"slug": "ficsmas-data-cartridge-day-1",
+			"className": "Desc_XmasDataCartridge1_C",
+			"name": "FICSMAS Data Cartridge Day 1",
+			"sinkPoints": 0,
+			"description": "FICSMAS Data Cartridge Day 1, used to progress FICSMAS MAM research.",
+			"stackSize": 1,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			}
+		},
+		"Desc_XmasDataCartridge2_C": {
+			"slug": "ficsmas-data-cartridge-day-4",
+			"className": "Desc_XmasDataCartridge2_C",
+			"name": "FICSMAS Data Cartridge Day 4",
+			"sinkPoints": 0,
+			"description": "FICSMAS Data Cartridge Day 4, used to progress FICSMAS MAM research.",
+			"stackSize": 1,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			}
+		},
+		"Desc_XmasDataCartridge3_C": {
+			"slug": "ficsmas-data-cartridge-day-8",
+			"className": "Desc_XmasDataCartridge3_C",
+			"name": "FICSMAS Data Cartridge Day 8",
+			"sinkPoints": 0,
+			"description": "FICSMAS Data Cartridge Day 8, used to progress FICSMAS MAM research.",
+			"stackSize": 1,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			}
+		},
+		"Desc_XmasDataCartridge4_C": {
+			"slug": "ficsmas-data-cartridge-day-14",
+			"className": "Desc_XmasDataCartridge4_C",
+			"name": "FICSMAS Data Cartridge Day 14",
+			"sinkPoints": 0,
+			"description": "FICSMAS Data Cartridge Day 14, used to progress FICSMAS MAM research.",
+			"stackSize": 1,
+			"energyValue": 0,
+			"radioactiveDecay": 0,
+			"liquid": false,
+			"fluidColor": {
+				"r": 255,
+				"g": 255,
+				"b": 255,
+				"a": 0
+			}
+		},
 		"Desc_XmasStar_C": {
 			"slug": "ficsmas-wonder-star",
 			"className": "Desc_XmasStar_C",
@@ -28509,6 +28908,39 @@
 			"alternate": false,
 			"mam": false
 		},
+		"Research_Alien_PortalPotty_C": {
+			"className": "Research_Alien_PortalPotty_C",
+			"name": "SPWN",
+			"slug": "spwn-1",
+			"tier": 0,
+			"cost": [
+				{
+					"item": "Desc_WAT2_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_SAMFluctuator_C",
+					"amount": 11
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 20
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [
+					"Recipe_PortalPotty_C'"
+				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_MAM",
+			"time": 3,
+			"alternate": false,
+			"mam": false
+		},
 		"Research_Alien_PowerBooster_C": {
 			"className": "Research_Alien_PowerBooster_C",
 			"name": "Power Augmenter",
@@ -28992,6 +29424,37 @@
 				"recipes": [
 					"Recipe_PriorityPowerSwitch_C'"
 				],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_MAM",
+			"time": 3,
+			"alternate": false,
+			"mam": false
+		},
+		"Research_Caterium_5_2_C": {
+			"className": "Research_Caterium_5_2_C",
+			"name": "Upgraded Power Connectors",
+			"slug": "upgraded-power-connectors",
+			"tier": 3,
+			"cost": [
+				{
+					"item": "Desc_Computer_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_HighSpeedConnector_C",
+					"amount": 50
+				},
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 500
+				}
+			],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
 				"scannerResources": [],
 				"giveItems": []
 			},
@@ -29944,7 +30407,8 @@
 			"unlock": {
 				"inventorySlots": 0,
 				"recipes": [
-					"Recipe_Explorer_C'"
+					"Recipe_Explorer_C'",
+					"Recipe_VehiclePath_Explorer_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -30922,7 +31386,8 @@
 				"recipes": [
 					"Recipe_Beam_Concrete_C'",
 					"Recipe_Beam_H_C'",
-					"Recipe_Beam_Shelf_C'"
+					"Recipe_Beam_Shelf_C'",
+					"Recipe_Beam_Cross_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -31586,7 +32051,7 @@
 		"ResourceSink_ConveyorMonitor_C": {
 			"className": "ResourceSink_ConveyorMonitor_C",
 			"name": "Conveyor Throughput Monitor",
-			"slug": "conveyor-throughput-monitor",
+			"slug": "conveyor-throughput-monitor-1",
 			"tier": 1,
 			"cost": [
 				{
@@ -32531,7 +32996,8 @@
 			"unlock": {
 				"inventorySlots": 0,
 				"recipes": [
-					"Recipe_FactoryCart_C'"
+					"Recipe_FactoryCart_C'",
+					"Recipe_VehiclePath_FactoryCart_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -33911,7 +34377,7 @@
 		"ResourceSink_PersonnelElevator_C": {
 			"className": "ResourceSink_PersonnelElevator_C",
 			"name": "Personnel Elevator",
-			"slug": "personnel-elevator",
+			"slug": "personnel-elevator-1",
 			"tier": 1,
 			"cost": [
 				{
@@ -34707,7 +35173,7 @@
 		"ResourceSink_StackableShelf_C": {
 			"className": "ResourceSink_StackableShelf_C",
 			"name": "Basic Shelf Unit",
-			"slug": "basic-shelf-unit",
+			"slug": "basic-shelf-unit-1",
 			"tier": 1,
 			"cost": [
 				{
@@ -35757,6 +36223,7 @@
 					"Recipe_Pipeline_C'",
 					"Recipe_PipeSupport_C'",
 					"Recipe_PipelineJunction_Cross_C'",
+					"Recipe_PipelineJunction_T_C'",
 					"Recipe_PipelinePump_C'",
 					"Recipe_PipeStorageTank_C'"
 				],
@@ -35835,7 +36302,9 @@
 				"inventorySlots": 3,
 				"recipes": [
 					"Recipe_Tractor_C'",
-					"Recipe_TruckStation_C'"
+					"Recipe_TruckStation_C'",
+					"Recipe_VehiclePath_Tractor_C'",
+					"Recipe_VehiclePath_Universal_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -36301,7 +36770,10 @@
 				"recipes": [
 					"Recipe_ConveyorBeltMk4_C'",
 					"Recipe_ConveyorLiftMk4_C'",
-					"Recipe_Truck_C'"
+					"Recipe_Truck_C'",
+					"Recipe_FluidTruck_C'",
+					"Recipe_FluidTruckStation_C'",
+					"Recipe_VehiclePath_Truck_C'"
 				],
 				"scannerResources": [],
 				"giveItems": []
@@ -39618,10 +40090,46 @@
 			"alternate": false,
 			"mam": false
 		},
+		"Schematic_Helmet_Coffee_C": {
+			"className": "Schematic_Helmet_Coffee_C",
+			"name": "",
+			"slug": "-1",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
 		"Schematic_Helmet_Default_C": {
 			"className": "Schematic_Helmet_Default_C",
 			"name": "Standard FICSIT Helmet",
 			"slug": "standard-ficsit-helmet",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Helmet_Doggo_C": {
+			"className": "Schematic_Helmet_Doggo_C",
+			"name": "",
+			"slug": "-2",
 			"tier": 0,
 			"cost": [],
 			"unlock": {
@@ -39658,6 +40166,24 @@
 			"className": "Schematic_Helmet_Golden_C",
 			"name": "Golden Helmet",
 			"slug": "golden-helmet",
+			"tier": 0,
+			"cost": [],
+			"unlock": {
+				"inventorySlots": 0,
+				"recipes": [],
+				"scannerResources": [],
+				"giveItems": []
+			},
+			"requiredSchematics": [],
+			"type": "EST_Customization",
+			"time": 600,
+			"alternate": false,
+			"mam": false
+		},
+		"Schematic_Helmet_Mecha_C": {
+			"className": "Schematic_Helmet_Mecha_C",
+			"name": "",
+			"slug": "-3",
 			"tier": 0,
 			"cost": [],
 			"unlock": {
@@ -40678,6 +41204,22 @@
 				"height": 0
 			}
 		},
+		"Desc_Barrier_Corner_C": {
+			"slug": "corner-road-barrier",
+			"name": "Corner Road Barrier",
+			"description": "Creates a safer and more efficient working environment.",
+			"categories": [
+				"SC_Attach_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Barrier_Corner_C",
+			"metadata": {},
+			"size": {
+				"width": null,
+				"length": null,
+				"height": 0
+			}
+		},
 		"Desc_Barrier_Low_01_C": {
 			"slug": "low-barrier",
 			"name": "Low Barrier",
@@ -40720,6 +41262,8 @@
 			"buildMenuPriority": null,
 			"className": "Desc_Beam_C",
 			"metadata": {
+				"lengthPerCost": 400,
+				"firstPieceCostMultiplier": 1,
 				"maxLength": 4000
 			},
 			"size": {
@@ -40738,6 +41282,8 @@
 			"buildMenuPriority": null,
 			"className": "Desc_Beam_Cable_C",
 			"metadata": {
+				"lengthPerCost": 400,
+				"firstPieceCostMultiplier": 1,
 				"maxLength": 4000
 			},
 			"size": {
@@ -40756,6 +41302,8 @@
 			"buildMenuPriority": null,
 			"className": "Desc_Beam_Cable_Cluster_C",
 			"metadata": {
+				"lengthPerCost": 400,
+				"firstPieceCostMultiplier": 1,
 				"maxLength": 4000
 			},
 			"size": {
@@ -40774,6 +41322,8 @@
 			"buildMenuPriority": null,
 			"className": "Desc_Beam_Concrete_C",
 			"metadata": {
+				"lengthPerCost": 400,
+				"firstPieceCostMultiplier": 1,
 				"maxLength": 4000
 			},
 			"size": {
@@ -40814,6 +41364,26 @@
 				"height": 0
 			}
 		},
+		"Desc_Beam_Cross_C": {
+			"slug": "cross-beam",
+			"name": "Cross Beam",
+			"description": "Snaps to other Beams and various other structural buildings.\nBeams support multiple build modes for different use cases.",
+			"categories": [
+				"SC_Beams_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Beam_Cross_C",
+			"metadata": {
+				"lengthPerCost": 400,
+				"firstPieceCostMultiplier": 1,
+				"maxLength": 4000
+			},
+			"size": {
+				"width": 1,
+				"length": 1,
+				"height": 0
+			}
+		},
 		"Desc_Beam_H_C": {
 			"slug": "h-beam",
 			"name": "H-Beam",
@@ -40824,6 +41394,8 @@
 			"buildMenuPriority": null,
 			"className": "Desc_Beam_H_C",
 			"metadata": {
+				"lengthPerCost": 400,
+				"firstPieceCostMultiplier": 1,
 				"maxLength": 4000
 			},
 			"size": {
@@ -40842,6 +41414,8 @@
 			"buildMenuPriority": null,
 			"className": "Desc_Beam_Painted_C",
 			"metadata": {
+				"lengthPerCost": 400,
+				"firstPieceCostMultiplier": 1,
 				"maxLength": 4000
 			},
 			"size": {
@@ -40860,6 +41434,8 @@
 			"buildMenuPriority": null,
 			"className": "Desc_Beam_Shelf_C",
 			"metadata": {
+				"lengthPerCost": 400,
+				"firstPieceCostMultiplier": 1,
 				"maxLength": 4000
 			},
 			"size": {
@@ -41207,6 +41783,22 @@
 				"height": 0
 			}
 		},
+		"Desc_ConveyorAttachmentMergerPriority_C": {
+			"slug": "priority-merger",
+			"name": "Priority Merger",
+			"description": "Merges up to three Conveyor Belts into one.\nInputs can be prioritized to always be merged before others.",
+			"categories": [
+				"SC_ConveyorAttachments_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_ConveyorAttachmentMergerPriority_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
 		"Desc_ConveyorAttachmentMerger_C": {
 			"slug": "conveyor-merger",
 			"name": "Conveyor Merger",
@@ -41539,6 +42131,38 @@
 				"height": 0
 			}
 		},
+		"Desc_ConveyorMonitor_C": {
+			"slug": "conveyor-throughput-monitor",
+			"name": "Conveyor Throughput Monitor",
+			"description": "Attaches to Conveyor Belts.\nMonitors the number of parts travelling through it and displays the average throughput per minute.\n\nNOTE: Requires a full minute of data before complete accuracy is achieved.",
+			"categories": [
+				"SC_Monitoring_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_ConveyorMonitor_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_ConveyorPoleStackable_C": {
+			"slug": "stackable-conveyor-pole",
+			"name": "Stackable Conveyor Pole",
+			"description": "Supports Conveyor Belts. Can be stacked on other stackable supports.",
+			"categories": [
+				"SC_ConverPole_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_ConveyorPoleStackable_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
 		"Desc_ConveyorPoleWall_C": {
 			"slug": "conveyor-wall-mount",
 			"name": "Conveyor Wall Mount",
@@ -41553,6 +42177,22 @@
 				"width": 0,
 				"length": 0,
 				"height": 0
+			}
+		},
+		"Desc_ConveyorPole_C": {
+			"slug": "conveyor-pole",
+			"name": "Conveyor Pole",
+			"description": "Connects Conveyor Belt segments. Pole height can be adjusted.\nUseful for routing Conveyor Belts more precisely and across long distances.",
+			"categories": [
+				"SC_ConverPole_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_ConveyorPole_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 1
 			}
 		},
 		"Desc_ConveyorWallHole_C": {
@@ -41810,6 +42450,45 @@
 				"height": 0
 			}
 		},
+		"Desc_ElevatorFloorStop_C": {
+			"slug": "elevator-floor-stop",
+			"name": "Elevator Floor Stop",
+			"description": "Attaches to a Personnel Elevator to add an additional floor stop and power connection.",
+			"categories": [
+				"SC_Elevators_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_ElevatorFloorStop_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_Elevator_C": {
+			"slug": "personnel-elevator",
+			"name": "Personnel Elevator",
+			"description": "Transports FICSIT personnel between floors while meeting acceptable standards for efficiency and safety.\nConsumes power when in use and transports power between all attached Elevator Floor Stops.\n\nNOTE: Additional floor stops can be added with an Elevator Floor Stop.",
+			"categories": [
+				"SC_Elevators_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Elevator_C",
+			"metadata": {
+				"beltSpeed": 400,
+				"firstPieceCostMultiplier": 1,
+				"lengthPerCost": 200,
+				"maxLength": 4900,
+				"powerConsumption": 20,
+				"powerConsumptionExponent": 1.6
+			},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
 		"Desc_Explorer_C": {
 			"slug": "explorer",
 			"name": "Explorer",
@@ -41886,6 +42565,39 @@
 			"metadata": {
 				"powerConsumption": 6
 			},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_FluidTruckStation_C": {
+			"slug": "fluid-truck-station",
+			"name": "Fluid Truck Station",
+			"description": "Sends or receives fluid to/from vehicles.\n\nHas 3200 m³ of fluid storage capacity.\n\nAlways refuels vehicles to maximum capacity if fuel is available. Fuel types can be prioritised.",
+			"categories": [
+				"SC_Vehicles_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_FluidTruckStation_C",
+			"metadata": {
+				"powerConsumption": 20,
+				"powerConsumptionExponent": 1.6
+			},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_FluidTruck_C": {
+			"slug": "fluid-truck",
+			"name": "Fluid Truck",
+			"description": "3200 m³ fluid capacity. Can be automated to pick up and deliver liquids at Fluid Truck Stations. Nicknamed 'The Soda Can' by FICSIT pioneers because of its bi-cylindrical frame.",
+			"categories": [],
+			"buildMenuPriority": 0,
+			"className": "Desc_FluidTruck_C",
+			"metadata": {},
 			"size": {
 				"width": 0,
 				"length": 0,
@@ -42414,6 +43126,41 @@
 				"height": 0
 			}
 		},
+		"Desc_HyperPoleStackable_C": {
+			"slug": "stackable-hypertube-support",
+			"name": "Stackable Hypertube Support",
+			"description": "Supports Hypertubes. Can be stacked on other stackable supports.",
+			"categories": [
+				"SC_HyperTubes_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_HyperPoleStackable_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_HyperTubeJunction_C": {
+			"slug": "hypertube-junction",
+			"name": "Hypertube Junction",
+			"description": "A three-way Hypertube Junction that allows travel to and from any of its directions.\n\nCan be built on its own or attached to a Hypertube Support or Junction.",
+			"categories": [
+				"SC_HyperTubes_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_HyperTubeJunction_C",
+			"metadata": {
+				"powerConsumption": 0,
+				"powerConsumptionExponent": 1.6
+			},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
 		"Desc_HyperTubeWallHole_C": {
 			"slug": "hypertube-wall-hole",
 			"name": "Hypertube Wall Hole",
@@ -42440,6 +43187,25 @@
 			"buildMenuPriority": null,
 			"className": "Desc_HyperTubeWallSupport_C",
 			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_HypertubeTJunction_C": {
+			"slug": "hypertube-branch",
+			"name": "Hypertube Branch",
+			"description": "A one-way Hypertube Branch that allows another Hypertube to split off from an existing path. The branching Hypertube can only be accessed when entering from the longer side.\n\nCan be built on its own, onto an existing Hypertube, or attached to a Hypertube Support or Junction.",
+			"categories": [
+				"SC_HyperTubes_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_HypertubeTJunction_C",
+			"metadata": {
+				"powerConsumption": 0,
+				"powerConsumptionExponent": 1.6
+			},
 			"size": {
 				"width": 0,
 				"length": 0,
@@ -43491,6 +44257,22 @@
 				"height": 0
 			}
 		},
+		"Desc_PipeHyperSupport_C": {
+			"slug": "hypertube-support",
+			"name": "Hypertube Support",
+			"description": "Supports Hypertubes, allowing them to stretch over longer distances.",
+			"categories": [
+				"SC_HyperTubes_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_PipeHyperSupport_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 1
+			}
+		},
 		"Desc_PipeHyper_C": {
 			"slug": "hypertube",
 			"name": "Hypertube",
@@ -43527,6 +44309,22 @@
 				"height": 0
 			}
 		},
+		"Desc_PipeSupportStackable_C": {
+			"slug": "stackable-pipeline-support",
+			"name": "Stackable Pipeline Support",
+			"description": "Supports Pipelines. Can be stacked on other stackable supports.",
+			"categories": [
+				"SC_PipeSupport_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_PipeSupportStackable_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
 		"Desc_PipelineJunction_Cross_C": {
 			"slug": "pipeline-junction",
 			"name": "Pipeline Junction",
@@ -43536,6 +44334,25 @@
 			],
 			"buildMenuPriority": null,
 			"className": "Desc_PipelineJunction_Cross_C",
+			"metadata": {
+				"powerConsumption": 0,
+				"powerConsumptionExponent": 1.6
+			},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_PipelineJunction_T_C": {
+			"slug": "pipeline-t-junction",
+			"name": "Pipeline T-Junction",
+			"description": "Attaches to a Pipeline, allowing it to be split up to 3 ways.",
+			"categories": [
+				"SC_Pipes_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_PipelineJunction_T_C",
 			"metadata": {
 				"powerConsumption": 0,
 				"powerConsumptionExponent": 1.6
@@ -43654,6 +44471,22 @@
 				"height": 0
 			}
 		},
+		"Desc_PipelineSupport_C": {
+			"slug": "pipeline-support",
+			"name": "Pipeline Support",
+			"description": "Connects Pipeline segments. Support height can be adjusted.\nUseful for routing Pipelines more precisely and across long distances.",
+			"categories": [
+				"SC_PipeSupport_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_PipelineSupport_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 1
+			}
+		},
 		"Desc_Pipeline_C": {
 			"slug": "pipeline-mk-1",
 			"name": "Pipeline Mk.1",
@@ -43684,6 +44517,22 @@
 			"metadata": {
 				"flowLimit": 5
 			},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_PortalPotty_C": {
+			"slug": "spwn",
+			"name": "SPWN",
+			"description": "The SAM-based Portable Waste Network can be placed down and used to set an alternative respawn point from the HUB. Upon fatal accidents, pioneers will respawn at their closest respawn point.",
+			"categories": [
+				"SC_Utility_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_PortalPotty_C",
+			"metadata": {},
 			"size": {
 				"width": 0,
 				"length": 0,
@@ -45044,6 +45893,22 @@
 			],
 			"buildMenuPriority": null,
 			"className": "Desc_RailroadBlockSignal_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_RailroadEndStop_C": {
+			"slug": "buffer-stop",
+			"name": "Buffer Stop",
+			"description": "Prevents trains from derailing at the end of a railway.\n\nWhile automated driving systems have made Buffer Stops mostly obsolete, their use is still recommended to mitigate potential human error.",
+			"categories": [
+				"SC_Trains_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_RailroadEndStop_C",
 			"metadata": {},
 			"size": {
 				"width": 0,
@@ -46917,6 +47782,22 @@
 				"height": 0
 			}
 		},
+		"Desc_SnowCannon_C": {
+			"slug": "ficsmas-snow-cannon",
+			"name": "FICSMAS Snow Cannon",
+			"description": "For those who want to aggressively celebrate the holidays.",
+			"categories": [
+				"SC_Event_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_SnowCannon_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
 		"Desc_SnowDispenser_C": {
 			"slug": "ficsmas-snow-dispenser",
 			"name": "FICSMAS Snow Dispenser",
@@ -46949,6 +47830,22 @@
 			"size": {
 				"width": 0,
 				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_StackableShelf_C": {
+			"slug": "basic-shelf-unit",
+			"name": "Basic Shelf Unit",
+			"description": "A stackable shelf. Each one can hold two Personal Storage Boxes.",
+			"categories": [
+				"SC_Storage_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_StackableShelf_C",
+			"metadata": {},
+			"size": {
+				"width": null,
+				"length": null,
 				"height": 0
 			}
 		},
@@ -47190,6 +48087,38 @@
 				"width": 8,
 				"length": 0,
 				"height": 4
+			}
+		},
+		"Desc_Stairs_Left_01_C": {
+			"slug": "stairs-left",
+			"name": "Stairs Left",
+			"description": "Snaps to Foundations.\nSimplifies access between floors of your structures.",
+			"categories": [
+				"SC_Attach_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Stairs_Left_01_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 8,
+				"height": 2
+			}
+		},
+		"Desc_Stairs_Right_01_C": {
+			"slug": "stairs-right",
+			"name": "Stairs Right",
+			"description": "Snaps to Foundations.\nSimplifies access between floors of your structures.",
+			"categories": [
+				"SC_Attach_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Stairs_Right_01_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 8,
+				"height": 2
 			}
 		},
 		"Desc_StandaloneWidgetSign_Huge_C": {
@@ -47920,6 +48849,86 @@
 				"powerConsumptionExponent": 1.6,
 				"maxPressure": 0
 			},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_VehiclePath_Explorer_C": {
+			"slug": "explorer-vehicle-path",
+			"name": "Explorer Vehicle Path",
+			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Explorer",
+			"categories": [
+				"SC_VehiclePaths_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_VehiclePath_Explorer_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_VehiclePath_FactoryCart_C": {
+			"slug": "factory-cart-vehicle-path",
+			"name": "Factory Cart Vehicle Path",
+			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Factory Cart",
+			"categories": [
+				"SC_VehiclePaths_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_VehiclePath_FactoryCart_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_VehiclePath_Tractor_C": {
+			"slug": "tractor-vehicle-path",
+			"name": "Tractor Vehicle Path",
+			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Tractor",
+			"categories": [
+				"SC_VehiclePaths_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_VehiclePath_Tractor_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_VehiclePath_Truck_C": {
+			"slug": "truck-vehicle-path",
+			"name": "Truck Vehicle Path",
+			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Truck/Fluid Truck",
+			"categories": [
+				"SC_VehiclePaths_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_VehiclePath_Truck_C",
+			"metadata": {},
+			"size": {
+				"width": 0,
+				"length": 0,
+				"height": 0
+			}
+		},
+		"Desc_VehiclePath_Universal_C": {
+			"slug": "universal-vehicle-path",
+			"name": "Universal Vehicle Path",
+			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Universal (Tractor/Truck/Fluid Truck/Explorer)",
+			"categories": [
+				"SC_VehiclePaths_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_VehiclePath_Universal_C",
+			"metadata": {},
 			"size": {
 				"width": 0,
 				"length": 0,

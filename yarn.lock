@@ -958,11 +958,6 @@
   resolved "https://registry.yarnpkg.com/@rushstack/eslint-patch/-/eslint-patch-1.16.1.tgz#4f97581e114fc79f246cee3723a5c4edd3b62415"
   integrity sha512-TvZbIpeKqGQQ7X0zSCvPH9riMSFQFSggnfBjFZ1mEoILW+UuXCKwOoPcgjMwiUtRqFZ8jWhPJc4um14vC6I4ag==
 
-"@shawnphoffman/prettier-config@^1.0.1":
-  version "1.0.1"
-  resolved "https://npm.pkg.github.com/download/@shawnphoffman/prettier-config/1.0.1/10e263dd84257ea0f39ea062c2bffcfb59e474e2#10e263dd84257ea0f39ea062c2bffcfb59e474e2"
-  integrity sha512-2K3WO2EzJ1n+7guRs7fmfeq6ldIbCZrUOj6hoL90LAjXHGNWPLk1BhTslL7Z+oxqqLS+imaU9aQn6hxxqfmsYA==
-
 "@swc/helpers@0.5.15":
   version "0.5.15"
   resolved "https://registry.yarnpkg.com/@swc/helpers/-/helpers-0.5.15.tgz#79efab344c5819ecf83a43f3f9f811fc84b516d7"

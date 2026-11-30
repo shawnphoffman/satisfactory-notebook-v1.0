@@ -84,6 +84,7 @@ const json: IJsonSchema = {
 let biomass: IItemSchema[] = []
 let extraInfo: any[] = []
 const imageMapping: { [key: string]: string } = {}
+const unprocessed: string[] = []
 
 for (const definitions of docs) {
 	console.log(`📁 ${definitions.NativeClass.replace("/Script/CoreUObject.Class'/Script/FactoryGame.", '')}`)
@@ -227,6 +228,19 @@ for (const definitions of docs) {
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePowerBooster'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePriorityPowerSwitch'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGCentralStorageContainer'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePoleConveyor'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePolePipe'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePoleStackable'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableRailroadAttachment'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildablePipeHyperJunction'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableMergerPriority'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableSnowCannon'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableStackableShelf'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableElevator'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableElevatorFloorStop'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableBarrierCorner'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableConveyorMonitor'":
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGVehiclePathSegment'":
 			for (const building of parseBuildings(definitions.Classes, true)) {
 				console.log(` 🏛️ BUILDING: ${building.className}`)
 				json.buildings[building.className] = building
@@ -282,9 +296,20 @@ for (const definitions of docs) {
 				imageMapping[schematic.className] = schematic.image
 			}
 			break
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGCustomizationRecipe'":
+			// Paint/pattern/material swatches. Intentionally not part of the notebook.
+			break
 		default:
+			unprocessed.push(definitions.NativeClass)
 			console.log(chalk.bold.redBright(`⚠️ NOT PROCESSED: ${definitions.NativeClass}`))
 			break
+	}
+}
+
+if (unprocessed.length > 0) {
+	console.log(chalk.bold.redBright(`\n⚠️ ${unprocessed.length} NativeClass group(s) were not processed. Add them to the switch in parseDocs.ts:`))
+	for (const c of unprocessed) {
+		console.log(chalk.redBright(`   - ${c}`))
 	}
 }
 
@@ -298,6 +323,12 @@ const vehicleMapping: {
 		name: 'Truck',
 		description:
 			'48 slot inventory. Has a built in Craft Bench. Can be automated to pick up and deliver resources at Truck Stations. Nicknamed the Unit by FICSIT pioneers because of its massive frame.',
+	},
+	{
+		key: 'Desc_FluidTruck_C',
+		name: 'Fluid Truck',
+		description:
+			"3200 m³ fluid capacity. Can be automated to pick up and deliver liquids at Fluid Truck Stations. Nicknamed 'The Soda Can' by FICSIT pioneers because of its bi-cylindrical frame.",
 	},
 	{
 		key: 'Desc_Tractor_C',
@@ -370,6 +401,12 @@ for (const key in json.generators) {
 // convert liquid requirements to m3
 for (const key in json.recipes) {
 	const recipe = json.recipes[key]
+
+	// Free buildables (e.g. Vehicle Paths in 1.2) have an empty ingredient list,
+	// which the docs parser surfaces as a single "Undefined" entry.
+	if (recipe.forBuilding) {
+		recipe.ingredients = recipe.ingredients.filter(ingredient => ingredient.item !== 'Undefined')
+	}
 
 	for (const ingredient of recipe.ingredients) {
 		// TODO Make a const
