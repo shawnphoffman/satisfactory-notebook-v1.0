@@ -127,7 +127,6 @@ A major patch (1.2 was one) usually needs a few parser touch-ups on top of the d
 | parseDocs ends with a red `NativeClass group(s) were not processed` list | Add each listed class to the switch in `src/scripts/bin/parseDocs.ts`. New buildables go in the big `parseBuildings` case; groups the notebook does not show (for example `FGCustomizationRecipe`) get an empty case. |
 | A building has no icon or no build recipe | Its `Build_` class name does not match its descriptor's name. Add the pair to `wrongMapping` in `src/scripts/bin/parseDocs/building.ts`. |
 | A FICSMAS or other event item shows on the main recipes page | Add its class name to the `seasonal` set in `src/scripts/bin/parseDocs/itemDescriptor.ts` so it moves to `/seasonal`. Buildings need no list: any building whose build recipe uses a seasonal item is tagged seasonal automatically. |
-| A new vehicle has no name or description | Add it to `vehicleMapping` in `src/scripts/bin/parseDocs.ts`. |
 
 Re-run `yarn bin:data` after any parser change (it regenerates the JSON from the existing `src/data/en-US.json` without touching the game install or icons), then commit the parser change together with the regenerated data.
 

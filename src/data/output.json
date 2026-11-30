@@ -43471,7 +43471,7 @@
 		"Desc_DroneTransport_C": {
 			"slug": "drone",
 			"name": "Drone",
-			"description": "",
+			"description": "Transports available input back and forth between its home Port and destination Ports. Drone Status and other details can be viewed at a Drone's home Port.\nMust be built on a Drone Port.\n\nHas 9 inventory slots.\n\nCan use any fuel type.\nRefuels at any of its connected Ports if possible.",
 			"categories": [],
 			"buildMenuPriority": 0,
 			"className": "Desc_DroneTransport_C",
@@ -43524,7 +43524,7 @@
 		"Desc_Explorer_C": {
 			"slug": "explorer",
 			"name": "Explorer",
-			"description": "24 slot inventory. Has a built in craft bench. Fast and nimble exploration vehicle. Tuned for really rough terrain and can climb almost vertical surfaces.",
+			"description": "Traverses rough terrain, including near-vertical surfaces. A fast and nimble exploration vehicle.\n\nHas 12 inventory slots and a built-in Crafting Bench.\n\nFuel: Any fuel type",
 			"categories": [],
 			"buildMenuPriority": 0,
 			"className": "Desc_Explorer_C",
@@ -43625,7 +43625,7 @@
 		"Desc_FluidTruck_C": {
 			"slug": "fluid-truck",
 			"name": "Fluid Truck",
-			"description": "3200 m³ fluid capacity. Can be automated to pick up and deliver liquids at Fluid Truck Stations. Nicknamed 'The Soda Can' by FICSIT pioneers because of its bi-cylindrical frame.",
+			"description": "Picks up and delivers liquids at Fluid Truck Stations. This process can be automated. Nicknamed 'The Soda Can' by FICSIT pioneers because of its bi-cylindrical frame.\n\nHas a capacity of 3200 m³ for fluid storage.\n\nFuel: Any fuel type",
 			"categories": [],
 			"buildMenuPriority": 0,
 			"className": "Desc_FluidTruck_C",
@@ -43985,7 +43985,7 @@
 		"Desc_FreightWagon_C": {
 			"slug": "freight-car",
 			"name": "Freight Car",
-			"description": "The Freight Car is used to transport large quantity of resources from one place to another. Resources are loaded or unloaded at Freight Platforms.\nMust be build on Railway.",
+			"description": "Attaches to an Electric Locomotive or other Freight Car to transport resources. Must be built on a Railway.\nResources are loaded and unloaded at Freight Platforms.\nHas a 2400 m³ or 32-slot capacity, depending on whether resources are liquid or solid.",
 			"categories": [],
 			"buildMenuPriority": 0,
 			"className": "Desc_FreightWagon_C",
@@ -44917,7 +44917,7 @@
 		"Desc_Locomotive_C": {
 			"slug": "electric-locomotive",
 			"name": "Electric Locomotive",
-			"description": "This locomotive is used to move Freight Cars from station to station.\nRequires 25-110MW of Power to drive.\nMust be built on railway.\nNamed 'Leif' by FISCIT pioneers because of its reliability.",
+			"description": "Moves Freight Cars from station to station.\nRequires between 25-110 MW of power to move. \nMust be built on a Railway.\n\nNicknamed 'Leif' by FICSIT pioneers because of its reliability.",
 			"categories": [],
 			"buildMenuPriority": 0,
 			"className": "Desc_Locomotive_C",
@@ -49655,7 +49655,7 @@
 		"Desc_Tractor_C": {
 			"slug": "tractor",
 			"name": "Tractor",
-			"description": "25 slot inventory. Has a built in Craft Bench. Can be automated to pick up and deliver resources at Truck Stations. Nicknamed the Sugarcube by FICSIT pioneers.",
+			"description": "Picks up and delivers resources at Truck Stations. This process can be automated. Nicknamed 'Sugarcube' by FICSIT pioneers with the justification “It’s pretty sweet, y’know”.\n\nHas 25 inventory slots and a built-in Crafting Bench.\n\nFuel: Any fuel type",
 			"categories": [],
 			"buildMenuPriority": 0,
 			"className": "Desc_Tractor_C",
@@ -49822,7 +49822,7 @@
 		"Desc_Truck_C": {
 			"slug": "truck",
 			"name": "Truck",
-			"description": "48 slot inventory. Has a built in Craft Bench. Can be automated to pick up and deliver resources at Truck Stations. Nicknamed the Unit by FICSIT pioneers because of its massive frame.",
+			"description": "Picks up and delivers resources at Truck Stations. This process can be automated. Nicknamed 'The Unit' by FICSIT pioneers because of its massive frame.\n\nHas 48 inventory slots and a built-in Crafting Bench.\n\nFuel: Any fuel type",
 			"categories": [],
 			"buildMenuPriority": 0,
 			"className": "Desc_Truck_C",

@@ -16,7 +16,6 @@ import { IJsonSchema } from './schema/IJsonSchema'
 import { DiffFormatter } from './utils/DiffGenerator/DiffFormatter'
 import { DiffGenerator } from './utils/DiffGenerator/DiffGenerator'
 import { Objects } from './utils/Objects'
-import { Strings } from './utils/Strings'
 
 export interface ParseDocsOptions {
 	/** Directory containing en-US.json and where output.json/imageMapping.json/diff.txt are written. Defaults to src/data. */
@@ -311,70 +310,6 @@ if (unprocessed.length > 0) {
 	for (const c of unprocessed) {
 		console.log(chalk.redBright(`   - ${c}`))
 	}
-}
-
-const vehicleMapping: {
-	key: string
-	name: string
-	description: string
-}[] = [
-	{
-		key: 'Desc_Truck_C',
-		name: 'Truck',
-		description:
-			'48 slot inventory. Has a built in Craft Bench. Can be automated to pick up and deliver resources at Truck Stations. Nicknamed the Unit by FICSIT pioneers because of its massive frame.',
-	},
-	{
-		key: 'Desc_FluidTruck_C',
-		name: 'Fluid Truck',
-		description:
-			"3200 m³ fluid capacity. Can be automated to pick up and deliver liquids at Fluid Truck Stations. Nicknamed 'The Soda Can' by FICSIT pioneers because of its bi-cylindrical frame.",
-	},
-	{
-		key: 'Desc_Tractor_C',
-		name: 'Tractor',
-		description:
-			'25 slot inventory. Has a built in Craft Bench. Can be automated to pick up and deliver resources at Truck Stations. Nicknamed the Sugarcube by FICSIT pioneers.',
-	},
-	{
-		key: 'Desc_FreightWagon_C',
-		name: 'Freight Car',
-		description:
-			'The Freight Car is used to transport large quantity of resources from one place to another. Resources are loaded or unloaded at Freight Platforms.\nMust be build on Railway.',
-	},
-	{
-		key: 'Desc_Locomotive_C',
-		name: 'Electric Locomotive',
-		description:
-			"This locomotive is used to move Freight Cars from station to station.\nRequires 25-110MW of Power to drive.\nMust be built on railway.\nNamed 'Leif' by FISCIT pioneers because of its reliability.",
-	},
-	{
-		key: 'Desc_Explorer_C',
-		name: 'Explorer',
-		description:
-			'24 slot inventory. Has a built in craft bench. Fast and nimble exploration vehicle. Tuned for really rough terrain and can climb almost vertical surfaces.',
-	},
-	{
-		key: 'Desc_CyberWagon_C',
-		name: 'Cyber Wagon',
-		description: 'Absolutely indestructible.\nNeeds no further introduction.',
-	},
-	{
-		key: 'Desc_DroneTransport_C',
-		name: 'Drone',
-		description: '',
-	},
-]
-
-for (const item of vehicleMapping) {
-	const building = json.buildings[item.key]
-	if (!building) {
-		console.log('❌🚚 Missing vehicle', item.key)
-		continue
-	}
-	json.buildings[item.key].name = item.name
-	json.buildings[item.key].description = item.description
-	json.buildings[item.key].slug = Strings.webalize(item.name)
 }
 
 // add extra info to buildings
