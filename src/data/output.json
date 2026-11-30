@@ -23682,66 +23682,6 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
-		"Recipe_Wall_Conveyor_8x4_04_C": {
-			"slug": "perpendicular-wall-conveyor",
-			"name": "Perpendicular Wall Conveyor",
-			"className": "Recipe_Wall_Conveyor_8x4_04_C",
-			"alternate": false,
-			"time": 1,
-			"manualTimeMultiplier": 1,
-			"ingredients": [
-				{
-					"item": "Desc_IronPlate_C",
-					"amount": 3
-				},
-				{
-					"item": "Desc_Cement_C",
-					"amount": 3
-				}
-			],
-			"forBuilding": true,
-			"inMachine": false,
-			"inHand": false,
-			"inWorkshop": false,
-			"products": [
-				{
-					"item": "Desc_Wall_Conveyor_8x4_04_C",
-					"amount": 1
-				}
-			],
-			"producedIn": [],
-			"isVariablePower": false
-		},
-		"Recipe_Wall_Conveyor_8x4_04_Steel_C": {
-			"slug": "perpendicular-wall-conveyor",
-			"name": "Perpendicular Wall Conveyor",
-			"className": "Recipe_Wall_Conveyor_8x4_04_Steel_C",
-			"alternate": false,
-			"time": 1,
-			"manualTimeMultiplier": 1,
-			"ingredients": [
-				{
-					"item": "Desc_IronPlate_C",
-					"amount": 3
-				},
-				{
-					"item": "Desc_Cement_C",
-					"amount": 3
-				}
-			],
-			"forBuilding": true,
-			"inMachine": false,
-			"inHand": false,
-			"inWorkshop": false,
-			"products": [
-				{
-					"item": "Desc_Wall_Conveyor_8x4_04_Steel_C",
-					"amount": 1
-				}
-			],
-			"producedIn": [],
-			"isVariablePower": false
-		},
 		"Recipe_Wall_Door_8x4_01_C": {
 			"slug": "center-door-wall",
 			"name": "Center Door Wall",
@@ -44147,22 +44087,6 @@
 				"height": 0
 			}
 		},
-		"Desc_PillarTop_C": {
-			"slug": "pillar-top",
-			"name": "Pillar Top",
-			"description": "Pillar Top",
-			"categories": [
-				"SC_Pillars_C'"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_PillarTop_C",
-			"metadata": {},
-			"size": {
-				"width": null,
-				"length": null,
-				"height": 0
-			}
-		},
 		"Desc_Pillar_Small_Concrete_C": {
 			"slug": "small-concrete-pillar-concrete",
 			"name": "Small Concrete Pillar",
@@ -49563,38 +49487,6 @@
 			],
 			"buildMenuPriority": null,
 			"className": "Desc_Wall_Conveyor_8x4_03_Steel_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 4
-			}
-		},
-		"Desc_Wall_Conveyor_8x4_04_C": {
-			"slug": "perpendicular-wall-conveyor",
-			"name": "Perpendicular Wall Conveyor",
-			"description": "Connects to other Walls and Foundations. Use these to make buildings with several floors.\nHas 1 Conveyor Belt connection perpendicular to the wall.\nHeight: 4 m",
-			"categories": [
-				"SC_ConveyorConnections_C'"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_Wall_Conveyor_8x4_04_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 4
-			}
-		},
-		"Desc_Wall_Conveyor_8x4_04_Steel_C": {
-			"slug": "perpendicular-wall-conveyor-steel",
-			"name": "Perpendicular Wall Conveyor",
-			"description": "Connects to other Walls and Foundations. Use these to make buildings with several floors.\nHas 1 Conveyor Belt connection perpendicular to the wall.\nHeight: 4 m",
-			"categories": [
-				"SC_ConveyorConnections_C'"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_Wall_Conveyor_8x4_04_Steel_C",
 			"metadata": {},
 			"size": {
 				"width": 8,

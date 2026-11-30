@@ -2,7 +2,7 @@
 
 A printable A5 booklet of every Satisfactory item, recipe, building, generator, miner, resource, and schematic. Built with Next.js (App Router), Tailwind, and a static data pipeline that reads the game's own `Docs.json`.
 
-Game data is current as of **Satisfactory 1.2**: 195 items, 833 recipes, 547 buildings, and 462 schematics.
+Game data is current as of **Satisfactory 1.2**: 195 items, 831 recipes, 544 buildings, and 462 schematics.
 
 ![Sample print frame](docs/modframe.jpg)
 
@@ -46,7 +46,7 @@ The script will print:
    found: <path>/Docs.json (steam-macos|steam-windows|steam-linux|epic-windows)
 📄 Copying Docs.json → src/data/en-US.json
 🛠  Running parseDocs...
-   items: 195, recipes: 833, buildings: 547
+   items: 195, recipes: 831, buildings: 544
    ...
 🖼  Resolving icons against greeny/SatisfactoryTools...
    added: N, kept: M, missing: K
@@ -131,7 +131,7 @@ A major patch (1.2 was one) usually needs a few parser touch-ups on top of the d
 
 Re-run `yarn bin:data` after any parser change (it regenerates the JSON from the existing `src/data/en-US.json` without touching the game install or icons), then commit the parser change together with the regenerated data.
 
-Three buildings have no icon in the game's own data and render without one: Pillar Top and the two Perpendicular Wall Conveyors.
+Buildables that are still in `Docs.json` but can no longer be built (Pillar Top, the two Perpendicular Wall Conveyors) are excluded through the `ignored` list in `building.ts` and `ignoredRecipes` in `src/scripts/bin/parseDocs/recipe.ts`. They have no icon in the game data, which is the usual sign of one.
 
 ## Print the booklet
 

@@ -46,7 +46,14 @@ export default function parseRecipes(
 		'Desc_XmassTree_C',
 	]
 
-	const ignoredRecipes = ['Recipe_JumpPadTilted_C', 'Recipe_JumpPad_C', 'Recipe_PillarTop_C', 'Recipe_Stair_1b_C']
+	const ignoredRecipes = [
+		'Recipe_JumpPadTilted_C',
+		'Recipe_JumpPad_C',
+		'Recipe_PillarTop_C',
+		'Recipe_Stair_1b_C',
+		'Recipe_Wall_Conveyor_8x4_04_C',
+		'Recipe_Wall_Conveyor_8x4_04_Steel_C',
+	]
 
 	const result: IAnyRecipeSchema[] = []
 

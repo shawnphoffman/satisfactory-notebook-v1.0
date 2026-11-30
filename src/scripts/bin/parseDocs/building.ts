@@ -35,6 +35,10 @@ export default function parseBuildings(
 		'Build_XmassLightsLine_C',
 		'Build_XmassTree_C',
 		'Build_CandyCaneDecor_C',
+		// Removed from the game but still in the docs
+		'Build_PillarTop_C', // merged into Big Pillar Support in Patch 0.5
+		'Build_Wall_Conveyor_8x4_04_C', // not unlockable since Patch 0.3
+		'Build_Wall_Conveyor_8x4_04_Steel_C',
 	]
 
 	const wrongMapping: { [key: string]: string } = {
