@@ -12,7 +12,8 @@ export default function parseImageMapping(
 }[] {
 	const result = []
 	for (const item of value) {
-		if (item.mPersistentBigIcon && item.mPersistentBigIcon !== 'None') {
+		// 01_White is the game's blank placeholder texture, not a real icon
+		if (item.mPersistentBigIcon && item.mPersistentBigIcon !== 'None' && !item.mPersistentBigIcon.includes('/Shared/01_White.')) {
 			result.push({
 				className: item.ClassName,
 				image: item.mPersistentBigIcon.replace('Texture2D /', '').replace(/\..*/, '.png'),

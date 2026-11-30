@@ -44,6 +44,23 @@ export default function parseBuildings(
 		Build_PowerPoleWall_Mk3_C: 'Desc_PowerPoleWallMk3_C',
 		Build_PowerPoleWallDouble_Mk2_C: 'Desc_PowerPoleWallDoubleMk2_C',
 		Build_PowerPoleWallDouble_Mk3_C: 'Desc_PowerPoleWallDoubleMk3_C',
+		Build_BlueprintDesigner_Mk3_C: 'Desc_BlueprintDesigner_MK3_C',
+		// These descriptors have no Desc_ prefix in the docs
+		Build_Foundation_ConcretePolished_8x2_2_C: 'Foundation_ConcretePolished_8x2_C',
+		Build_Foundation_ConcretePolished_8x4_C: 'Foundation_ConcretePolished_8x4_C',
+		// Half Foundations: buildable is 8xN, descriptor is 4xN
+		Build_QuarterPipeMiddle_Ficsit_8x1_C: 'Desc_QuarterPipeMiddle_Ficsit_4x1_C',
+		Build_QuarterPipeMiddle_Ficsit_8x2_C: 'Desc_QuarterPipeMiddle_Ficsit_4x2_C',
+		Build_QuarterPipeMiddle_Ficsit_8x4_C: 'Desc_QuarterPipeMiddle_Ficsit_4x4_C',
+	}
+
+	// Ramp walls: buildable is Wall_<Set>_<Shape>_8xN, descriptor is Wall_<Set>_8xN_<Shape>
+	for (const set of ['Concrete', 'Orange']) {
+		for (const shape of ['Tris', 'FlipTris']) {
+			for (const height of [1, 2, 4, 8]) {
+				wrongMapping[`Build_Wall_${set}_${shape}_8x${height}_C`] = `Desc_Wall_${set}_8x${height}_${shape}_C`
+			}
+		}
 	}
 
 	const result: IBuildingSchema[] = []

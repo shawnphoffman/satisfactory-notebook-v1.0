@@ -13963,12 +13963,7 @@
 			"alternate": false,
 			"time": 3,
 			"manualTimeMultiplier": 2,
-			"ingredients": [
-				{
-					"item": "Undefined",
-					"amount": null
-				}
-			],
+			"ingredients": [],
 			"forBuilding": false,
 			"inMachine": true,
 			"inHand": false,
@@ -28132,7 +28127,8 @@
 				"g": 255,
 				"b": 255,
 				"a": 0
-			}
+			},
+			"seasonal": true
 		},
 		"Desc_XmasDataCartridge2_C": {
 			"slug": "ficsmas-data-cartridge-day-4",
@@ -28149,7 +28145,8 @@
 				"g": 255,
 				"b": 255,
 				"a": 0
-			}
+			},
+			"seasonal": true
 		},
 		"Desc_XmasDataCartridge3_C": {
 			"slug": "ficsmas-data-cartridge-day-8",
@@ -28166,7 +28163,8 @@
 				"g": 255,
 				"b": 255,
 				"a": 0
-			}
+			},
+			"seasonal": true
 		},
 		"Desc_XmasDataCartridge4_C": {
 			"slug": "ficsmas-data-cartridge-day-14",
@@ -28183,7 +28181,8 @@
 				"g": 255,
 				"b": 255,
 				"a": 0
-			}
+			},
+			"seasonal": true
 		},
 		"Desc_XmasStar_C": {
 			"slug": "ficsmas-wonder-star",
@@ -41560,13 +41559,15 @@
 				"height": 0
 			}
 		},
-		"Desc_BlueprintDesigner_Mk3_C": {
+		"Desc_BlueprintDesigner_MK3_C": {
 			"slug": "blueprint-designer-mk-3",
 			"name": "Blueprint Designer Mk.3",
 			"description": "The Blueprint Designer is used to create custom factory designs and save them as Blueprints.\nBlueprints can be accessed from the Blueprint tab of the Build Menu.\n\nNote that buildings can only be placed in the Blueprint Designer if they are fully within the boundary frame.\n\nDimensions: 48 m x 48 m x 48 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_BlueprintDesigner_Mk3_C",
+			"categories": [
+				"SC_BlueprintDesigners_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_BlueprintDesigner_MK3_C",
 			"metadata": {},
 			"size": {
 				"width": 0,
@@ -42778,34 +42779,6 @@
 				"width": 8,
 				"length": 0,
 				"height": 1
-			}
-		},
-		"Desc_Foundation_ConcretePolished_8x2_2_C": {
-			"slug": "foundation-(2-m)-polished",
-			"name": "Foundation (2 m)",
-			"description": "Provides a flat floor to build your factory on.\n\nBuildings on top of the Foundation snap to a grid, making it easier to line them up with each other.\n\nSize: 8 m x 2 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Foundation_ConcretePolished_8x2_2_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 2
-			}
-		},
-		"Desc_Foundation_ConcretePolished_8x4_C": {
-			"slug": "foundation-(4-m)-polished",
-			"name": "Foundation (4 m)",
-			"description": "Provides a flat floor to build your factory on.\n\nBuildings on top of the Foundation snap to a grid, making it easier to line them up with each other.\n\nSize: 8 m x 4 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Foundation_ConcretePolished_8x4_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 4
 			}
 		},
 		"Desc_Foundation_Concrete_8x1_C": {
@@ -45551,13 +45524,15 @@
 				"height": 4
 			}
 		},
-		"Desc_QuarterPipeMiddle_Ficsit_8x1_C": {
+		"Desc_QuarterPipeMiddle_Ficsit_4x1_C": {
 			"slug": "half-foundation-(1-m)",
 			"name": "Half Foundation (1 m)",
 			"description": "Provides a flat floor to build your factory on.\n\nBuildings on top of the Foundation snap to a grid, making it easier to line them up with each other.\n\nSize: 8 m x 1 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_QuarterPipeMiddle_Ficsit_8x1_C",
+			"categories": [
+				"SC_Floors_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_QuarterPipeMiddle_Ficsit_4x1_C",
 			"metadata": {},
 			"size": {
 				"width": 8,
@@ -45565,13 +45540,15 @@
 				"height": 1
 			}
 		},
-		"Desc_QuarterPipeMiddle_Ficsit_8x2_C": {
+		"Desc_QuarterPipeMiddle_Ficsit_4x2_C": {
 			"slug": "half-foundation-(2-m)",
 			"name": "Half Foundation (2 m)",
 			"description": "Provides a flat floor to build your factory on.\n\nBuildings on top of the Foundation snap to a grid, making it easier to line them up with each other.\n\nSize: 8 m x 2 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_QuarterPipeMiddle_Ficsit_8x2_C",
+			"categories": [
+				"SC_Floors_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_QuarterPipeMiddle_Ficsit_4x2_C",
 			"metadata": {},
 			"size": {
 				"width": 8,
@@ -45579,13 +45556,15 @@
 				"height": 2
 			}
 		},
-		"Desc_QuarterPipeMiddle_Ficsit_8x4_C": {
+		"Desc_QuarterPipeMiddle_Ficsit_4x4_C": {
 			"slug": "half-foundation-(4-m)",
 			"name": "Half Foundation (4 m)",
 			"description": "Provides a flat floor to build your factory on.\n\nBuildings on top of the Foundation snap to a grid, making it easier to line them up with each other.\n\nSize: 8 m x 4 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_QuarterPipeMiddle_Ficsit_8x4_C",
+			"categories": [
+				"SC_Floors_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_QuarterPipeMiddle_Ficsit_4x4_C",
 			"metadata": {},
 			"size": {
 				"width": 8,
@@ -49095,6 +49074,70 @@
 				"height": 1
 			}
 		},
+		"Desc_Wall_Concrete_8x1_FlipTris_C": {
+			"slug": "inverted-ramp-wall-(1-m)-concrete",
+			"name": "Inverted Ramp Wall (1 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 1 m",
+			"categories": [
+				"SC_UpperDiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Concrete_8x1_FlipTris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 1
+			}
+		},
+		"Desc_Wall_Concrete_8x1_Tris_C": {
+			"slug": "ramp-wall-(1-m)-concrete",
+			"name": "Ramp Wall (1 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 1 m",
+			"categories": [
+				"SC_DiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Concrete_8x1_Tris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 1
+			}
+		},
+		"Desc_Wall_Concrete_8x2_FlipTris_C": {
+			"slug": "inverted-ramp-wall-(2-m)-concrete",
+			"name": "Inverted Ramp Wall (2 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 2 m",
+			"categories": [
+				"SC_UpperDiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Concrete_8x2_FlipTris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 2
+			}
+		},
+		"Desc_Wall_Concrete_8x2_Tris_C": {
+			"slug": "ramp-wall-(2-m)-concrete",
+			"name": "Ramp Wall (2 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 2 m",
+			"categories": [
+				"SC_DiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Concrete_8x2_Tris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 2
+			}
+		},
 		"Desc_Wall_Concrete_8x4_C": {
 			"slug": "basic-wall-(4-m)-concrete",
 			"name": "Basic Wall (4 m)",
@@ -49188,6 +49231,38 @@
 			"size": {
 				"width": 8,
 				"length": 8,
+				"height": 4
+			}
+		},
+		"Desc_Wall_Concrete_8x4_FlipTris_C": {
+			"slug": "inverted-ramp-wall-(4-m)-concrete",
+			"name": "Inverted Ramp Wall (4 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
+			"categories": [
+				"SC_UpperDiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Concrete_8x4_FlipTris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 4
+			}
+		},
+		"Desc_Wall_Concrete_8x4_Tris_C": {
+			"slug": "ramp-wall-(4-m)-concrete",
+			"name": "Ramp Wall (4 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
+			"categories": [
+				"SC_DiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Concrete_8x4_Tris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
 				"height": 4
 			}
 		},
@@ -49287,6 +49362,38 @@
 				"height": 8
 			}
 		},
+		"Desc_Wall_Concrete_8x8_FlipTris_C": {
+			"slug": "inverted-ramp-wall-(8-m)-concrete",
+			"name": "Inverted Ramp Wall (8 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 8 m",
+			"categories": [
+				"SC_UpperDiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Concrete_8x8_FlipTris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 8
+			}
+		},
+		"Desc_Wall_Concrete_8x8_Tris_C": {
+			"slug": "ramp-wall-(8-m)-concrete",
+			"name": "Ramp Wall (8 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 8 m",
+			"categories": [
+				"SC_DiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Concrete_8x8_Tris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 8
+			}
+		},
 		"Desc_Wall_Concrete_Angular_8x4_C": {
 			"slug": "tilted-wall-(4-m)-concrete",
 			"name": "Tilted Wall (4 m)",
@@ -49335,62 +49442,6 @@
 				"height": 4
 			}
 		},
-		"Desc_Wall_Concrete_FlipTris_8x1_C": {
-			"slug": "inverted-ramp-wall-(1-m)-concrete",
-			"name": "Inverted Ramp Wall (1 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 1 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Concrete_FlipTris_8x1_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 1
-			}
-		},
-		"Desc_Wall_Concrete_FlipTris_8x2_C": {
-			"slug": "inverted-ramp-wall-(2-m)-concrete",
-			"name": "Inverted Ramp Wall (2 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 2 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Concrete_FlipTris_8x2_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 2
-			}
-		},
-		"Desc_Wall_Concrete_FlipTris_8x4_C": {
-			"slug": "inverted-ramp-wall-(4-m)-concrete",
-			"name": "Inverted Ramp Wall (4 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Concrete_FlipTris_8x4_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 4
-			}
-		},
-		"Desc_Wall_Concrete_FlipTris_8x8_C": {
-			"slug": "inverted-ramp-wall-(8-m)-concrete",
-			"name": "Inverted Ramp Wall (8 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 8 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Concrete_FlipTris_8x8_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 8
-			}
-		},
 		"Desc_Wall_Concrete_Gate_8x4_C": {
 			"slug": "gate-hole-wall-concrete",
 			"name": "Gate Hole Wall",
@@ -49421,62 +49472,6 @@
 				"width": 8,
 				"length": 0,
 				"height": 4
-			}
-		},
-		"Desc_Wall_Concrete_Tris_8x1_C": {
-			"slug": "ramp-wall-(1-m)-concrete",
-			"name": "Ramp Wall (1 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 1 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Concrete_Tris_8x1_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 1
-			}
-		},
-		"Desc_Wall_Concrete_Tris_8x2_C": {
-			"slug": "ramp-wall-(2-m)-concrete",
-			"name": "Ramp Wall (2 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 2 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Concrete_Tris_8x2_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 2
-			}
-		},
-		"Desc_Wall_Concrete_Tris_8x4_C": {
-			"slug": "ramp-wall-(4-m)-concrete",
-			"name": "Ramp Wall (4 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Concrete_Tris_8x4_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 4
-			}
-		},
-		"Desc_Wall_Concrete_Tris_8x8_C": {
-			"slug": "ramp-wall-(8-m)-concrete",
-			"name": "Ramp Wall (8 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 8 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Concrete_Tris_8x8_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 8
 			}
 		},
 		"Desc_Wall_Conveyor_8x4_01_C": {
@@ -49719,6 +49714,70 @@
 				"height": 1
 			}
 		},
+		"Desc_Wall_Orange_8x1_FlipTris_C": {
+			"slug": "inverted-ramp-wall-(1-m)",
+			"name": "Inverted Ramp Wall (1 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 1 m",
+			"categories": [
+				"SC_UpperDiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Orange_8x1_FlipTris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 1
+			}
+		},
+		"Desc_Wall_Orange_8x1_Tris_C": {
+			"slug": "ramp-wall-(1-m)",
+			"name": "Ramp Wall (1 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 1 m",
+			"categories": [
+				"SC_DiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Orange_8x1_Tris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 1
+			}
+		},
+		"Desc_Wall_Orange_8x2_FlipTris_C": {
+			"slug": "inverted-ramp-wall-(2-m)",
+			"name": "Inverted Ramp Wall (2 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 2 m",
+			"categories": [
+				"SC_UpperDiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Orange_8x2_FlipTris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 2
+			}
+		},
+		"Desc_Wall_Orange_8x2_Tris_C": {
+			"slug": "ramp-wall-(2-m)",
+			"name": "Ramp Wall (2 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 2 m",
+			"categories": [
+				"SC_DiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Orange_8x2_Tris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 2
+			}
+		},
 		"Desc_Wall_Orange_8x4_Corner_01_C": {
 			"slug": "tilted-corner-wall-(4-m)",
 			"name": "Tilted Corner Wall (4 m)",
@@ -49748,6 +49807,38 @@
 			"size": {
 				"width": 8,
 				"length": 8,
+				"height": 4
+			}
+		},
+		"Desc_Wall_Orange_8x4_FlipTris_C": {
+			"slug": "inverted-ramp-wall-(4-m)",
+			"name": "Inverted Ramp Wall (4 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
+			"categories": [
+				"SC_UpperDiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Orange_8x4_FlipTris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 4
+			}
+		},
+		"Desc_Wall_Orange_8x4_Tris_C": {
+			"slug": "ramp-wall-(4-m)",
+			"name": "Ramp Wall (4 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
+			"categories": [
+				"SC_DiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Orange_8x4_Tris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
 				"height": 4
 			}
 		},
@@ -49783,6 +49874,38 @@
 				"height": 8
 			}
 		},
+		"Desc_Wall_Orange_8x8_FlipTris_C": {
+			"slug": "inverted-ramp-wall-(8-m)",
+			"name": "Inverted Ramp Wall (8 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 8 m",
+			"categories": [
+				"SC_UpperDiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Orange_8x8_FlipTris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 8
+			}
+		},
+		"Desc_Wall_Orange_8x8_Tris_C": {
+			"slug": "ramp-wall-(8-m)",
+			"name": "Ramp Wall (8 m)",
+			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 8 m",
+			"categories": [
+				"SC_DiagonalWalls_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Desc_Wall_Orange_8x8_Tris_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 8
+			}
+		},
 		"Desc_Wall_Orange_Angular_8x4_C": {
 			"slug": "tilted-wall-(4-m)",
 			"name": "Tilted Wall (4 m)",
@@ -49808,118 +49931,6 @@
 			],
 			"buildMenuPriority": null,
 			"className": "Desc_Wall_Orange_Angular_8x8_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 8
-			}
-		},
-		"Desc_Wall_Orange_FlipTris_8x1_C": {
-			"slug": "inverted-ramp-wall-(1-m)",
-			"name": "Inverted Ramp Wall (1 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 1 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Orange_FlipTris_8x1_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 1
-			}
-		},
-		"Desc_Wall_Orange_FlipTris_8x2_C": {
-			"slug": "inverted-ramp-wall-(2-m)",
-			"name": "Inverted Ramp Wall (2 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 2 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Orange_FlipTris_8x2_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 2
-			}
-		},
-		"Desc_Wall_Orange_FlipTris_8x4_C": {
-			"slug": "inverted-ramp-wall-(4-m)",
-			"name": "Inverted Ramp Wall (4 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Orange_FlipTris_8x4_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 4
-			}
-		},
-		"Desc_Wall_Orange_FlipTris_8x8_C": {
-			"slug": "inverted-ramp-wall-(8-m)",
-			"name": "Inverted Ramp Wall (8 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 8 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Orange_FlipTris_8x8_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 8
-			}
-		},
-		"Desc_Wall_Orange_Tris_8x1_C": {
-			"slug": "ramp-wall-(1-m)",
-			"name": "Ramp Wall (1 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 1 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Orange_Tris_8x1_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 1
-			}
-		},
-		"Desc_Wall_Orange_Tris_8x2_C": {
-			"slug": "ramp-wall-(2-m)",
-			"name": "Ramp Wall (2 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 2 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Orange_Tris_8x2_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 2
-			}
-		},
-		"Desc_Wall_Orange_Tris_8x4_C": {
-			"slug": "ramp-wall-(4-m)",
-			"name": "Ramp Wall (4 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 4 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Orange_Tris_8x4_C",
-			"metadata": {},
-			"size": {
-				"width": 8,
-				"length": 0,
-				"height": 4
-			}
-		},
-		"Desc_Wall_Orange_Tris_8x8_C": {
-			"slug": "ramp-wall-(8-m)",
-			"name": "Ramp Wall (8 m)",
-			"description": "Snaps to Foundations and other Walls.\nUseful for building multi-floor structures.\n\nSize: 8 m x 8 m",
-			"categories": [],
-			"buildMenuPriority": 0,
-			"className": "Desc_Wall_Orange_Tris_8x8_C",
 			"metadata": {},
 			"size": {
 				"width": 8,
@@ -50184,6 +50195,38 @@
 				"width": 0,
 				"length": 0,
 				"height": 0
+			}
+		},
+		"Foundation_ConcretePolished_8x2_C": {
+			"slug": "foundation-(2-m)-polished",
+			"name": "Foundation (2 m)",
+			"description": "Provides a flat floor to build your factory on.\n\nBuildings on top of the Foundation snap to a grid, making it easier to line them up with each other.\n\nSize: 8 m x 2 m",
+			"categories": [
+				"SC_Floors_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Foundation_ConcretePolished_8x2_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 2
+			}
+		},
+		"Foundation_ConcretePolished_8x4_C": {
+			"slug": "foundation-(4-m)-polished",
+			"name": "Foundation (4 m)",
+			"description": "Provides a flat floor to build your factory on.\n\nBuildings on top of the Foundation snap to a grid, making it easier to line them up with each other.\n\nSize: 8 m x 4 m",
+			"categories": [
+				"SC_Floors_C'"
+			],
+			"buildMenuPriority": null,
+			"className": "Foundation_ConcretePolished_8x4_C",
+			"metadata": {},
+			"size": {
+				"width": 8,
+				"length": 0,
+				"height": 4
 			}
 		}
 	}

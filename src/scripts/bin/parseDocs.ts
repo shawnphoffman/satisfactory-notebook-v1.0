@@ -402,18 +402,12 @@ for (const key in json.generators) {
 for (const key in json.recipes) {
 	const recipe = json.recipes[key]
 
-	// Free buildables (e.g. Vehicle Paths in 1.2) have an empty ingredient list,
-	// which the docs parser surfaces as a single "Undefined" entry.
-	if (recipe.forBuilding) {
-		recipe.ingredients = recipe.ingredients.filter(ingredient => ingredient.item !== 'Undefined')
-	}
+	// Recipes with no inputs (free buildables like Vehicle Paths, and
+	// Recipe_QuantumEnergy_C) have an empty ingredient list, which the docs
+	// parser surfaces as a single "Undefined" entry.
+	recipe.ingredients = recipe.ingredients.filter(ingredient => ingredient.item !== 'Undefined')
 
 	for (const ingredient of recipe.ingredients) {
-		// TODO Make a const
-		if (Number.isNaN(ingredient.amount) && recipe.producedIn.includes('Desc_Converter_C')) {
-			// Recipe_QuantumEnergy_C has no ingredients
-			continue
-		}
 		if (!json.items[ingredient.item]) {
 			console.log(chalk.greenBright(JSON.stringify({ ingredient, recipe, key }, null, 2)))
 			throw new Error('Invalid item ' + ingredient.item + ' (' + key + ')')

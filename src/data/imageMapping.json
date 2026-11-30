@@ -779,10 +779,6 @@
 		"full": "Game/FactoryGame/Buildable/Building/Walkway/UI/IconDesc_WalkwayTurn_512.png",
 		"short": "IconDesc_WalkwayTurn_512.png"
 	},
-	"Desc_Wall_Conveyor_8x4_04_C": {
-		"full": "Game/FactoryGame/Interface/UI/Assets/Shared/01_White.png",
-		"short": "01_White.png"
-	},
 	"Desc_JumpPad_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/JumpPad/UI/IconDesc_JumpPad_512.png",
 		"short": "IconDesc_JumpPad_512.png"
