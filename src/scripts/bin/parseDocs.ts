@@ -445,6 +445,11 @@ function extractPathInfo(fullPath: string) {
 }
 
 const imageMappings = Object.keys(imageMapping).reduce((acc, key) => {
+	// Skip icons for classes that did not make it into the output (ignored buildings, filtered schematics)
+	if (!json.items[key] && !json.buildings[key] && !json.schematics[key]) {
+		return acc
+	}
+
 	const pathInfo = extractPathInfo(imageMapping[key])
 
 	acc[key] = pathInfo

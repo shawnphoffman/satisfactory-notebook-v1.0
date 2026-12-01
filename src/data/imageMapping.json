@@ -751,10 +751,6 @@
 		"full": "Game/FactoryGame/Buildable/Building/Stair/UI/StairRight_512.png",
 		"short": "StairRight_512.png"
 	},
-	"Desc_SteelWall_8x4_C": {
-		"full": "Game/FactoryGame/Buildable/Building/Wall/UI/Regular/IconDesc_SteelWall8x4_512.png",
-		"short": "IconDesc_SteelWall8x4_512.png"
-	},
 	"Desc_Fence_01_C": {
 		"full": "Game/FactoryGame/Buildable/Building/Fence/UI/IconDesc_Fences_512.png",
 		"short": "IconDesc_Fences_512.png"
@@ -778,14 +774,6 @@
 	"Desc_WalkwayTurn_C": {
 		"full": "Game/FactoryGame/Buildable/Building/Walkway/UI/IconDesc_WalkwayTurn_512.png",
 		"short": "IconDesc_WalkwayTurn_512.png"
-	},
-	"Desc_JumpPad_C": {
-		"full": "Game/FactoryGame/Buildable/Factory/JumpPad/UI/IconDesc_JumpPad_512.png",
-		"short": "IconDesc_JumpPad_512.png"
-	},
-	"Desc_JumpPadTilted_C": {
-		"full": "Game/FactoryGame/Buildable/Factory/JumpPad/UI/IconDesc_JumpPad_512.png",
-		"short": "IconDesc_JumpPad_512.png"
 	},
 	"Desc_GeneratorBiomass_Automated_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/GeneratorBiomass/UI/BiomassGenerator_512.png",
@@ -2951,10 +2939,6 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Schematic_SongsOfConquest_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Schematic_Sanctum2_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
@@ -2971,23 +2955,11 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Schematic_Huntdown_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Schematic_Goat_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Schematic_FicsmasHits_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Schematic_Ficsday2025_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Schematic_DeepRockGalactic_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -3004,14 +2976,6 @@
 		"short": "Engine.png"
 	},
 	"Schematic_1-1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"ResourceSink_CyberWagon_Unlock_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Schematic_5-1-1_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -3367,10 +3331,6 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Research_ACarapace_2_1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"ResourceSink_Boombox_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
@@ -3443,19 +3403,7 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"CBG_PatternRemoval_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Research_Quartz_4_1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_Sulfur_3_2_1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Schematic_8-5-1_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -3523,10 +3471,6 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Schematic_8-2-1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Schematic_8-2_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
@@ -3571,19 +3515,11 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Schematic_7-1-1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Schematic_7-1_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
 	"ResourceSink_Silica_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_Quartz_3_3_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -3607,23 +3543,7 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"ResourceSink_PolymerResin_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Schematic_5-4-1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Research_Sulfur_0_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Schematic_Alternate_EnrichedCoal_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Schematic_Alternate_TurboFuel_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -3672,10 +3592,6 @@
 		"short": "Engine.png"
 	},
 	"ResourceSink_Plastic_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"ResourceSink_PetroleumCoke_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -3815,10 +3731,6 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Research_Sulfur_5_2_Hidden_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Research_Sulfur_5_2_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
@@ -3939,63 +3851,11 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Research_Sulfur_4_2_1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"ResourceSink_AdvancedAmmoPack_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Research_XMas_5_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_4_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_4-2_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_4-1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_3_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Research_XMas_3-2_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_3-1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_2_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_2-2_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_2-1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_1-2_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_XMas_1-1_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -4251,10 +4111,6 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Research_AOrgans_1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Research_AOrgans_0_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
@@ -4263,15 +4119,7 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Research_AOrganisms_1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Research_ACarapace_3_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Research_ACarapace_1_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -4295,10 +4143,6 @@
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
-	"Schematic_7-4-1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
 	"Schematic_7-5_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
@@ -4316,10 +4160,6 @@
 		"short": "Engine.png"
 	},
 	"Schematic_6-2_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Schematic_5-5-1_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -4520,10 +4360,6 @@
 		"short": "Engine.png"
 	},
 	"Schematic_Alternate_Cable1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Schematic_Alternate_Silica_Distilled_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
@@ -4808,18 +4644,6 @@
 		"short": "Engine.png"
 	},
 	"Schematic_Alternate_DarkMatter_Crystallization_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Ficsmas_Schematic_SkinBundle_2_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Ficsmas_Schematic_SkinBundle_1_C": {
-		"full": "/Script/Engine.png",
-		"short": "Engine.png"
-	},
-	"Ficsmas_Schematic_Fireworks_C": {
 		"full": "/Script/Engine.png",
 		"short": "Engine.png"
 	},
