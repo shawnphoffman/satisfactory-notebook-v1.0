@@ -139,7 +139,7 @@ The site is designed to print to A5 pages with 1mm margins.
 1. Open [http://localhost:3000/printables](http://localhost:3000/printables) for the cover + legend, and [http://localhost:3000/](http://localhost:3000/) for the item booklet body.
 2. Use Chromium-based browser print preview (Cmd+P / Ctrl+P).
 3. Choose **Save as PDF**, paper size **A5**, margins **None** (the `@page` rule in `globals.css` provides 1mm internal margins).
-4. The sidebar (hidden in print) toggles four body classes that change the booklet's layout:
+4. The sidebar (hidden in print) toggles six body classes that change the booklet's layout:
 
 | Toggle | Effect |
 |---|---|
@@ -147,6 +147,10 @@ The site is designed to print to A5 pages with 1mm margins.
 | `hide-alternates` | Hide every Alternate recipe so the booklet only shows the primary path. |
 | `hide-cycle-rates` | Suppress the per-cycle rate next to each ingredient/product. |
 | `use-decimals` | Render rates as decimals instead of fractions. |
+| `hide-description` | Drop the description text from each card and shrink its icon. |
+| `show-no-recipes` | Show the items nothing produces (Wood, Leaves, Power Slugs and so on). They are hidden by default so they do not print as near-empty pages. |
+
+Every class is off when the page loads except `use-decimals`. The "Hide Items Without Recipes" checkbox starts checked, and unchecking it adds `show-no-recipes`. An item's own page (`/item/<className>`) always shows it.
 
 Page-break behavior is driven by a small Tailwind idiom inside `Item.tsx` and `Recipe.tsx`:
 
