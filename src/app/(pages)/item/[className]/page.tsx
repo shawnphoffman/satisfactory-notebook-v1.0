@@ -14,7 +14,7 @@ export default async function Page({ params }: Props) {
 	return (
 		<main id="content">
 			<div className="flex flex-col gap-3 py-2 w-full max-w-screen-md print:max-w-full bg-white">
-				<Item item={item} />
+				<Item item={item} alwaysShow />
 			</div>
 		</main>
 	)

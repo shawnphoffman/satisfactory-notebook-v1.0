@@ -9,20 +9,24 @@ import Recipe from './Recipe'
 
 type Props = {
 	item: IItemSchema
+	/** Render even when the item has no recipes and the "Hide Items Without Recipes" setting is on. */
+	alwaysShow?: boolean
 }
 
-export default function Item({ item }: Props) {
+export default function Item({ item, alwaysShow }: Props) {
 	// TODO Handle left-padding option
 	const recipes = getRecipesForItem(item.className)
 
-	// if (!recipes.length) return null
+	// Items nothing produces would print as a near-empty page, so they stay hidden unless the setting reveals them
+	const visibility = recipes.length || alwaysShow ? 'flex' : 'hidden [body.show-no-recipes_&]:flex'
 
 	return (
 		<div
 			id={item.className}
 			data-printable-item={item.className}
 			data-seasonal={item.seasonal ? 'true' : undefined}
-			className="flex gap-4 flex-row px-2 [body.multiple-per-page_&]:break-after-auto [body.multiple-per-page_&]:break-inside-avoid [body.multiple-per-page_&]:[orphans:3] [body.multiple-per-page_&]:[widows:3] break-after-page break-inside-auto w-full"
+			data-no-recipes={recipes.length ? undefined : 'true'}
+			className={`${visibility} gap-4 flex-row px-2 [body.multiple-per-page_&]:break-after-auto [body.multiple-per-page_&]:break-inside-avoid [body.multiple-per-page_&]:[orphans:3] [body.multiple-per-page_&]:[widows:3] break-after-page break-inside-auto w-full`}
 		>
 			{/* I do not remember why this is necessary */}
 			<div className="p-1 flex flex-col w-full gap-1">

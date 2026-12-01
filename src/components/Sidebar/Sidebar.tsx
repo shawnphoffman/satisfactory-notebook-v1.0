@@ -59,6 +59,12 @@ export default function Sidebar() {
 					description="Include per cycle inputs/outputs"
 				/>
 				<SidebarSetting name="use-decimals" label="Use Fractions" defaultValue={false} description="Conversions are hard" />
+				<SidebarSetting
+					name="show-no-recipes"
+					label="Hide Items Without Recipes"
+					defaultValue={true}
+					description="No empty pages"
+				/>
 				<SidebarSetting name="hide-description" label="Show Description" defaultValue={true} description="They wrote them so show them" />
 			</div>
 

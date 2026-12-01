@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 import Building from '@/components/Building'
 import Item from '@/components/Item'
-import { buildingsWithRecipes } from '@/data/helpers'
+import { buildingsWithRecipes, getRecipesForItem } from '@/data/helpers'
 import data from '@/data/output.json'
 import type { IItemSchema } from '@/scripts/bin/schema/IItemSchema'
 
@@ -27,7 +27,11 @@ export default async function Seasonal() {
 			</main>
 			<div className="sticky w-fit top-0 overflow-y-scroll pl-1 text-sm text-white h-dvh font-bold leading-none print:hidden">
 				{items.map(item => (
-					<Link className="block px-1 py-1.5 hover:underline" key={item.className} href={`#${item.className}`}>
+					<Link
+						className={`${getRecipesForItem(item.className).length ? 'block' : 'hidden [body.show-no-recipes_&]:block'} px-1 py-1.5 hover:underline`}
+						key={item.className}
+						href={`#${item.className}`}
+					>
 						{item.name}
 					</Link>
 				))}

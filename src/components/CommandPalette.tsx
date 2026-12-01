@@ -6,7 +6,7 @@ import { Command } from 'cmdk'
 import { useRouter } from 'next/navigation'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
-import { buildingsWithRecipes } from '@/data/helpers'
+import { buildingsWithRecipes, getRecipesForItem } from '@/data/helpers'
 import data from '@/data/output.json'
 
 import ItemImage from './ItemImage'
@@ -59,7 +59,15 @@ export function CommandPalette() {
 
 	const handleSelect = useCallback(
 		(item: string, kind: Entry['kind']) => {
-			const href = kind === 'building' ? `/building/${item}` : kind === 'seasonal' ? `/seasonal#${item}` : `/#${item}`
+			// Items without recipes may be hidden on the list pages, so send those to their own page
+			const href =
+				kind === 'building'
+					? `/building/${item}`
+					: !getRecipesForItem(item).length
+						? `/item/${item}`
+						: kind === 'seasonal'
+							? `/seasonal#${item}`
+							: `/#${item}`
 			router.push(href)
 			setOpen(false)
 		},
