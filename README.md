@@ -2,7 +2,7 @@
 
 A printable A5 booklet of every Satisfactory item, recipe, building, generator, miner, resource, and schematic. Built with Next.js (App Router), Tailwind, and a static data pipeline that reads the game's own `Docs.json`.
 
-Game data is current as of **Satisfactory 1.2**: 195 items, 865 recipes, 548 buildings, and 462 schematics.
+Game data is current as of **Satisfactory 1.2**: 195 items, 860 recipes, 543 buildings, and 462 schematics.
 
 ![Sample print frame](docs/modframe.jpg)
 
@@ -46,7 +46,7 @@ The script will print:
    found: <path>/Docs.json (steam-macos|steam-windows|steam-linux|epic-windows)
 📄 Copying Docs.json → src/data/en-US.json
 🛠  Running parseDocs...
-   items: 195, recipes: 865, buildings: 548
+   items: 195, recipes: 860, buildings: 543
    ...
 🖼  Resolving icons against greeny/SatisfactoryTools...
    added: N, kept: M, missing: K

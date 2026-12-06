@@ -23095,111 +23095,6 @@
 			"producedIn": [],
 			"isVariablePower": false
 		},
-		"Recipe_VehiclePath_Explorer_C": {
-			"slug": "explorer-vehicle-path",
-			"name": "Explorer Vehicle Path",
-			"className": "Recipe_VehiclePath_Explorer_C",
-			"alternate": false,
-			"time": 1,
-			"manualTimeMultiplier": 1,
-			"ingredients": [],
-			"forBuilding": true,
-			"inMachine": false,
-			"inHand": false,
-			"inWorkshop": false,
-			"products": [
-				{
-					"item": "Desc_VehiclePath_Explorer_C",
-					"amount": 1
-				}
-			],
-			"producedIn": [],
-			"isVariablePower": false
-		},
-		"Recipe_VehiclePath_FactoryCart_C": {
-			"slug": "factory-cart-vehicle-path",
-			"name": "Factory Cart Vehicle Path",
-			"className": "Recipe_VehiclePath_FactoryCart_C",
-			"alternate": false,
-			"time": 1,
-			"manualTimeMultiplier": 1,
-			"ingredients": [],
-			"forBuilding": true,
-			"inMachine": false,
-			"inHand": false,
-			"inWorkshop": false,
-			"products": [
-				{
-					"item": "Desc_VehiclePath_FactoryCart_C",
-					"amount": 1
-				}
-			],
-			"producedIn": [],
-			"isVariablePower": false
-		},
-		"Recipe_VehiclePath_Tractor_C": {
-			"slug": "tractor-vehicle-path",
-			"name": "Tractor Vehicle Path",
-			"className": "Recipe_VehiclePath_Tractor_C",
-			"alternate": false,
-			"time": 1,
-			"manualTimeMultiplier": 1,
-			"ingredients": [],
-			"forBuilding": true,
-			"inMachine": false,
-			"inHand": false,
-			"inWorkshop": false,
-			"products": [
-				{
-					"item": "Desc_VehiclePath_Tractor_C",
-					"amount": 1
-				}
-			],
-			"producedIn": [],
-			"isVariablePower": false
-		},
-		"Recipe_VehiclePath_Truck_C": {
-			"slug": "truck-vehicle-path",
-			"name": "Truck Vehicle Path",
-			"className": "Recipe_VehiclePath_Truck_C",
-			"alternate": false,
-			"time": 1,
-			"manualTimeMultiplier": 1,
-			"ingredients": [],
-			"forBuilding": true,
-			"inMachine": false,
-			"inHand": false,
-			"inWorkshop": false,
-			"products": [
-				{
-					"item": "Desc_VehiclePath_Truck_C",
-					"amount": 1
-				}
-			],
-			"producedIn": [],
-			"isVariablePower": false
-		},
-		"Recipe_VehiclePath_Universal_C": {
-			"slug": "universal-vehicle-path",
-			"name": "Universal Vehicle Path",
-			"className": "Recipe_VehiclePath_Universal_C",
-			"alternate": false,
-			"time": 1,
-			"manualTimeMultiplier": 1,
-			"ingredients": [],
-			"forBuilding": true,
-			"inMachine": false,
-			"inHand": false,
-			"inWorkshop": false,
-			"products": [
-				{
-					"item": "Desc_VehiclePath_Universal_C",
-					"amount": 1
-				}
-			],
-			"producedIn": [],
-			"isVariablePower": false
-		},
 		"Recipe_Walkway_Cross_C": {
 			"slug": "walkway-intersection",
 			"name": "Walkway Intersection",
@@ -25972,7 +25867,7 @@
 			"className": "BP_EquipmentDescriptorHoverPack_C",
 			"name": "Hoverpack",
 			"sinkPoints": 265632,
-			"description": "Power Consumption: 100 MW\n\nAllows pioneers to move vertically and hover in mid-air to improve building efficiency and factory traversal. Wirelessly connects to nearby power connections, such as Power Poles and Buildings, for power consumption.\n\nSlow-Fall: Hold {PlayerMovement_Jump} after losing connection mid-air.\nDisable Hoverpack: Double tap {PlayerMovement_Crouch} while hovering.",
+			"description": "Power Consumption: 100 MW\n\nAllows pioneers to move vertically and hover in mid-air to improve building efficiency and factory traversal. Wirelessly connects to nearby power connections, such as Power Poles and Buildings, for power consumption.\n\nSlow-Fall: Hold Space after losing connection mid-air.\nDisable Hoverpack: Double tap C while hovering.",
 			"stackSize": 1,
 			"energyValue": 0,
 			"radioactiveDecay": 0,
@@ -49847,86 +49742,6 @@
 				"powerConsumptionExponent": 1.6,
 				"maxPressure": 0
 			},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
-		"Desc_VehiclePath_Explorer_C": {
-			"slug": "explorer-vehicle-path",
-			"name": "Explorer Vehicle Path",
-			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Explorer",
-			"categories": [
-				"SC_VehiclePaths_C"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_VehiclePath_Explorer_C",
-			"metadata": {},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
-		"Desc_VehiclePath_FactoryCart_C": {
-			"slug": "factory-cart-vehicle-path",
-			"name": "Factory Cart Vehicle Path",
-			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Factory Cart",
-			"categories": [
-				"SC_VehiclePaths_C"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_VehiclePath_FactoryCart_C",
-			"metadata": {},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
-		"Desc_VehiclePath_Tractor_C": {
-			"slug": "tractor-vehicle-path",
-			"name": "Tractor Vehicle Path",
-			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Tractor",
-			"categories": [
-				"SC_VehiclePaths_C"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_VehiclePath_Tractor_C",
-			"metadata": {},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
-		"Desc_VehiclePath_Truck_C": {
-			"slug": "truck-vehicle-path",
-			"name": "Truck Vehicle Path",
-			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Truck/Fluid Truck",
-			"categories": [
-				"SC_VehiclePaths_C"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_VehiclePath_Truck_C",
-			"metadata": {},
-			"size": {
-				"width": 0,
-				"length": 0,
-				"height": 0
-			}
-		},
-		"Desc_VehiclePath_Universal_C": {
-			"slug": "universal-vehicle-path",
-			"name": "Universal Vehicle Path",
-			"description": "Vehicle Paths define roads that the vehicles can drive on to automatically transfer resources across the vehicle stations.\n\nVehicle: Universal (Tractor/Truck/Fluid Truck/Explorer)",
-			"categories": [
-				"SC_VehiclePaths_C"
-			],
-			"buildMenuPriority": null,
-			"className": "Desc_VehiclePath_Universal_C",
-			"metadata": {},
 			"size": {
 				"width": 0,
 				"length": 0,

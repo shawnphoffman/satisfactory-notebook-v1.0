@@ -33,6 +33,11 @@ export default function parseRecipes(
 			continue
 		}
 
+		// Autopilot path markers: free to place, and their buildings are skipped in parseDocs.ts
+		if (recipe.ClassName.startsWith('Recipe_VehiclePath_')) {
+			continue
+		}
+
 		if (!recipe.mProducedIn) {
 			continue
 		}

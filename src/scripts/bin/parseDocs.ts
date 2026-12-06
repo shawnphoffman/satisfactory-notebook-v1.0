@@ -239,7 +239,6 @@ for (const definitions of docs) {
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableElevatorFloorStop'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableBarrierCorner'":
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGBuildableConveyorMonitor'":
-		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGVehiclePathSegment'":
 			for (const building of parseBuildings(definitions.Classes, true)) {
 				console.log(` 🏛️ BUILDING: ${building.className}`)
 				json.buildings[building.className] = building
@@ -297,6 +296,9 @@ for (const definitions of docs) {
 			break
 		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGCustomizationRecipe'":
 			// Paint/pattern/material swatches. Intentionally not part of the notebook.
+			break
+		case "/Script/CoreUObject.Class'/Script/FactoryGame.FGVehiclePathSegment'":
+			// Autopilot path markers. They cost nothing to place, so there is no recipe worth printing.
 			break
 		default:
 			unprocessed.push(definitions.NativeClass)

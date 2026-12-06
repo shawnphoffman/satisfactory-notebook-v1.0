@@ -695,10 +695,6 @@
 		"full": "Game/FactoryGame/Buildable/Factory/WorkBench/UI/Workbench_512.png",
 		"short": "Workbench_512.png"
 	},
-	"Desc_VehiclePath_Universal_C": {
-		"full": "Game/FactoryGame/Buildable/Vehicle/VehiclePath/UI/IconDesc_AllPath_512.png",
-		"short": "IconDesc_AllPath_512.png"
-	},
 	"Desc_Workshop_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/Workshop/UI/Workshop_512.png",
 		"short": "Workshop_512.png"
@@ -2131,10 +2127,6 @@
 		"full": "Game/FactoryGame/Buildable/Factory/PowerPoleMk3/UI/PowerPoleMk3_512.png",
 		"short": "PowerPoleMk3_512.png"
 	},
-	"Desc_VehiclePath_FactoryCart_C": {
-		"full": "Game/FactoryGame/Buildable/Vehicle/VehiclePath/UI/IconDesc_CartPath_512.png",
-		"short": "IconDesc_CartPath_512.png"
-	},
 	"Desc_WaterPump_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/WaterPump/UI/Waterpump_512.png",
 		"short": "Waterpump_512.png"
@@ -2647,10 +2639,6 @@
 		"full": "Game/FactoryGame/Buildable/Factory/RadarTower/UI/RadarTower_512.png",
 		"short": "RadarTower_512.png"
 	},
-	"Desc_VehiclePath_Explorer_C": {
-		"full": "Game/FactoryGame/Buildable/Vehicle/VehiclePath/UI/IconDesc_ExplorerPath_512.png",
-		"short": "IconDesc_ExplorerPath_512.png"
-	},
 	"Desc_GeneratorGeoThermal_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/GeneratorGeoThermal/UI/GeoThermalPowerGenerator_512.png",
 		"short": "GeoThermalPowerGenerator_512.png"
@@ -2751,10 +2739,6 @@
 		"full": "Game/FactoryGame/Buildable/Factory/ConveyorLiftMk4/UI/ConveyorLiftMK4_512.png",
 		"short": "ConveyorLiftMK4_512.png"
 	},
-	"Desc_VehiclePath_Truck_C": {
-		"full": "Game/FactoryGame/Buildable/Vehicle/VehiclePath/UI/IconDesc_TruckPath_512.png",
-		"short": "IconDesc_TruckPath_512.png"
-	},
 	"Desc_ConveyorBeltMk4_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/ConveyorBeltMk4/UI/ConveyorMk4_512.png",
 		"short": "ConveyorMk4_512.png"
@@ -2802,10 +2786,6 @@
 	"Desc_PowerStorageMk1_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/PowerStorage/UI/IconDesc_PowerStorage_512.png",
 		"short": "IconDesc_PowerStorage_512.png"
-	},
-	"Desc_VehiclePath_Tractor_C": {
-		"full": "Game/FactoryGame/Buildable/Vehicle/VehiclePath/UI/IconDesc_TractorPath_512.png",
-		"short": "IconDesc_TractorPath_512.png"
 	},
 	"Desc_TruckStation_C": {
 		"full": "Game/FactoryGame/Buildable/Factory/TruckStation/UI/IconDesc_TruckStation_512.png",
